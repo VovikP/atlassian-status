@@ -57,7 +57,8 @@ def iso(t):
 def load_jsonl(path):
     if not os.path.exists(path):
         return []
-    return [json.loads(l) for l in open(path, encoding="utf-8") if l.strip()]
+    with open(path, encoding="utf-8") as f:
+        return [json.loads(l) for l in f if l.strip()]
 
 
 def inc_ts(s):
@@ -77,6 +78,9 @@ def span(inc):
     if inc.get("started_at"):
         opened = min(opened, inc_ts(inc["started_at"]))
     closed = inc_ts(inc["resolved_at"]) if inc.get("resolved_at") else None
+    if closed is not None and closed < opened:
+        # OpenAI and Atlassian have each published one resolved before it opened
+        opened, closed = closed, opened
     return opened, closed
 
 
@@ -91,6 +95,8 @@ def matches(report, incidents):
     lo, hi = parse_ts(report["start"]) - LAG, parse_ts(report["end"]) + LAG
     out = []
     for inc in incidents:
+        if not inc.get("created_at"):
+            continue
         if not any(inc["host"].startswith(p + ".") for p in pages):
             continue
         opened, closed = span(inc)

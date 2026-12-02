@@ -39,6 +39,18 @@ atlas loom rovo guard developer marketplace admin analytics bamboo crowd fisheye
 halp forge access identity jsm jpd jwm team-central mercury focus talent""".split()
 
 
+def write_atomic(path, text):
+    """Replace a file in one step, so an interrupted run never leaves half of it."""
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+    os.replace(tmp, path)
+
+
+def to_jsonl(rows):
+    return "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows)
+
+
 MONTHS = {m: n for n, m in enumerate(
     "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), start=1)}
 
@@ -113,17 +125,9 @@ def incidents_for(host, max_pages):
     by_id = {}
     d = fetch(f"https://{host}/api/v2/incidents.json")
     for i in (d or {}).get("incidents", []):
-        by_id[i["id"]] = {
-            "host": host, "id": i["id"], "name": i["name"],
-            "impact": i.get("impact"), "status": i.get("status"),
-            "created_at": i.get("created_at"), "started_at": i.get("started_at"),
-            "resolved_at": i.get("resolved_at"), "shortlink": i.get("shortlink"),
-            "components": [c["name"] for c in i.get("components", [])],
-            "updates": [{"at": u["created_at"], "status": u["status"],
-                         "body": " ".join(u["body"].split())}
-                        for u in i.get("incident_updates", [])],
-            "source": "v2",
-        }
+        rec = v2_record(host, i)
+        if rec:
+            by_id[rec["id"]] = rec
     page, empty_pages = 1, 0
     while page <= max_pages and empty_pages < 2:
         h = fetch(f"https://{host}/history.json?page={page}")
@@ -179,20 +183,37 @@ def load_existing(path):
     return out
 
 
-def incremental(hosts, now):
+def incremental(hosts, now, out=None, create=False):
     """Re-read the v2 feeds, merge into the existing file, log what changed."""
-    inc_path = os.path.join(OUT, "incidents.jsonl")
-    chg_path = os.path.join(OUT, "changes.jsonl")
+    out = out or OUT
+    inc_path = os.path.join(out, "incidents.jsonl")
+    chg_path = os.path.join(out, "changes.jsonl")
     existing = load_existing(inc_path)
-    if not existing:
+    if not existing and not create:
         sys.exit("incidents.jsonl is empty - run a full collect first")
 
-    fresh = {}
+    state_path = os.path.join(out, "feed_state.json")
+    previous = {}
+    if os.path.exists(state_path):
+        with open(state_path, encoding="utf-8") as fh:
+            previous = json.load(fh)
+
+    fresh, read, failed = {}, set(), []
     with cf.ThreadPoolExecutor(8) as ex:
         futs = {ex.submit(v2_only, h["host"]): h["host"] for h in hosts}
         for f in cf.as_completed(futs):
-            for r in f.result():
+            got = f.result()
+            if got is None or (not got and previous.get(futs[f])):
+                failed.append(futs[f])
+                continue
+            read.add(futs[f])
+            for r in got:
                 fresh[(r["host"], r["id"])] = r
+
+    for h in sorted(failed):
+        print(f"::warning::{h}: feed could not be read, its stored data is unchanged")
+    if not read:
+        sys.exit("no feed could be read - nothing written")
 
     changes, added = [], 0
     for key, new in fresh.items():
@@ -201,6 +222,10 @@ def incremental(hosts, now):
             new["first_seen"] = now
             existing[key] = new
             added += 1
+            continue
+        old.pop("left_feed_at", None)
+        if old.get("source") != "v2":
+            existing[key] = {**old, **new}
             continue
         before, after = fingerprint(old), fingerprint(new)
         if before != after:
@@ -220,9 +245,7 @@ def incremental(hosts, now):
     # run, so every commit rewrote all ~720 v2 rows and a real edit would have
     # been buried in noise. This file changes only when an incident actually
     # enters or leaves a feed.
-    state_path = os.path.join(OUT, "feed_state.json")
-    previous = json.load(open(state_path)) if os.path.exists(state_path) else {}
-    current = {}
+    current = {h: [] for h in read}
     for host, iid in fresh:
         current.setdefault(host, []).append(iid)
     current = {h: sorted(ids) for h, ids in sorted(current.items())}
@@ -236,43 +259,89 @@ def incremental(hosts, now):
             if rec is not None and not rec.get("left_feed_at"):
                 rec["left_feed_at"] = now
                 departed += 1
-    with open(state_path, "w", encoding="utf-8") as fh:
-        json.dump(current, fh, indent=1, sort_keys=True)
-        fh.write("\n")
+    # A page that failed this time keeps its last known membership.
+    state = {**previous, **current}
 
     rows = sorted(existing.values(), key=lambda r: (r.get("created_at") or "", r["host"]))
-    with open(inc_path, "w", encoding="utf-8") as fh:
-        for r in rows:
-            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    # changes first: if the run dies here the edit is logged twice, not lost
     if changes:
-        with open(chg_path, "a", encoding="utf-8") as fh:
-            for c in changes:
-                fh.write(json.dumps(c, ensure_ascii=False) + "\n")
+        with open(chg_path, "a", encoding="utf-8", newline="\n") as fh:
+            fh.write(to_jsonl(changes))
+    write_atomic(inc_path, to_jsonl(rows))
+    write_atomic(state_path, json.dumps(state, indent=1, sort_keys=True) + "\n")
 
     print(f"incidents: {len(rows)} total, {added} new")
     print(f"edits to already-published incidents: {len(changes)}")
     print(f"incidents that left a feed: {departed}")
     for c in changes[:10]:
         print(f"  {c['host'].split('.')[0]:<24} {c['id']}  changed: {', '.join(c['fields'])}")
+    return {"read": read, "previous": previous, "current": current, "rows": rows}
+
+
+def v2_record(host, i):
+    if not isinstance(i, dict) or not i.get("id") or not i.get("created_at"):
+        return None
+    return {
+        "host": host, "id": i["id"], "name": i.get("name") or "",
+        "impact": i.get("impact"), "status": i.get("status"),
+        "created_at": i.get("created_at"), "started_at": i.get("started_at"),
+        "resolved_at": i.get("resolved_at"), "shortlink": i.get("shortlink"),
+        "components": [c.get("name") or "" for c in i.get("components") or [] if isinstance(c, dict)],
+        "updates": [{"at": u.get("created_at"), "status": u.get("status"),
+                     "body": " ".join((u.get("body") or "").split())}
+                    for u in i.get("incident_updates") or [] if isinstance(u, dict)],
+        "source": "v2",
+    }
 
 
 def v2_only(host):
-    d = fetch(f"https://{host}/api/v2/incidents.json")
-    out = []
-    for i in (d or {}).get("incidents", []):
-        out.append({
-            "host": host, "id": i["id"], "name": i["name"],
-            "impact": i.get("impact"), "status": i.get("status"),
-            "created_at": i.get("created_at"), "started_at": i.get("started_at"),
-            "resolved_at": i.get("resolved_at"), "shortlink": i.get("shortlink"),
-            "components": [c["name"] for c in i.get("components", [])],
-            "updates": [{"at": u["created_at"], "status": u["status"],
-                         "body": " ".join(u["body"].split())}
-                        for u in i.get("incident_updates", [])],
-            "source": "v2",
-        })
-    return out
+    """Records in a page's feed, or None if the feed could not be read.
 
+    None and [] must stay different: an unread feed is not an empty one.
+    """
+    d = fetch(f"https://{host}/api/v2/incidents.json")
+    if not isinstance(d, dict) or not isinstance(d.get("incidents"), list):
+        return None
+    return [r for r in (v2_record(host, i) for i in d["incidents"]) if r]
+
+
+def keep_known(hosts, path):
+    """Add back pages seen before that did not answer this time."""
+    if not os.path.exists(path):
+        return hosts
+    with open(path, encoding="utf-8") as fh:
+        known = json.load(fh)
+    seen = {h["host"] for h in hosts}
+    missing = [h for h in known if h["host"] not in seen]
+    for h in missing:
+        print(f"warning: {h['host']} did not answer, keeping its last known entry")
+    return sorted(hosts + missing, key=lambda h: h["host"])
+
+
+def merge_full(existing, rows, now):
+    """Full rebuild laid over what is stored: (rows, edits to log).
+
+    Nothing stored is dropped, a v2 row is never downgraded to a history row,
+    and an edit to a v2 row is logged exactly as the incremental run logs it.
+    """
+    out, changes = dict(existing), []
+    for r in rows:
+        key = (r["host"], r["id"])
+        old = out.get(key)
+        if old is None:
+            out[key] = r
+        elif old.get("source") != "v2":
+            out[key] = {**old, **r}
+        elif r["source"] == "v2":
+            before, after = fingerprint(old), fingerprint(r)
+            merged = {**old, **r}
+            if before != after:
+                changes.append({"at": now, "host": key[0], "id": key[1],
+                                "fields": sorted(k for k in after if before.get(k) != after.get(k)),
+                                "before": before, "after": after})
+                merged["last_changed"] = now
+            out[key] = merged
+    return list(out.values()), changes
 
 
 def main():
@@ -281,15 +350,20 @@ def main():
         max_pages = int(sys.argv[sys.argv.index("--max-pages") + 1])
 
     hosts = discover()
+    if not hosts:
+        sys.exit("no status page answered - nothing written")
+    hosts_path = os.path.join(OUT, "hosts.json")
+    hosts = keep_known(hosts, hosts_path)
     live = [h for h in hosts if "alias_of" not in h]
-    json.dump(hosts, open(os.path.join(OUT, "hosts.json"), "w"), indent=1)
+    write_atomic(hosts_path, json.dumps(hosts, indent=1))
     print(f"status pages: {len(hosts)} probed hostnames, {len(live)} distinct pages")
     if "--hosts-only" in sys.argv:
         return
 
     if "--incremental" in sys.argv:
         now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-        return incremental(live, now)
+        incremental(live, now)
+        return
 
     rows = []
     with cf.ThreadPoolExecutor(8) as ex:
@@ -299,10 +373,17 @@ def main():
             rows += got
             print(f"  {futs[f]:<46} {len(got)} incidents")
 
+    if not rows:
+        sys.exit("no incident could be read - nothing written")
+    inc_path = os.path.join(OUT, "incidents.jsonl")
+    now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    rows, changes = merge_full(load_existing(inc_path), rows, now)
     rows.sort(key=lambda r: (r.get("created_at") or ""))
-    with open(os.path.join(OUT, "incidents.jsonl"), "w", encoding="utf-8") as fh:
-        for r in rows:
-            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    if changes:
+        with open(os.path.join(OUT, "changes.jsonl"), "a", encoding="utf-8", newline="\n") as fh:
+            fh.write(to_jsonl(changes))
+        print(f"edits to already-published incidents: {len(changes)}")
+    write_atomic(inc_path, to_jsonl(rows))
 
     dated = [r["created_at"][:10] for r in rows if r.get("created_at")]
     print(f"\ntotal incidents: {len(rows)}")
