@@ -26,8 +26,17 @@ jobs:
         with:
           python-version: '3.12'
 
+      # Тести до збору: зламаний код не має чіпати запис.
+      - name: Тести
+        run: python -m unittest discover tests
+
       - name: Збір
         run: python collect.py --incremental
+
+      # Інші сервіси окремим кроком: якщо чийсь фід не прочитався, запис
+      # Atlassian однаково комітиться. Помилка видна як попередження.
+      - name: Збір інших сервісів
+        run: python providers.py collect || echo "::warning::providers collect failed"
 
       - name: Коміт, якщо є зміни
         run: |
@@ -35,6 +44,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add incidents.jsonl hosts.json feed_state.json
           [ -f changes.jsonl ] && git add changes.jsonl
+          [ -d providers ] && git add providers
           # Тиша — нормальний стан: більшість годин Atlassian нічого не змінює.
           # Тому порожній діф не є помилкою, на відміну від app-uptime.
           if git diff --staged --quiet; then

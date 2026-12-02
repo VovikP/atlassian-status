@@ -3,7 +3,10 @@
 Every incident Atlassian has published, from all of its status pages, in one
 queryable file.
 
-**3,865 incidents · 19 status pages · 2016-10-03 to 2026-09-11**
+**3,906 incidents · 19 status pages · 2016-10-03 to 2026-11-23**
+
+Also: the same check for GitHub, Cloudflare, OpenAI, Claude, Vercel, HubSpot,
+Discord, Zoom, DigitalOcean and Shopify. See [Other services](#other-services).
 
 ## Why
 
@@ -58,6 +61,43 @@ was the same failure. Reports are stored in `reports.jsonl`, which is not
 committed. In Git Bash, set `MSYS_NO_PATHCONV=1` or the endpoint path gets
 rewritten into a Windows path.
 
+## Other services
+
+The question is not special to Atlassian. `providers.py` asks it of ten more
+services that publish a public Statuspage feed:
+
+```bash
+python providers.py collect
+python providers.py check --service github --start 2026-12-01T02:00 --end 2026-12-01T18:00 --about release
+```
+
+Services: `github`, `cloudflare`, `openai`, `claude`, `vercel`, `hubspot`,
+`discord`, `zoom`, `digitalocean`, `shopify`. Times are UTC. `--about` is a word
+the incident must mention in its name, components or updates.
+
+There are four answers, and the difference between the last two matters:
+
+- **MATCH**: an incident mentioning `--about` was open during the window.
+- **INCIDENT OPEN**: some incident was open; without `--about` its subject is unknown.
+- **NOT IN FEED**: our record covers the whole window and holds no such incident.
+- **NO DATA**: our record does not cover the window, so nothing can be said.
+
+These feeds hold only the latest 25 to 50 incidents, so for most services the
+record starts recently: from 4 November 2026 for OpenAI and 18 November for
+Cloudflare. `providers/coverage.json` says exactly where each one starts. An
+incident opened before that start could still have been open later, so a window
+is only answered once it is at least a week past the start, or longer if the
+service has had longer incidents. Anything earlier is NO DATA, never "nothing
+happened".
+
+**NOT IN FEED is not "the provider said nothing".** A page can turn a component
+yellow without opening an incident. On 15 September 2026 Shopify's admin failed
+for many merchants and users saw its status page change, yet its incident feed
+has nothing between June 2025 and November 2026. So `collect` also records every
+component status change into `providers/components.jsonl`. It sees only what is
+showing when it runs, and the scheduled job runs every few hours at best, so a
+short outage can come and go unseen.
+
 ## What the index shows
 
 Declared incidents per year, normalised by how many status pages were live that
@@ -73,9 +113,9 @@ raw count would mostly measure that.
 | 2023 | 579 | 14 | 41.4 |
 | 2024 | 631 | 15 | 42.1 |
 | 2025 | 479 | 18 | 26.6 |
-| 2026 | 218 | 19 | 11.5 |
+| 2026 | 259 | 19 | 13.6 |
 
-2026 is partial (through 11 September). Even annualised it lands near 16.
+2026 is partial (through 23 November). Even annualised it lands near 15.
 
 Declared incidents per page have fallen by roughly half since 2024. **This index
 cannot tell you why.** Fewer failures and less publishing produce exactly the
@@ -180,6 +220,11 @@ component, not from incidents, and not from anything measured. It is not
 evidence of what the uptime actually was.
 
 ## Data
+
+`providers/` holds the same `incidents.jsonl`, `changes.jsonl` and
+`feed_state.json` for the other services, plus `coverage.json` (from when to
+when each feed is held without a known gap) and `components.jsonl` (component
+status changes as seen, with `before` empty on the first read).
 
 `incidents.jsonl`, one JSON object per line:
 
