@@ -163,3 +163,13 @@
 {"seen_at": "2026-12-04T16:50:39Z", "host": "www.cloudflarestatus.com", "id": "h75hprrmg1wd", "name": "Kochi, India - (COK)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-04T16:50:39Z", "host": "status.zoom.us", "id": "glcgf4v63241", "name": "Zoom Phone", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-04T16:50:39Z", "host": "status.digitalocean.com", "id": "rm6mtm25jj2d", "name": "SYD1", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-04T23:45:03Z", "host": "www.cloudflarestatus.com", "id": "vhpdc0y3qty9", "name": "Bangalore, India - (BLR)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-04T23:45:03Z", "host": "www.cloudflarestatus.com", "id": "5wtvzd626rd8", "name": "Bangkok, Thailand - (BKK)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-04T23:45:03Z", "host": "www.cloudflarestatus.com", "id": "1njzngd1wdrj", "name": "Istanbul, Turkey - (IST)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-04T23:45:03Z", "host": "www.cloudflarestatus.com", "id": "f95c4c2zcg0t", "name": "Karachi, Pakistan - (KHI)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-04T23:45:03Z", "host": "www.cloudflarestatus.com", "id": "t5lpi0dun1rg", "name": "Monterrey, Mexico - (MTY)", "before": null, "after": "partial_outage"}
+{"seen_at": "2026-12-04T23:45:03Z", "host": "www.cloudflarestatus.com", "id": "hb7g5sq2zz0h", "name": "R2", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-04T23:45:03Z", "host": "www.cloudflarestatus.com", "id": "h75hprrmg1wd", "name": "Kochi, India - (COK)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-04T23:45:03Z", "host": "www.cloudflarestatus.com", "id": "r66jd70rs5w0", "name": "Changzhou, China - (CZX)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-04T23:45:03Z", "host": "www.cloudflarestatus.com", "id": "kdfqxrg9g6c8", "name": "Changsha, China - (CSX)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-04T23:45:03Z", "host": "status.openai.com", "id": "01M3Q6W0264T1RJS1YEM47CAQJ", "name": "Agents", "before": "operational", "after": "degraded_performance"}
