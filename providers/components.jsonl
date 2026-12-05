@@ -177,3 +177,9 @@
 {"seen_at": "2026-12-05T07:21:28Z", "host": "status.zoom.us", "id": "jh6w5p8b9yv9", "name": "Zoom Phone", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-05T07:21:28Z", "host": "status.zoom.us", "id": "vttvjkwmdfps", "name": "Zoom Contact Center", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-05T07:21:28Z", "host": "status.zoom.us", "id": "gkx8x46kw77h", "name": "Recording", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-05T16:59:47Z", "host": "www.cloudflarestatus.com", "id": "cscgtg7yfz1b", "name": "Dar es Salaam, Tanzania - (DAR)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-05T16:59:47Z", "host": "www.cloudflarestatus.com", "id": "3mfmstzmyp8r", "name": "Maputo, Mozambique - (MPM)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-05T16:59:47Z", "host": "status.zoom.us", "id": "3z7b6jks10hm", "name": "Zoom Meetings", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-05T16:59:47Z", "host": "status.zoom.us", "id": "jh6w5p8b9yv9", "name": "Zoom Phone", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-05T16:59:47Z", "host": "status.zoom.us", "id": "vttvjkwmdfps", "name": "Zoom Contact Center", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-05T16:59:47Z", "host": "status.zoom.us", "id": "gkx8x46kw77h", "name": "Recording", "before": "under_maintenance", "after": "operational"}
