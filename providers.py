@@ -37,6 +37,9 @@ SERVICES = {
     "zoom": "status.zoom.us",
     "digitalocean": "status.digitalocean.com",
     "shopify": "www.shopifystatus.com",
+    # Gulf and Southeast Asia: Saudi e-commerce platform, Indonesian/Philippine payments
+    "zid": "status.zid.sa",
+    "xendit": "status.xendit.co",
 }
 OPEN = ("investigating", "identified", "monitoring")
 
