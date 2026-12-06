@@ -198,3 +198,11 @@
 {"seen_at": "2026-12-06T21:44:18Z", "host": "www.cloudflarestatus.com", "id": "gdywyg76bgy3", "name": "Jakarta, Indonesia - (CGK)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-06T21:44:18Z", "host": "www.cloudflarestatus.com", "id": "pd8tz1050d4g", "name": "Panama City, Panama - (PTY)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-06T21:44:18Z", "host": "www.cloudflarestatus.com", "id": "f95c4c2zcg0t", "name": "Karachi, Pakistan - (KHI)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-06T23:18:24Z", "host": "www.cloudflarestatus.com", "id": "f95c4c2zcg0t", "name": "Karachi, Pakistan - (KHI)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-06T23:18:24Z", "host": "status.xendit.co", "id": "m09zb73kq225", "name": "Disbursement - Coins.ph", "before": null, "after": "under_maintenance"}
+{"seen_at": "2026-12-06T23:18:24Z", "host": "status.xendit.co", "id": "fftzc8g1wzhl", "name": "Payouts", "before": null, "after": "degraded_performance"}
+{"seen_at": "2026-12-06T23:18:24Z", "host": "status.xendit.co", "id": "yq3trpwxvx91", "name": "Direct Debit - RCBC", "before": null, "after": "major_outage"}
+{"seen_at": "2026-12-06T23:18:24Z", "host": "status.xendit.co", "id": "3zr2p1fkwrsh", "name": "Direct Debit - RCBC Online Banking", "before": null, "after": "major_outage"}
+{"seen_at": "2026-12-06T23:18:24Z", "host": "status.xendit.co", "id": "1y7n82zskly0", "name": "Over-The-Counter Payments - ECPay Loans", "before": null, "after": "degraded_performance"}
+{"seen_at": "2026-12-06T23:18:24Z", "host": "status.xendit.co", "id": "dwtz5ktw3y6l", "name": "Over-The-Counter Payments - Palawan", "before": null, "after": "degraded_performance"}
+{"seen_at": "2026-12-06T23:18:24Z", "host": "status.xendit.co", "id": "dz3wc9tycrcv", "name": "Virtual Account - BANK_TRANSFER", "before": null, "after": "degraded_performance"}
