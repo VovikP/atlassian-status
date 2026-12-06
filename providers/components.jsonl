@@ -189,3 +189,7 @@
 {"seen_at": "2026-12-06T03:47:20Z", "host": "www.cloudflarestatus.com", "id": "4br57n5x6881", "name": "Florianopolis, Brazil - (FLN)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-06T03:47:20Z", "host": "status.openai.com", "id": "01JMXBNJXGV1T5GT2M9XA83XNG", "name": "Conversations", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-06T03:47:20Z", "host": "status.openai.com", "id": "01KX45G1SH21AX5DT93D4HMF0P", "name": "ChatGPT Work", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-06T13:10:37Z", "host": "www.cloudflarestatus.com", "id": "hk0blp1nxsk6", "name": "Harare, Zimbabwe - (HRE)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-06T13:10:37Z", "host": "www.cloudflarestatus.com", "id": "652rf3j94nfv", "name": "Jeddah, Saudi Arabia - (JED)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-06T13:10:37Z", "host": "www.cloudflarestatus.com", "id": "gdywyg76bgy3", "name": "Jakarta, Indonesia - (CGK)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-06T13:10:37Z", "host": "www.cloudflarestatus.com", "id": "pd8tz1050d4g", "name": "Panama City, Panama - (PTY)", "before": "operational", "after": "under_maintenance"}
