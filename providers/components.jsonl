@@ -186,3 +186,6 @@
 {"seen_at": "2026-12-05T23:00:04Z", "host": "status.openai.com", "id": "01M3Q6W0264T1RJS1YEM47CAQJ", "name": "Agents", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-05T23:00:04Z", "host": "status.openai.com", "id": "01JMXBNJXGV1T5GT2M9XA83XNG", "name": "Conversations", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-05T23:00:04Z", "host": "status.openai.com", "id": "01KX45G1SH21AX5DT93D4HMF0P", "name": "ChatGPT Work", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-06T03:47:20Z", "host": "www.cloudflarestatus.com", "id": "4br57n5x6881", "name": "Florianopolis, Brazil - (FLN)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-06T03:47:20Z", "host": "status.openai.com", "id": "01JMXBNJXGV1T5GT2M9XA83XNG", "name": "Conversations", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-06T03:47:20Z", "host": "status.openai.com", "id": "01KX45G1SH21AX5DT93D4HMF0P", "name": "ChatGPT Work", "before": "degraded_performance", "after": "operational"}
