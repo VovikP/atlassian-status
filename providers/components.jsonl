@@ -193,3 +193,8 @@
 {"seen_at": "2026-12-06T13:10:37Z", "host": "www.cloudflarestatus.com", "id": "652rf3j94nfv", "name": "Jeddah, Saudi Arabia - (JED)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-06T13:10:37Z", "host": "www.cloudflarestatus.com", "id": "gdywyg76bgy3", "name": "Jakarta, Indonesia - (CGK)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-06T13:10:37Z", "host": "www.cloudflarestatus.com", "id": "pd8tz1050d4g", "name": "Panama City, Panama - (PTY)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-06T21:44:18Z", "host": "www.cloudflarestatus.com", "id": "652rf3j94nfv", "name": "Jeddah, Saudi Arabia - (JED)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-06T21:44:18Z", "host": "www.cloudflarestatus.com", "id": "4br57n5x6881", "name": "Florianopolis, Brazil - (FLN)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-06T21:44:18Z", "host": "www.cloudflarestatus.com", "id": "gdywyg76bgy3", "name": "Jakarta, Indonesia - (CGK)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-06T21:44:18Z", "host": "www.cloudflarestatus.com", "id": "pd8tz1050d4g", "name": "Panama City, Panama - (PTY)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-06T21:44:18Z", "host": "www.cloudflarestatus.com", "id": "f95c4c2zcg0t", "name": "Karachi, Pakistan - (KHI)", "before": "operational", "after": "under_maintenance"}
