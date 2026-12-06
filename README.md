@@ -8,6 +8,31 @@ queryable file.
 Also: the same check for GitHub, Cloudflare, OpenAI, Claude, Vercel, HubSpot,
 Discord, Zoom, DigitalOcean and Shopify. See [Other services](#other-services).
 
+## Status page lag
+
+Customers usually notice an outage before the status page does. These are cases
+where the gap can be shown from public records alone. Each time below comes from
+the linked source; the declared times come from this index or the vendor's own
+page.
+
+| Date | Service | First public sign of trouble | What the status page said |
+|---|---|---|---|
+| 6 Sep 2026 | Chatwork (Japan) | Unstable 16:39–19:40 JST, by Chatwork's own [notice](https://help.chatwork.com/hc/ja/articles/61957395042073) | Same notice: SLA downtime **0 minutes** |
+| 21 Oct 2026 | Salla (Saudi Arabia) | Merchants report 504s on storefronts | [status.salla.com](https://status.salla.com/history/1): 100.00% uptime for every component, Sep–Nov; only scheduled maintenance listed |
+| 23 Nov 2026 | Atlassian | A Forge app vendor saw auth failures at 14:25 UTC ([postmortem](https://statusstack.com/service/codefortynine/incidents/01a20935-e2d3-76c8-98c1-87ababf5d21d)) | Incident opened 15:19 on product pages, 16:08 on the developer page |
+| 1 Dec 2026 | GitHub | First report in [community discussion 214425](https://github.com/orgs/community/discussions/214425) at 02:48 UTC | Incident opened 18:47 UTC |
+
+What this does not show: a late or missing incident is not proof the vendor
+hid anything. Some failures hit a few tenants, and a global page can be honest
+in saying "operational". The table only records when the public record caught
+up. To add a case, open an issue with the time you first saw the failure and a
+link anyone can check.
+
+```bash
+python query.py --window 2026-11-23T12:00 2026-11-23T23:59      # Atlassian, 23 Nov
+python providers.py check --service github --start 2026-12-01T02:00 --end 2026-12-01T19:00
+```
+
 ## Why
 
 Atlassian does not have a status page. It has nineteen, split by product, plus
