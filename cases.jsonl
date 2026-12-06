@@ -1,0 +1,2 @@
+{"date": "2026-11-23", "service": "Atlassian", "first_seen": "2026-11-23T14:25:00Z", "source": "https://statusstack.com/service/codefortynine/incidents/01a20935-e2d3-76c8-98c1-87ababf5d21d", "atlassian": ["confluence", "jira-software", "developer"], "about": "auth"}
+{"date": "2026-12-01", "service": "GitHub", "first_seen": "2026-12-01T02:48:00Z", "source": "https://github.com/orgs/community/discussions/214425", "provider": "github", "about": "release"}

@@ -6,7 +6,8 @@ queryable file.
 **3,906 incidents · 19 status pages · 2016-10-03 to 2026-11-23**
 
 Also: the same check for GitHub, Cloudflare, OpenAI, Claude, Vercel, HubSpot,
-Discord, Zoom, DigitalOcean and Shopify. See [Other services](#other-services).
+Discord, Zoom, DigitalOcean, Shopify, Zid (Saudi Arabia) and Xendit (Southeast
+Asia). See [Other services](#other-services).
 
 ## Status page lag
 
@@ -32,6 +33,27 @@ link anyone can check.
 python query.py --window 2026-11-23T12:00 2026-11-23T23:59      # Atlassian, 23 Nov
 python providers.py check --service github --start 2026-12-01T02:00 --end 2026-12-01T19:00
 ```
+
+`lag.py` computes the delay for every case in `cases.jsonl` that has a feed
+behind it, page by page:
+
+```bash
+python lag.py              # or --markdown for a table
+```
+
+```
+2026-11-23  Atlassian  first 2026-11-23T14:25:00Z  confluence.status.atlassian.com
+    declared 2026-11-23T15:19:45Z  lag 54 min  "Authentication service degraded."
+2026-11-23  Atlassian  first 2026-11-23T14:25:00Z  developer.status.atlassian.com
+    declared 2026-11-23T16:08:23Z  lag 1 h 43 min  "Authentication service degraded."
+2026-12-01  GitHub     first 2026-12-01T02:48:00Z  www.githubstatus.com
+    declared 2026-12-01T18:47:18Z  lag 15 h 59 min  "Intermittent Issues with Release Downloads"
+```
+
+"Declared" is when the incident was published (`created_at`), not `started_at`,
+which vendors often backdate to the start of the failure. The first public sign
+comes from the case's linked source and is entered by hand; nothing here
+detects outages.
 
 ## Why
 
@@ -88,7 +110,7 @@ rewritten into a Windows path.
 
 ## Other services
 
-The question is not special to Atlassian. `providers.py` asks it of ten more
+The question is not special to Atlassian. `providers.py` asks it of twelve more
 services that publish a public Statuspage feed:
 
 ```bash
@@ -97,7 +119,7 @@ python providers.py check --service github --start 2026-12-01T02:00 --end 2026-1
 ```
 
 Services: `github`, `cloudflare`, `openai`, `claude`, `vercel`, `hubspot`,
-`discord`, `zoom`, `digitalocean`, `shopify`. Times are UTC. `--about` is a word
+`discord`, `zoom`, `digitalocean`, `shopify`, `zid`, `xendit`. Times are UTC. `--about` is a word
 the incident must mention in its name, components or updates.
 
 There are four answers, and the difference between the last two matters:
