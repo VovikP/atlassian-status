@@ -206,3 +206,5 @@
 {"seen_at": "2026-12-06T23:18:24Z", "host": "status.xendit.co", "id": "1y7n82zskly0", "name": "Over-The-Counter Payments - ECPay Loans", "before": null, "after": "degraded_performance"}
 {"seen_at": "2026-12-06T23:18:24Z", "host": "status.xendit.co", "id": "dwtz5ktw3y6l", "name": "Over-The-Counter Payments - Palawan", "before": null, "after": "degraded_performance"}
 {"seen_at": "2026-12-06T23:18:24Z", "host": "status.xendit.co", "id": "dz3wc9tycrcv", "name": "Virtual Account - BANK_TRANSFER", "before": null, "after": "degraded_performance"}
+{"seen_at": "2026-12-07T04:21:59Z", "host": "www.cloudflarestatus.com", "id": "3l8dxwjtgpp6", "name": "Austin, United States - (AUS)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-07T04:21:59Z", "host": "www.cloudflarestatus.com", "id": "shcqh0p22750", "name": "London, United Kingdom - (LHR)", "before": "operational", "after": "under_maintenance"}
