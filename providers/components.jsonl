@@ -208,3 +208,14 @@
 {"seen_at": "2026-12-06T23:18:24Z", "host": "status.xendit.co", "id": "dz3wc9tycrcv", "name": "Virtual Account - BANK_TRANSFER", "before": null, "after": "degraded_performance"}
 {"seen_at": "2026-12-07T04:21:59Z", "host": "www.cloudflarestatus.com", "id": "3l8dxwjtgpp6", "name": "Austin, United States - (AUS)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-07T04:21:59Z", "host": "www.cloudflarestatus.com", "id": "shcqh0p22750", "name": "London, United Kingdom - (LHR)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-07T15:59:40Z", "host": "www.cloudflarestatus.com", "id": "gxjcfyf5pht1", "name": "Baghdad, Iraq - (BGW)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-07T15:59:40Z", "host": "www.cloudflarestatus.com", "id": "3l8dxwjtgpp6", "name": "Austin, United States - (AUS)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-07T15:59:40Z", "host": "www.cloudflarestatus.com", "id": "wc7ysl06xslc", "name": "Dublin, Ireland - (DUB)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-07T15:59:40Z", "host": "www.cloudflarestatus.com", "id": "shcqh0p22750", "name": "London, United Kingdom - (LHR)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-07T15:59:40Z", "host": "www.cloudflarestatus.com", "id": "qwrpqdwqxy7r", "name": "Madrid, Spain - (MAD)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-07T15:59:40Z", "host": "www.cloudflarestatus.com", "id": "4xvd68d7k70c", "name": "San Jose, United States - (SJC)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-07T15:59:40Z", "host": "www.cloudflarestatus.com", "id": "5ynnmbhcqkv2", "name": "Vientiane, Laos - (VTE)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-07T15:59:40Z", "host": "status.digitalocean.com", "id": "dhcf7lpc5q3z", "name": "NYC1", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-07T15:59:40Z", "host": "status.xendit.co", "id": "nchyw0h9p791", "name": "Disbursement - BCA", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-07T15:59:40Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-07T15:59:40Z", "host": "status.xendit.co", "id": "1y7n82zskly0", "name": "Over-The-Counter Payments - ECPay Loans", "before": "degraded_performance", "after": "operational"}
