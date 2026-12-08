@@ -259,3 +259,37 @@
 {"seen_at": "2026-12-08T04:57:09Z", "host": "status.xendit.co", "id": "nchyw0h9p791", "name": "Disbursement - BCA", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-08T04:57:09Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-08T04:57:09Z", "host": "status.xendit.co", "id": "1y7n82zskly0", "name": "Over-The-Counter Payments - ECPay Loans", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "57ctn3f2qsyj", "name": "Amsterdam, Netherlands - (AMS)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "5nlf038vr3n8", "name": "Almaty, Kazakhstan - (ALA)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "hrvrnvqmb4px", "name": "Canberra, Australia - (CBR)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "3l8dxwjtgpp6", "name": "Austin, United States - (AUS)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "5r6d2zthcqm4", "name": "Hagatna, Guam - (GUM)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "fvqfrchfl8yc", "name": "Sydney, Australia - (SYD)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "d9znrq17k6ny", "name": "Chennai, India - (MAA)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "pxhwtstlbf2j", "name": "Tahiti, French Polynesia - (PPT)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "rbnhbzgld936", "name": "Frankfurt, Germany - (FRA)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "fs644clrg00l", "name": "Luanda, Angola - (LAD)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "3mfmstzmyp8r", "name": "Maputo, Mozambique - (MPM)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "ljllh1921z0m", "name": "Nairobi, Kenya - (NBO)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "srz7zhpwynys", "name": "Guatemala City, Guatemala - (GUA)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "qwrpqdwqxy7r", "name": "Madrid, Spain - (MAD)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "mvbjk0vw3krv", "name": "Miami, United States - (MIA)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "r66zh17lxd91", "name": "Quito, Ecuador - (UIO)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "yd8dc8tlrzxr", "name": "Norfolk, United States - (ORF)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "f95c4c2zcg0t", "name": "Karachi, Pakistan - (KHI)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "3mj4c8m14ncw", "name": "Oklahoma City, United States - (OKC)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "7m2yh22kzgbw", "name": "Sofia, Bulgaria - (SOF)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "y1fgyvh7j26d", "name": "Uberlandia, Brazil - (UDI)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "tlx13trgxf74", "name": "Nagpur, India - (NAG)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "msyl69slj4cy", "name": "Tirana, Albania - (TIA)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "mgy83jclb7m0", "name": "Campos dos Goytacazes, Brazil - (CAW)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "xyrwyzgp3vzc", "name": "Patna, India - (PAT)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "05rpd663qrcp", "name": "St. George's, Grenada - (GND)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "hwd89skfvc58", "name": "Zagreb, Croatia - (ZAG)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "t5lpi0dun1rg", "name": "Monterrey, Mexico - (MTY)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "fhpm9s7sfg3m", "name": "Bishkek, Kyrgyzstan - (FRU)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "96bgq3x3tq93", "name": "Lahore, Pakistan - (LHE)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "cy2hswvcdlb8", "name": "Bhubaneswar, India - (BBI)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "0bnls29mcbkc", "name": "Astana, Kazakhstan - (NQZ)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "www.cloudflarestatus.com", "id": "u7g196hop024", "name": "Nagaon, India - (TEZ)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-08T16:30:16Z", "host": "status.xendit.co", "id": "1y7n82zskly0", "name": "Over-The-Counter Payments - ECPay Loans", "before": "degraded_performance", "after": "operational"}
