@@ -1,0 +1,18 @@
+{
+  "name": "status-forge-jsm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Jira Service Management issue panel: did the vendor named in the request have a declared incident at the time?",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.0",
+    "@forge/bridge": "^7.5.0",
+    "@forge/kvs": "^2.1.4",
+    "@forge/react": "^12.6.1",
+    "@forge/resolver": "^2.0.2",
+    "react": "^18.2.0"
+  }
+}

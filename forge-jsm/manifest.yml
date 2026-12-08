@@ -1,0 +1,33 @@
+modules:
+  # jira:issuePanel also appears on Jira Service Management issues (agent view).
+  # JSM-specific modules (portal request panels) are for the customer portal and are not used here.
+  jira:issuePanel:
+    - key: vendor-status-panel
+      title: Vendor status
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+      resource: main
+      render: native
+      resolver:
+        function: resolver
+  function:
+    - key: resolver
+      handler: resolver.handler
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+permissions:
+  scopes:
+    # Read the summary, description and creation time of the open issue. No write scope.
+    - read:jira-work
+    # Cache of the downloaded public incident files (KVS, one entry per vendor).
+    - storage:app
+  external:
+    fetch:
+      backend:
+        # Public incident data of the status project; the only host the app contacts.
+        - raw.githubusercontent.com
+app:
+  runtime:
+    name: nodejs22.x
+  # Placeholder. forge register writes the real id; replace this line only if the CLI does not.
+  id: ari:cloud:ecosystem::app/REPLACE-WITH-forge-register
