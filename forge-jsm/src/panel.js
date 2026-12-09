@@ -10,6 +10,11 @@ const MAX_BYTES = 8 * 1024 * 1024;
 const MAX_TEXT = 20000; // request text considered for detection
 const META_KEY = "feed:v1:meta";
 const chunkKey = (host) => "feed:v1:inc:" + host;
+// Fresh incidents written by collect.js (scheduled trigger), per host: live:<host> = {fetchedAt, oldestCreatedAt, count}
+const liveMetaKey = (host) => "live:" + host;
+const liveIncKey = (host) => "live:inc:" + host;
+const LIVE_MAX_AGE_MS = 30 * 60 * 1000; // an older live read is not used to raise coverage
+const PAGE_LIMIT = 25; // smallest page size seen (OpenAI 25, the others 50): a feed shorter than this is the whole history
 // Per-host chunks stay far below the 240 KiB KVS value limit (about 25 KB each today).
 const KEEP = ["host", "id", "name", "impact", "status", "created_at", "started_at", "resolved_at", "left_feed_at", "shortlink"];
 
@@ -65,6 +70,49 @@ async function loadFeed({ kvs, fetchText, now, hosts, ttlMs = TTL_MS }) {
   }
 }
 
+// Archive (GitHub files, written every ~12 h) + live (collect.js, every 5 min).
+// Incidents: union by (host,id); the live version wins (fresher status / resolved_at).
+// Coverage: providers.py only promises "every incident created after cov.from, until cov.to".
+// cov[host].to is raised to live.fetchedAt ONLY if all of these hold, otherwise it stays as in the archive:
+//   1. the archive has coverage for the host (live never creates coverage or moves cov.from);
+//   2. the live read is at most LIVE_MAX_AGE_MS old and not from the future;
+//   3. there is no hole between archive and live: the oldest incident in the live feed was created at or
+//      before the archive's cov.to (the feed holds the latest 25-50 incidents, so then every incident created
+//      after cov.to is in it), OR the feed has fewer than PAGE_LIMIT incidents (it is the whole history).
+// An archive incident still open that is absent from the live feed is capped at the archive's cov.to
+// (left_feed_at), as providers.py does for incidents that left a feed: it is not stretched to the new cov.to.
+// Never mutates its input (the arrays and objects may be shared with the KVS-backed cache).
+async function mergeLive({ feed, kvs, hosts, now }) {
+  const cov = { ...feed.cov };
+  let incidents = feed.incidents;
+  for (const host of hosts) {
+    let meta, rows;
+    try {
+      meta = await kvs.get(liveMetaKey(host));
+      rows = await kvs.get(liveIncKey(host));
+      if (!meta || !Array.isArray(rows)) continue;
+      const fetched = m.ts(meta.fetchedAt);
+      const oldest = m.ts(meta.oldestCreatedAt);
+      if (!Number.isInteger(meta.count) || meta.count < 1) continue;
+      rows = rows.filter((r) => r && r.host === host && typeof r.id === "string" && typeof r.created_at === "string")
+        .map((r) => { m.span(r); return slim(r); }); // span() throws on an unparsable timestamp: drop all or nothing
+      const base = cov[host];
+      const fresh = fetched <= now + 60000 && now - fetched <= LIVE_MAX_AGE_MS;
+      // A stale live read, or one older than the archive collection, must not override archive rows (e.g. an
+      // incident the archive already shows resolved): the archive alone answers.
+      if (!fresh || (base && fetched <= m.ts(base.to))) continue;
+      const noHole = base &&(oldest <= m.ts(base.to) || meta.count < PAGE_LIMIT);
+      const raise = fresh && noHole && fetched > m.ts(base.to);
+      const liveIds = new Set(rows.map((r) => r.id));
+      incidents = incidents.filter((i) => i.host !== host || !liveIds.has(i.id)).map((i) =>
+        raise && i.host === host && m.OPEN.includes(i.status) && !i.left_feed_at ? { ...i, left_feed_at: base.to } : i)
+        .concat(rows);
+      if (raise) cov[host] = { ...base, to: m.iso(fetched) };
+    } catch { /* bad live data for this host: the archive alone answers, as before */ }
+  }
+  return { ...feed, incidents, cov };
+}
+
 // A fresh request: the two hours after it are not collected yet, so providers.verdict says NO DATA
 // ("the last collection was ..."). The answer stays NO DATA; the panel only says it in words a
 // support agent can act on: nothing declared as of the last collection, final answer after the window.
@@ -95,7 +143,8 @@ async function buildPanel({ issue, kvs, fetchText, now }) {
   try {
     // The verdict of a young request still moves with every collection: keep the cache short while its window is open.
     const ttlMs = now < created + m.LAG ? PENDING_TTL_MS : TTL_MS;
-    feed = await loadFeed({ kvs, fetchText, now, hosts: services.map((s) => m.SERVICES[s]), ttlMs });
+    const hosts = services.map((s) => m.SERVICES[s]);
+    feed = await mergeLive({ feed: await loadFeed({ kvs, fetchText, now, hosts, ttlMs }), kvs, hosts, now });
   } catch {
     return {
       services: services.map((s) => ({
@@ -125,4 +174,7 @@ async function buildPanel({ issue, kvs, fetchText, now }) {
   return { services: out, notProof: m.NOT_PROOF, created: m.iso(created), feedAsOf: first ? first.to : null, stale: feed.stale };
 }
 
-module.exports = { INCIDENTS_URL, COVERAGE_URL, TTL_MS, PENDING_TTL_MS, MAX_BYTES, loadFeed, buildPanel, parseJsonl };
+module.exports = {
+  INCIDENTS_URL, COVERAGE_URL, TTL_MS, PENDING_TTL_MS, MAX_BYTES, LIVE_MAX_AGE_MS, PAGE_LIMIT,
+  liveMetaKey, liveIncKey, slim, loadFeed, mergeLive, buildPanel, parseJsonl,
+};
