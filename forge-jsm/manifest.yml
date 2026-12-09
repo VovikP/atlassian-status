@@ -25,9 +25,8 @@ permissions:
     fetch:
       backend:
         # Public incident data of the status project; the only host the app contacts.
-        - raw.githubusercontent.com
+        - address: raw.githubusercontent.com
 app:
   runtime:
     name: nodejs22.x
-  # Placeholder. forge register writes the real id; replace this line only if the CLI does not.
-  id: ari:cloud:ecosystem::app/REPLACE-WITH-forge-register
+  id: ari:cloud:ecosystem::app/44d9c205-aff9-42a3-b5ee-e1034e136b47
