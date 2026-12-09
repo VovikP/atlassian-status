@@ -64,6 +64,25 @@ async function loadFeed({ kvs, fetchText, now, hosts, ttlMs = TTL_MS }) {
   }
 }
 
+// A fresh request: the two hours after it are not collected yet, so providers.verdict says NO DATA
+// ("the last collection was ..."). The answer stays NO DATA; the panel only says it in words a
+// support agent can act on: nothing declared as of the last collection, final answer after the window.
+function pending(service, host, created, v, feed) {
+  const c = feed.cov[host];
+  if (v.answer !== "NO DATA" || !c) return null;
+  const first = m.ts(c.from);
+  const last = m.ts(c.to);
+  if (created - m.LAG < first + m.margin(host, feed.incidents) || created + m.LAG <= last) return null;
+  const mins = Math.round(Math.abs(created - last) / 60000);
+  const rel = last <= created ? `${mins} min before this request` : `${mins} min after this request`;
+  const finalAfter = m.iso(created + m.LAG);
+  return {
+    pending: { asOf: m.iso(last), minutesBefore: last <= created ? mins : -mins, finalAfter },
+    reason: `${service} declared no incident in our last collection, ${m.iso(last)} (${rel}). ` +
+      `A final answer needs the record up to ${finalAfter}; open this panel again after that.`,
+  };
+}
+
 // issue = {summary, description (string or ADF), created}
 async function buildPanel({ issue, kvs, fetchText, now }) {
   const text = (String(issue.summary || "") + "\n" + (typeof issue.description === "string"
@@ -86,8 +105,10 @@ async function buildPanel({ issue, kvs, fetchText, now }) {
     const host = m.SERVICES[s];
     // The window is the moment the request was created; verdict adds the two hours of slack.
     const v = m.verdict(host, created, created, null, feed.incidents, feed.cov);
+    const p = pending(s, host, created, v, feed);
     return {
-      service: s, host, answer: v.answer, reason: v.reason,
+      service: s, host, answer: v.answer, reason: p ? p.reason : v.reason,
+      ...(p ? { display: "NOTHING DECLARED YET", pending: p.pending } : {}),
       note: v.answer === "NOT IN FEED" ? m.NOT_IN_FEED_NOTE : null,
       incidents: v.found.map((i) => ({
         name: i.name, status: i.status, impact: i.impact || null,

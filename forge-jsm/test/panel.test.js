@@ -55,7 +55,7 @@ test("request created after the last collection -> NO DATA with reason", async (
   const f = fakes();
   const r = await buildPanel({ issue: issue({ created: "2026-12-08T03:00:00.000+0000" }), ...f, now: Date.parse("2026-12-08T05:00:00Z") });
   assert.equal(r.services[0].answer, "NO DATA");
-  assert.match(r.services[0].reason, /last collection was 2026-12-08T00:00:00Z/);
+  assert.match(r.services[0].reason, /last collection, 2026-12-08T00:00:00Z \(180 min before this request\)/);
 });
 
 test("description in ADF is searched too", async () => {
@@ -138,4 +138,24 @@ test("a missing chunk with no network gives NO DATA, not NOT IN FEED", async () 
   f.fetchText = async () => { throw new Error("offline"); };
   const r = await buildPanel({ issue: issue({}), ...f, now: NOW + 2 * 3600 * 1000 });
   assert.equal(r.services[0].answer, "NO DATA");
+});
+
+test("fresh request: window not over yet -> pending, plain-language reason, no CLI wording", async () => {
+  const f = fakes();
+  const r = await buildPanel({ issue: issue({ created: "2026-12-08T00:20:00.000+0000" }), ...f, now: Date.parse("2026-12-08T00:25:00Z") });
+  const s = r.services[0];
+  assert.equal(s.answer, "NO DATA"); // the verdict itself stays as strong as providers.py
+  assert.equal(s.display, "NOTHING DECLARED YET");
+  assert.deepEqual(s.pending, { asOf: "2026-12-08T00:00:00Z", minutesBefore: 20, finalAfter: "2026-12-08T02:20:00Z" });
+  assert.doesNotMatch(s.reason, /run collect/);
+  assert.match(s.reason, /github declared no incident in our last collection, 2026-12-08T00:00:00Z \(20 min before this request\)/);
+  assert.match(s.reason, /2026-12-08T02:20:00Z/);
+});
+
+test("a request older than the record start is not pending", async () => {
+  const f = fakes();
+  const r = await buildPanel({ issue: issue({ created: "2026-01-02T00:00:00.000+0000" }), ...f, now: Date.parse("2026-12-08T05:00:00Z") });
+  assert.equal(r.services[0].answer, "NO DATA");
+  assert.equal(r.services[0].pending, undefined);
+  assert.equal(r.services[0].display, undefined);
 });

@@ -30,7 +30,7 @@ const App = () => {
       {data.services.map((s) => (
         <Stack key={s.service} space="space.050">
           <Heading size="small">{s.service}</Heading>
-          <Lozenge appearance={APPEARANCE[s.answer] || "default"} isBold>{s.answer}</Lozenge>
+          <Lozenge appearance={s.display ? "default" : (APPEARANCE[s.answer] || "default")} isBold>{s.display || s.answer}</Lozenge>
           {s.reason ? <Text>{s.reason}</Text> : null}
           {s.incidents.map((i, n) => (
             <Stack key={n} space="space.025">
