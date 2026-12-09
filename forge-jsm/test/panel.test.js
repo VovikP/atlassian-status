@@ -68,7 +68,7 @@ test("description in ADF is searched too", async () => {
 
 test("only fixed URLs are fetched and nothing from the request leaves", async () => {
   const f = fakes();
-  await buildPanel({ issue: issue({ summary: "GitHub secret-customer-name" }), ...f, now: Date.parse("2026-12-08T05:00:00Z") });
+  await buildPanel({ issue: issue({ summary: "GitHub API secret-customer-name" }), ...f, now: Date.parse("2026-12-08T05:00:00Z") });
   assert.deepEqual(f.calls.sort(), [COVERAGE_URL, INCIDENTS_URL].sort());
   assert.ok(f.calls.every((u) => u.startsWith("https://raw.githubusercontent.com/VovikP/atlassian-status/master/providers/")));
 });
@@ -158,4 +158,32 @@ test("a request older than the record start is not pending", async () => {
   assert.equal(r.services[0].answer, "NO DATA");
   assert.equal(r.services[0].pending, undefined);
   assert.equal(r.services[0].display, undefined);
+});
+
+// Fresh request: the window is not closed yet, so the verdict is still moving. A one-hour cache would hide
+// a collection that landed ten minutes after the first look; a closed window can keep the long cache.
+test("open window (request younger than LAG): cache lasts only PENDING_TTL_MS", async () => {
+  const f = fakes();
+  const created = "2026-12-08T04:00:00.000+0000";
+  const now = Date.parse("2026-12-08T05:00:00Z"); // 1 h after creation, LAG is 2 h
+  await buildPanel({ issue: issue({ created }), ...f, now });
+  assert.equal(f.calls.length, 2);
+  await buildPanel({ issue: issue({ created }), ...f, now: now + 4 * 60000 });
+  assert.equal(f.calls.length, 2, "4 min later: still cached");
+  await buildPanel({ issue: issue({ created }), ...f, now: now + 11 * 60000 });
+  assert.equal(f.calls.length, 4, "11 min later: downloaded again");
+});
+
+test("closed window (request older than LAG): the one-hour cache stays", async () => {
+  const f = fakes();
+  const created = "2026-12-08T01:00:00.000+0000";
+  const now = Date.parse("2026-12-08T05:00:00Z"); // 4 h after creation
+  await buildPanel({ issue: issue({ created }), ...f, now });
+  await buildPanel({ issue: issue({ created }), ...f, now: now + 11 * 60000 });
+  assert.equal(f.calls.length, 2);
+});
+
+test("PENDING_TTL_MS is at most 10 minutes", () => {
+  const { PENDING_TTL_MS } = require("../src/panel");
+  assert.ok(PENDING_TTL_MS > 0 && PENDING_TTL_MS <= 10 * 60000);
 });

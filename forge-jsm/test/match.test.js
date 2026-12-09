@@ -121,3 +121,91 @@ test("mentions ignores updates without a text body", () => {
   assert.ok(!m.mentions(inc, "undefined"));
   assert.ok(!m.mentions(inc, "null"));
 });
+
+// ---- false-positive table (owner review 09.12): [text, expected services] ----
+const CASES = [
+  // claude: a person's name is not the vendor
+  ["Claude Dupont asked for a refund", []],
+  ["Hi Claude, please check the invoice", []],
+  ["Claude API returns 529", ["claude"]],
+  ["claude.ai is down", ["claude"]],
+  ["Anthropic API overloaded", ["claude"]],
+  ["Claude Code fails with a timeout", ["claude"]],
+  ["Claude is down for our team", ["claude"]],
+  // discord: the English word is not the vendor
+  ["There is discord between teams about the release", []],
+  ["Discord bot is offline", ["discord"]],
+  ["discord.com is not reachable", ["discord"]],
+  ["Discord webhook returns 429", ["discord"]],
+  // github: a link to the customer's own repo is not a verdict
+  ["see https://github.com/acme/app/pull/5", []],
+  ["see https://github.com/acme/app/pull/5 and https://api.github.com/repos/acme/app", []],
+  ["GitHub Actions failing", ["github"]],
+  ["github.com is down", ["github"]],
+  ["can't push to GitHub", ["github"]],
+  ["GitHub API 503", ["github"]],
+  ["see https://github.com/acme/app/pull/5 - GitHub Actions failing", ["github"]],
+  ["https://www.githubstatus.com", ["github"]],
+  // openai
+  ["Our open AI-powered search is slow to configure", []],
+  ["We use open AI models for ranking", []],
+  ["OpenAI-compatible endpoint of our vendor", []],
+  ["OpenAI API returns 500", ["openai"]],
+  ["ChatGPT is down", ["openai"]],
+  // zoom
+  ["Zoom the image to fit", []],
+  ["Zoom into the meeting view of the map", []],
+  ["Zoom Meetings API 500", ["zoom"]],
+  ["Zoom outage during the call", ["zoom"]],
+  // shopify / vercel / hubspot: only the vendor, not the customer's own links
+  ["see https://admin.shopify.com/store/acme/orders/1", []],
+  ["Shopify checkout fails with 503", ["shopify"]],
+  ["staging at https://acme-app.vercel.app/login returns 404", []],
+  ["Vercel deploy fails", ["vercel"]],
+  ["open https://app.hubspot.com/contacts/123/contact/4", []],
+  ["HubSpot webhook not delivered", ["hubspot"]],
+  ["https://status.hubspot.com/incidents/abc", ["hubspot"]],
+];
+for (const [text, want] of CASES) {
+  test(`detect: ${JSON.stringify(text)} -> ${JSON.stringify(want)}`, () => {
+    assert.deepEqual(d(text), want);
+  });
+}
+
+test("adfText leaves out mention nodes (a person's display name is not a service)", () => {
+  const adf = { type: "doc", content: [{ type: "paragraph", content: [
+    { type: "mention", attrs: { id: "x", text: "@Claude Dupont" } },
+    { type: "text", text: " please take a look" },
+  ] }] };
+  assert.doesNotMatch(m.adfText(adf), /Claude/);
+  assert.deepEqual(d(m.adfText(adf)), []);
+});
+
+test("detect: general fault words next to the name", () => {
+  assert.deepEqual(d("we have a problem with GitHub"), ["github"]);
+  assert.deepEqual(d("Claude Dupont fails to log in"), []);
+});
+
+test("detect: real wordings that were missed (rate limit, join, crash, 'is slow')", () => {
+  assert.deepEqual(d("GitHub rate limit"), ["github"]);
+  assert.deepEqual(d("Claude rate limit"), ["claude"]);
+  assert.deepEqual(d("Cannot join Zoom"), ["zoom"]);
+  assert.deepEqual(d("Zoom crashes"), ["zoom"]);
+  assert.deepEqual(d("Claude is slow"), ["claude"]);
+  assert.deepEqual(d("Claude keeps timing out"), ["claude"]);
+  // still silent for a person and for a plain word
+  assert.deepEqual(d("Claude is a colleague of mine"), []);
+  assert.deepEqual(d("Claude Dupont crashes the meeting room booking"), []);
+});
+
+test("detect: status pages are never stripped as own links", () => {
+  assert.deepEqual(d("https://www.githubstatus.com/incidents/abc"), ["github"]);
+  assert.deepEqual(d("https://status.github.com/messages"), ["github"]);
+  assert.deepEqual(d("https://status.vercel.com/"), ["vercel"]);
+});
+
+test("detect: no catastrophic backtracking on 20 KB of separators and words", () => {
+  const t0 = Date.now();
+  for (const s of ["claude" + " ,".repeat(10000), "zoom a b c d ".repeat(1500), "api ".repeat(5000) + "github", "discord" + "-".repeat(20000)]) d(s);
+  assert.ok(Date.now() - t0 < 500);
+});

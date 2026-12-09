@@ -11,7 +11,7 @@ and one of MATCH / INCIDENT OPEN / NOT IN FEED / NO DATA. Logic is a 1:1 port of
 Ticket data is not sent outside Atlassian (the Forge function runs on Atlassian's infrastructure). The app downloads only two public files
 (`providers/incidents.jsonl`, `providers/coverage.json` from raw.githubusercontent.com, fixed URLs)
 and matches them inside the Forge function. The service name, ticket text and timestamp are
-never sent anywhere. Scopes: `read:jira-work`, `storage:app` (hourly cache). No write scope.
+never sent anywhere. Scopes: `read:jira-work`, `storage:app` (cache: 1 h, 5 min while the request window is open). No write scope.
 
 ## Covered services
 

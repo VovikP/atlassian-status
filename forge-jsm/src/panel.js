@@ -4,7 +4,8 @@ const m = require("./match");
 const BASE = "https://raw.githubusercontent.com/VovikP/atlassian-status/master/providers/";
 const INCIDENTS_URL = BASE + "incidents.jsonl"; // fixed URLs: nothing from the request is ever put in a URL
 const COVERAGE_URL = BASE + "coverage.json";
-const TTL_MS = 60 * 60 * 1000; // collect runs about hourly; one hour is fresh enough
+const TTL_MS = 60 * 60 * 1000; // closed window: the record around the request no longer changes much
+const PENDING_TTL_MS = 5 * 60 * 1000; // open window (request younger than LAG): re-read often, so a new collection shows within minutes
 const MAX_BYTES = 8 * 1024 * 1024;
 const MAX_TEXT = 20000; // request text considered for detection
 const META_KEY = "feed:v1:meta";
@@ -92,7 +93,9 @@ async function buildPanel({ issue, kvs, fetchText, now }) {
   const created = m.ts(issue.created);
   let feed;
   try {
-    feed = await loadFeed({ kvs, fetchText, now, hosts: services.map((s) => m.SERVICES[s]) });
+    // The verdict of a young request still moves with every collection: keep the cache short while its window is open.
+    const ttlMs = now < created + m.LAG ? PENDING_TTL_MS : TTL_MS;
+    feed = await loadFeed({ kvs, fetchText, now, hosts: services.map((s) => m.SERVICES[s]), ttlMs });
   } catch {
     return {
       services: services.map((s) => ({
@@ -122,4 +125,4 @@ async function buildPanel({ issue, kvs, fetchText, now }) {
   return { services: out, notProof: m.NOT_PROOF, created: m.iso(created), feedAsOf: first ? first.to : null, stale: feed.stale };
 }
 
-module.exports = { INCIDENTS_URL, COVERAGE_URL, TTL_MS, MAX_BYTES, loadFeed, buildPanel, parseJsonl };
+module.exports = { INCIDENTS_URL, COVERAGE_URL, TTL_MS, PENDING_TTL_MS, MAX_BYTES, loadFeed, buildPanel, parseJsonl };

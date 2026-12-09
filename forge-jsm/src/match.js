@@ -107,29 +107,91 @@ function verdict(host, start, end, about, incidents, cov) {
 // ---- service detection in request text ----------------------------------
 // Word boundaries are ASCII (\b), so Cyrillic endings ("GitHub-ом") still match
 // and "githubusercontent" or "claudette" do not.
+//
+// Three kinds of rule, from strict to loose:
+//  1. UNSURE names that are also plain words or people ("Claude", "discord", "zoom",
+//     "zid", "GitHub" links to the client's own repo): need a product/technical word
+//     next to the name (near()) or an unambiguous domain.
+//  2. Distinctive brand names (cloudflare, vercel, hubspot, shopify...): the name alone.
+//  3. Links INTO a vendor's site with a path (github.com/acme/app, *.vercel.app,
+//     admin.shopify.com/store/..) are the client's own pages: removed before matching
+//     (stripOwnLinks). status.* pages and bare domains are kept.
+// "An incident open at the same time is not proof": a wrong detection puts a verdict
+// next to an unrelated request, so when unsure we stay silent.
+
+// words that say "this is about the service being used / being broken"
+const CTX = [
+  "api", "apis", "sdk", "actions?", "outages?", "down", "offline", "unavailable", "unreachable",
+  "status", "incidents?", "webhooks?", "bots?", "login", "log\\s?in", "sign\\s?in", "sso", "oauth",
+  "push\\w*", "clone\\w*", "deploy\\w*", "pages", "copilot", "runners?", "codespaces", "gateway",
+  "returns?", "errors?", "timeouts?", "timed\\s+out", "slow", "degraded", "overloaded",
+  "problems?", "trouble", "fail\\w*", "broken", "not\\s+working",
+  "rate\\s?-?limit\\w*", "limits?", "crash\\w*", "join", "hang\\w*", "timing\\s+out",
+  "5\\d\\d", "429", "integrations?", "checkout", "sync", "meetings?", "calls?", "webinars?",
+].join("|");
+const SEP = "[ \\t,:;\"'()/\\-]+";
+const WORD = "[\\w'\u2019.]+";
+
+// name within `after` words before a context word, or `before` words after one
+function near(name, extra = "", { after = 2, before = 2 } = {}) {
+  const ctx = `(?:${CTX}${extra ? "|" + extra : ""})`;
+  return new RegExp(
+    `\\b${ctx}\\b${SEP}(?:${WORD}${SEP}){0,${before}}${name}|${name}(?:${SEP}${WORD}){0,${after}}${SEP}${ctx}\\b`, "i");
+}
+
+const OWN_LINK_HOSTS = /(?:^|\.)(?:github\.com|vercel\.com|vercel\.app|hubspot\.com|shopify\.com|discord\.com|discord\.gg|claude\.ai|openai\.com|chatgpt\.com|cloudflare\.com|digitalocean\.com)$/i;
+
+// Remove links to the client's own repos, stores, deployments, chats. Status pages
+// (status.*) and bare domains ("github.com is down") stay.
+function stripOwnLinks(text) {
+  return text.replace(/https?:\/\/([^\s/<>"')]+)(\/[^\s<>"')]*)?/gi, (all, host, path) => {
+    const h = host.toLowerCase().replace(/:\d+$/, "");
+    if (/^status\./.test(h) || !OWN_LINK_HOSTS.test(h)) return all;
+    return /\.vercel\.app$/.test(h) || (path && path.length > 1) ? " " : all;
+  });
+}
+
 const ALIASES = {
-  github: [/\bgit\s?hub\b/i],
+  github: [
+    /\bgithubstatus\.com\b/i, /\bstatus\.github\.com\b/i,
+    near("git\\s?hub(?:\\.com)?\\b", "from|to|on|in"),
+    // Ukrainian: "пуш на GitHub", "GitHub не працює"
+    /(?:пуш|клон|вебхук|деплой)\S*\s+(?:на|в|до|з)\s+git\s?hub\b/i,
+    /\bgit\s?hub\b[^\n]{0,40}(?:не працю|недоступн|лежить|збій|помилк|падає)/i,
+  ],
   cloudflare: [/\bcloud\s?flare\b/i],
-  openai: [/\bopen\s?ai\b/i, /\bchat\s?gpt\b/i],
-  claude: [/\bclaude\b/i, /\banthropic\b/i],
+  openai: [
+    /\bopenai\b(?!-compatible)/i, /\bchat\s?gpt\b/i,
+    near("\\bopen\\s+ai\\b(?![-\\w])"), // spaced "Open AI": only with a product word
+  ],
+  claude: [
+    /\banthropic\b/i, /\bclaude\.(?:ai|com)\b/i,
+    // a first name is not the vendor: the next word must be a product, or a fault word
+    /\bclaude\s+(?:code|api|ai|desktop|app|opus|sonnet|haiku|model|models|chat|sdk|apis|web|mobile|\d{3}|is\s+(?:down|unavailable|overloaded|offline))\b/i,
+    near("\\bclaude\\b", "", { after: 0, before: 1 }),
+    // "Claude is slow", "Claude keeps timing out": a linking verb, then a fault word
+    new RegExp(`\\bclaude\\s+(?:is|was|keeps|has\\s+been)\\s+(?:${CTX})\\b`, "i"),
+  ],
   vercel: [/\bvercel\b/i],
   hubspot: [/\bhub\s?spot\b/i],
-  discord: [/\bdiscord\b/i],
-  // "zoom in / zoom out / zoom level" is not the vendor: only unambiguous contexts
+  discord: [
+    /\bdiscord(?:app)?\.(?:com|gg)\b/i, /\bdiscordstatus\.com\b/i,
+    near("\\bdiscord\\b", "servers?|channels?|app|voice|notifications?"),
+  ],
+  // "zoom in / zoom out / zoom level" is not the vendor
   zoom: [
     /\bzoom\.us\b/i,
-    /\bzoom\s+(meetings?|calls?|webinars?|phone|rooms?|app|client|account|link|integration|sdk|api|outage|down)\b/i,
-    /\bZoom\b(?!\s+(in|out|into|level|lens|factor|slider|control|controls|to|on)\b)/, // capitalised only
+    near("\\bzoom\\b(?!\\s+(?:in|out|into|level|lens|factor|slider|controls?|to|on)\\b)", "rooms?|phone|app|client|account|link"),
   ],
   digitalocean: [/\bdigital\s?ocean\b/i],
-  shopify: [/\bshopify\b/i],
+  shopify: [/\bshopify\b/i, /\bshopifystatus\.com\b/i],
   // "zid" is a plain word elsewhere: domain or capitalised name only
   zid: [/\bzid\.sa\b/i, /\bZid\b/],
   xendit: [/\bxendit\b/i],
 };
 
 function detectServices(text) {
-  const t = String(text || "");
+  const t = stripOwnLinks(String(text || ""));
   return Object.keys(SERVICES).filter((s) => ALIASES[s].some((re) => re.test(t)));
 }
 
@@ -139,7 +201,7 @@ function adfText(node, depth = 0) {
   if (typeof node === "string") return node;
   let out = typeof node.text === "string" ? node.text : "";
   if (node.type === "inlineCard" || node.type === "blockCard") out += " " + (node.attrs?.url || "");
-  if (node.type === "mention") out += " " + (node.attrs?.text || "");
+  // mention nodes hold a person's display name ("@Claude Dupont"): not text to detect in
   for (const c of node.content || []) out += adfText(c, depth + 1) + (c.type && c.type !== "text" ? "\n" : "");
   return out;
 }
