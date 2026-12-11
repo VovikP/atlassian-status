@@ -1,0 +1,65 @@
+modules:
+  # jira:issuePanel also appears on Jira Service Management issues (agent view).
+  # JSM-specific modules (portal request panels) are for the customer portal and are not used here.
+  jira:issuePanel:
+    - key: vendor-status-panel
+      title: Vendor status
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+      resource: main
+      render: native
+      resolver:
+        function: resolver
+  # Collects fresh vendor incidents every 5 minutes (the GitHub Actions job runs only about every 12 h).
+  scheduledTrigger:
+    - key: live-collector
+      function: collector
+      interval: fiveMinute
+  function:
+    - key: resolver
+      handler: resolver.handler
+    - key: collector
+      handler: collector.run
+      timeoutSeconds: 60
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+permissions:
+  scopes:
+    # Read the summary, description and creation time of the open issue. No write scope.
+    - read:jira-work
+    # Cache of the downloaded public incident files and of the live collection (KVS, one entry per vendor).
+    - storage:app
+  external:
+    fetch:
+      backend:
+        # Public incident data of the status project (archive files).
+        - address: raw.githubusercontent.com
+        # The 12 vendor status pages of providers.SERVICES (live collection). Requests carry no ticket data.
+        - address: www.githubstatus.com
+          # github: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: www.cloudflarestatus.com
+          # cloudflare: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: status.openai.com
+          # openai: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: status.claude.com
+          # claude: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: www.vercel-status.com
+          # vercel: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: status.hubspot.com
+          # hubspot: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: discordstatus.com
+          # discord: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: www.zoomstatus.com
+          # zoom (stored as status.zoom.us): public Statuspage feed /api/v2/incidents.json, GET only; status.zoom.us itself only redirects here
+        - address: status.digitalocean.com
+          # digitalocean: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: www.shopifystatus.com
+          # shopify: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: status.zid.sa
+          # zid: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: status.xendit.co
+          # xendit: public Statuspage feed /api/v2/incidents.json, GET only
+app:
+  runtime:
+    name: nodejs22.x
+  id: ari:cloud:ecosystem::app/44d9c205-aff9-42a3-b5ee-e1034e136b47
