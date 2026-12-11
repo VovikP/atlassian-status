@@ -1,6 +1,7 @@
 // Live collection of vendor incidents (scheduled trigger). No @forge/* imports: fetchText, kvs and now are injected.
 // Port of collect.v2_record / collect.v2_only: same URL, same row format as providers/incidents.jsonl, so
 // match.verdict works on it unchanged. Only vendor status pages are contacted; nothing from any ticket is involved.
+const crypto = require("crypto");
 const m = require("./match");
 const { slim, liveMetaKey, liveIncKey } = require("./panel");
 
@@ -45,12 +46,21 @@ function parseFeed(host, text) {
   return { rows, count: d.incidents.length, oldestCreatedAt: oldest.created_at };
 }
 
+// Fingerprint of the slim list. Forge bills KVS writes past 0.1 GB a month and every installation runs this
+// collector every 5 minutes, so the list is rewritten only when it changed; the meta row (tens of bytes) every run.
+const hashOf = (slimRows) => crypto.createHash("sha1").update(JSON.stringify(slimRows)).digest("hex");
+
 async function collectOne({ host, fetchText, kvs, now }) {
   const text = await fetchText(urlFor(host), { json: true });
   const { rows, count, oldestCreatedAt } = parseFeed(host, text);
   // Slim like panel.js (the KVS value limit is 240 KiB; update texts are not needed for the verdict).
-  await kvs.set(liveIncKey(host), rows.map(slim));
-  await kvs.set(liveMetaKey(host), { fetchedAt: m.iso(now), oldestCreatedAt, count });
+  const slimRows = rows.map(slim);
+  const hash = hashOf(slimRows);
+  // Only the small meta row is read: reading the list itself every run would spend the KVS read allocation.
+  // The hash is stored in meta only after the list write succeeded, so a matching hash means the list is there.
+  const before = await kvs.get(liveMetaKey(host));
+  if (!before || before.hash !== hash) await kvs.set(liveIncKey(host), slimRows);
+  await kvs.set(liveMetaKey(host), { fetchedAt: m.iso(now), oldestCreatedAt, count, hash });
 }
 
 // One host failing (network, HTTP, format, KVS) never stops the others; its previous live data stays as it was

@@ -90,7 +90,9 @@ test("collectAll writes slim incidents and live:<host> for every host that answe
   const res = await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now });
   assert.deepEqual(res.ok, [GH]);
   assert.equal(res.failed.length, 11);
-  assert.deepEqual(f.store.get(liveMetaKey(GH)), { fetchedAt: "2026-12-09T10:00:00Z", oldestCreatedAt: "2026-12-07T10:00:00Z", count: 2 });
+  const meta = f.store.get(liveMetaKey(GH));
+  assert.deepEqual({ ...meta, hash: undefined }, { fetchedAt: "2026-12-09T10:00:00Z", oldestCreatedAt: "2026-12-07T10:00:00Z", count: 2, hash: undefined });
+  assert.match(meta.hash, /^[0-9a-f]{40}$/);
   const inc = f.store.get(liveIncKey(GH));
   assert.equal(inc.length, 2);
   assert.ok(!("updates" in inc[0]) && !("components" in inc[0]), "slim like panel.js");
@@ -162,4 +164,70 @@ test("zoom: status.zoom.us redirects, so the feed is read from www.zoomstatus.co
   assert.deepEqual(res.ok, [Z]);
   assert.equal(f.store.get(liveIncKey(Z))[0].host, Z);
   assert.deepEqual(f.calls, ["https://www.zoomstatus.com/api/v2/incidents.json"]);
+});
+
+// Forge bills KVS writes past 0.1 GB a month, and every installation runs its own collector every 5 minutes:
+// the incident list may only be rewritten when it changed; the small meta row is written every run.
+function countingKvs(f) {
+  const writes = [];
+  const set = f.kvs.set;
+  f.kvs.set = async (k, v) => { writes.push(k); return set(k, v); };
+  return writes;
+}
+
+test("an unchanged feed does not rewrite the incident list, only the small meta row", async () => {
+  const body = feed([sp("a", "2026-12-07T10:00:00Z"), sp("b", "2026-12-08T10:00:00Z")]);
+  const f = fakes({ [urlFor(GH)]: body });
+  await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now: Date.parse("2026-12-09T10:00:00Z"), hosts: [GH] });
+  const writes = countingKvs(f);
+  await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now: Date.parse("2026-12-09T10:05:00Z"), hosts: [GH] });
+  assert.deepEqual(writes, [liveMetaKey(GH)]);
+  assert.equal(f.store.get(liveMetaKey(GH)).fetchedAt, "2026-12-09T10:05:00Z", "freshness still advances");
+  assert.equal(f.store.get(liveIncKey(GH)).length, 2, "previous list kept");
+});
+
+test("a changed feed rewrites the incident list", async () => {
+  const responses = { [urlFor(GH)]: feed([sp("a", "2026-12-07T10:00:00Z")]) };
+  const f = fakes(responses);
+  await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now: 1, hosts: [GH] });
+  responses[urlFor(GH)] = feed([sp("a", "2026-12-07T10:00:00Z"), sp("n", "2026-12-09T10:00:00Z", { status: "investigating" })]);
+  const writes = countingKvs(f);
+  await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now: 2, hosts: [GH] });
+  assert.deepEqual(writes.sort(), [liveIncKey(GH), liveMetaKey(GH)].sort());
+  assert.equal(f.store.get(liveIncKey(GH)).length, 2);
+});
+
+test("a status change inside an existing incident counts as a change", async () => {
+  const responses = { [urlFor(GH)]: feed([sp("a", "2026-12-07T10:00:00Z", { status: "investigating", resolved_at: null })]) };
+  const f = fakes(responses);
+  await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now: 1, hosts: [GH] });
+  responses[urlFor(GH)] = feed([sp("a", "2026-12-07T10:00:00Z")]);
+  const writes = countingKvs(f);
+  await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now: 2, hosts: [GH] });
+  assert.ok(writes.includes(liveIncKey(GH)));
+  assert.equal(f.store.get(liveIncKey(GH))[0].status, "resolved");
+});
+
+test("a failed list write does not store the new hash, so the next run writes the list again", async () => {
+  const responses = { [urlFor(GH)]: feed([sp("a", "2026-12-07T10:00:00Z")]) };
+  const f = fakes(responses);
+  await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now: 1, hosts: [GH] });
+  responses[urlFor(GH)] = feed([sp("a", "2026-12-07T10:00:00Z"), sp("n", "2026-12-09T10:00:00Z")]);
+  const set = f.kvs.set;
+  f.kvs.set = async (k, v) => { if (k === liveIncKey(GH)) throw new Error("quota"); return set(k, v); };
+  const res = await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now: 2, hosts: [GH] });
+  assert.equal(res.failed.length, 1);
+  f.kvs.set = set;
+  await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now: 3, hosts: [GH] });
+  assert.equal(f.store.get(liveIncKey(GH)).length, 2);
+});
+
+test("a run reads only the small meta row, never the incident list", async () => {
+  const f = fakes({ [urlFor(GH)]: feed([sp("a", "2026-12-07T10:00:00Z")]) });
+  const reads = [];
+  const get = f.kvs.get;
+  f.kvs.get = async (k) => { reads.push(k); return get(k); };
+  await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now: 1, hosts: [GH] });
+  await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now: 2, hosts: [GH] });
+  assert.deepEqual(reads, [liveMetaKey(GH), liveMetaKey(GH)]);
 });
