@@ -460,3 +460,20 @@
 {"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "96bgq3x3tq93", "name": "Lahore, Pakistan - (LHE)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-12T03:58:46Z", "host": "status.zoom.us", "id": "yvbblg5f0rdt", "name": "Knowledge Base", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-12T03:58:46Z", "host": "status.zoom.us", "id": "9mhsm7sbmhnr", "name": "Ticketing", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "www.cloudflarestatus.com", "id": "r9zwq4014pcq", "name": "Christchurch, New Zealand - (CHC)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "www.cloudflarestatus.com", "id": "171wlzvlxttk", "name": "Bogotá, Colombia - (BOG)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "www.cloudflarestatus.com", "id": "2dg91ffn660j", "name": "Dammam, Saudi Arabia - (DMM)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "www.cloudflarestatus.com", "id": "652rf3j94nfv", "name": "Jeddah, Saudi Arabia - (JED)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "www.cloudflarestatus.com", "id": "4cfsv1jrd7d3", "name": "Najaf, Iraq - (NJF)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "www.cloudflarestatus.com", "id": "d8yztxmdkcc0", "name": "Nasiriyah, Iraq - (XNH)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "www.cloudflarestatus.com", "id": "mslkxsqftrnn", "name": "Kolkata, India - (CCU)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "www.cloudflarestatus.com", "id": "17x9hc6l3qzd", "name": "Riga, Latvia - (RIX)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "www.cloudflarestatus.com", "id": "y1fgyvh7j26d", "name": "Uberlandia, Brazil - (UDI)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "www.cloudflarestatus.com", "id": "hwd89skfvc58", "name": "Zagreb, Croatia - (ZAG)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "www.cloudflarestatus.com", "id": "7xlx52krlzcx", "name": "Malang, Indonesia - (MLG)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "www.cloudflarestatus.com", "id": "96bgq3x3tq93", "name": "Lahore, Pakistan - (LHE)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "status.zoom.us", "id": "yvbblg5f0rdt", "name": "Knowledge Base", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "status.zoom.us", "id": "9mhsm7sbmhnr", "name": "Ticketing", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "status.xendit.co", "id": "9yn884skhh8k", "name": "Disbursement - Mandiri", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-12T19:28:47Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
