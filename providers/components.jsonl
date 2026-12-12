@@ -440,3 +440,23 @@
 {"seen_at": "2026-12-11T10:53:42Z", "host": "www.cloudflarestatus.com", "id": "kzh9tkg9kcxd", "name": "Baoji, China - (XIY)", "before": "under_maintenance", "after": "partial_outage"}
 {"seen_at": "2026-12-11T10:53:42Z", "host": "www.cloudflarestatus.com", "id": "f8thsvkzg572", "name": "Kuching, Malaysia - (KCH)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-11T10:53:42Z", "host": "www.cloudflarestatus.com", "id": "7xlx52krlzcx", "name": "Malang, Indonesia - (MLG)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "y12kn5nkvb44", "name": "Amman, Jordan - (AMM)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "3t0npclljyyg", "name": "Ashburn, United States - (IAD)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "03wwgmh4vbnl", "name": "Atlanta, United States - (ATL)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "x3f20ycsm3n5", "name": "Bordeaux, France - (BOD)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "z9v8znl25w0f", "name": "Chicago, United States - (ORD)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "r8ppmb3xm98j", "name": "Dallas, United States - (DFW)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "4m8mfwx124tk", "name": "Manama, Bahrain - (BAH)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "7nm9m8m9txmf", "name": "Helsinki, Finland - (HEL)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "bnjvsmmllkb9", "name": "Lima, Peru - (LIM)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "gdywyg76bgy3", "name": "Jakarta, Indonesia - (CGK)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "mvbjk0vw3krv", "name": "Miami, United States - (MIA)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "7k05x28lndzb", "name": "Porto Alegre, Brazil - (POA)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "grpnztl4pd46", "name": "Newark, United States - (EWR)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "f95c4c2zcg0t", "name": "Karachi, Pakistan - (KHI)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "7rvrsd9g0f1v", "name": "Rio de Janeiro, Brazil - (GIG)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "4xvd68d7k70c", "name": "San Jose, United States - (SJC)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "h75hprrmg1wd", "name": "Kochi, India - (COK)", "before": "partial_outage", "after": "under_maintenance"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "www.cloudflarestatus.com", "id": "96bgq3x3tq93", "name": "Lahore, Pakistan - (LHE)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "status.zoom.us", "id": "yvbblg5f0rdt", "name": "Knowledge Base", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-12T03:58:46Z", "host": "status.zoom.us", "id": "9mhsm7sbmhnr", "name": "Ticketing", "before": "operational", "after": "under_maintenance"}
