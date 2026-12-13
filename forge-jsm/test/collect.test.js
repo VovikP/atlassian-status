@@ -33,9 +33,9 @@ function fakes(responses) {
   };
 }
 
-test("HOSTS are exactly the 12 providers.SERVICES hosts and URLs are the ones providers.py reads", () => {
+test("HOSTS are exactly the 17 providers.SERVICES hosts and URLs are the ones providers.py reads", () => {
   assert.deepEqual(HOSTS, Object.values(m.SERVICES));
-  assert.equal(HOSTS.length, 12);
+  assert.equal(HOSTS.length, 17);
   assert.equal(urlFor(GH), "https://www.githubstatus.com/api/v2/incidents.json");
 });
 
@@ -89,7 +89,7 @@ test("collectAll writes slim incidents and live:<host> for every host that answe
   const f = fakes({ [urlFor(GH)]: feed([sp("a", "2026-12-07T10:00:00Z"), sp("b", "2026-12-08T10:00:00Z")]) });
   const res = await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now });
   assert.deepEqual(res.ok, [GH]);
-  assert.equal(res.failed.length, 11);
+  assert.equal(res.failed.length, 16);
   const meta = f.store.get(liveMetaKey(GH));
   assert.deepEqual({ ...meta, hash: undefined }, { fetchedAt: "2026-12-09T10:00:00Z", oldestCreatedAt: "2026-12-07T10:00:00Z", count: 2, hash: undefined });
   assert.match(meta.hash, /^[0-9a-f]{40}$/);
@@ -139,17 +139,17 @@ test("a failing kvs write for one host is a failure of that host only", async ()
   assert.equal(res.failed[0].host, GH);
 });
 
-test("only the 12 fixed URLs are requested; nothing but the vendor URL goes out", async () => {
+test("only the 17 fixed URLs are requested; nothing but the vendor URL goes out", async () => {
   const f = fakes({});
   await collectAll({ fetchText: f.fetchText, kvs: f.kvs, now: 1 });
   assert.deepEqual(f.calls.sort(), HOSTS.map(urlFor).sort());
 });
 
-test("manifest: egress = raw.githubusercontent.com + exactly the 12 hosts, a fiveMinute scheduledTrigger, scopes unchanged", () => {
+test("manifest: egress = raw.githubusercontent.com + exactly the 17 hosts, a fiveMinute scheduledTrigger, scopes unchanged", () => {
   const y = require("node:fs").readFileSync(require("node:path").join(__dirname, "..", "manifest.yml"), "utf8");
   const addrs = [...y.matchAll(/- address: (\S+)/g)].map((x) => x[1]);
   assert.deepEqual(addrs.slice(1).sort(), HOSTS.map((h) => new URL(urlFor(h)).host).sort());
-  assert.equal(addrs.length, 13);
+  assert.equal(addrs.length, 18);
   assert.ok(addrs.includes("www.zoomstatus.com") && !addrs.includes("status.zoom.us"));
   assert.equal(addrs[0], "raw.githubusercontent.com");
   assert.match(y, /scheduledTrigger:\s*\n\s*- key: \S+\s*\n\s*function: collector\s*\n\s*interval: fiveMinute/);

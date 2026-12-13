@@ -59,6 +59,16 @@ permissions:
           # zid: public Statuspage feed /api/v2/incidents.json, GET only
         - address: status.xendit.co
           # xendit: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: www.tabby-status.com
+          # tabby: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: status.omise.co
+          # omise: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: status.kintone.com
+          # kintone: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: status.services.sansan.com
+          # sansan: public Statuspage feed /api/v2/incidents.json, GET only
+        - address: status.tosspayments.com
+          # tosspayments: public Statuspage feed /api/v2/incidents.json, GET only
 app:
   runtime:
     name: nodejs22.x

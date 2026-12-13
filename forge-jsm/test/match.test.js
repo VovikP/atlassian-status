@@ -3,8 +3,8 @@ const assert = require("node:assert/strict");
 const m = require("../src/match");
 const parity = require("./parity.json");
 
-test("SERVICES has the 12 hosts of providers.SERVICES", () => {
-  assert.equal(Object.keys(m.SERVICES).length, 12);
+test("SERVICES has the 17 hosts of providers.SERVICES", () => {
+  assert.equal(Object.keys(m.SERVICES).length, 17);
   assert.equal(m.SERVICES.github, "www.githubstatus.com");
 });
 
@@ -208,4 +208,16 @@ test("detect: no catastrophic backtracking on 20 KB of separators and words", ()
   const t0 = Date.now();
   for (const s of ["claude" + " ,".repeat(10000), "zoom a b c d ".repeat(1500), "api ".repeat(5000) + "github", "discord" + "-".repeat(20000)]) d(s);
   assert.ok(Date.now() - t0 < 500);
+});
+
+test("new vendors (14.12): tabby only with a payment word or its domain; the rest by name", () => {
+  assert.deepEqual(d("Tabby checkout fails for our customers"), ["tabby"]);
+  assert.deepEqual(d("see tabby-status.com"), ["tabby"]);
+  assert.deepEqual(d("my tabby cat sits on the keyboard"), []);
+  assert.deepEqual(d("Tabby terminal crashes on start"), []);
+  assert.deepEqual(d("Omise charge API returns 500"), ["omise"]);
+  assert.deepEqual(d("kintone app is slow"), ["kintone"]);
+  assert.deepEqual(d("Sansan sync stopped"), ["sansan"]);
+  assert.deepEqual(d("Toss Payments 결제 실패"), ["tosspayments"]);
+  assert.deepEqual(d("토스페이먼츠 결제 오류"), ["tosspayments"]);
 });

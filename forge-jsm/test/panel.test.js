@@ -23,14 +23,14 @@ test("no vendor in the text -> no services, no network", async () => {
   const f = fakes();
   const r = await buildPanel({ issue: issue({ summary: "Printer broken" }), ...f, now: 1 });
   assert.deepEqual(r.services, []);
-  assert.deepEqual(r.covered, ["github", "cloudflare", "openai", "claude", "vercel", "hubspot", "discord", "zoom", "digitalocean", "shopify", "zid", "xendit"]);
+  assert.deepEqual(r.covered, ["github", "cloudflare", "openai", "claude", "vercel", "hubspot", "discord", "zoom", "digitalocean", "shopify", "zid", "xendit", "tabby", "omise", "kintone", "sansan", "tosspayments"]);
   assert.equal(f.calls.length, 0);
 });
 
-test("a vendor-less request lists the 12 covered services", async () => {
+test("a vendor-less request lists the 17 covered services", async () => {
   const f = fakes();
   const r = await buildPanel({ issue: issue({ summary: "Slack is slow" }), ...f, now: 1 });
-  assert.equal(r.covered.length, 12);
+  assert.equal(r.covered.length, 17);
 });
 
 test("incident open at creation -> INCIDENT OPEN with name, published, link and the caveat", async () => {

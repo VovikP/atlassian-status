@@ -20,6 +20,11 @@ const SERVICES = {
   shopify: "www.shopifystatus.com",
   zid: "status.zid.sa",
   xendit: "status.xendit.co",
+  tabby: "www.tabby-status.com",
+  omise: "status.omise.co",
+  kintone: "status.kintone.com",
+  sansan: "status.services.sansan.com",
+  tosspayments: "status.tosspayments.com",
 };
 
 const NOT_PROOF = "An incident open at the same time is not proof of the same failure.";
@@ -188,6 +193,14 @@ const ALIASES = {
   // "zid" is a plain word elsewhere: domain or capitalised name only
   zid: [/\bzid\.sa\b/i, /\bZid\b/],
   xendit: [/\bxendit\b/i],
+  // "tabby" is also a cat and a terminal app: domain, or the word next to a payment term only
+  tabby: [/\btabby\.ai\b/i, /\btabby-status\.com\b/i,
+    // only a payment word counts as context here: generic fault words ("crashes") would catch the Tabby terminal
+    /\btabby\b(?:\W+\w+){0,3}?\W+(?:pay|payments?|checkout|bnpl|instal+ments?|split|merchants?)\b|\b(?:pay|payments?|checkout|bnpl|instal+ments?|split|merchants?)\b(?:\W+\w+){0,3}?\W+tabby\b/i],
+  omise: [/\bomise\b/i, /\bopn\s+payments\b/i],
+  kintone: [/\bkintone\b/i],
+  sansan: [/\bsansan\b/i],
+  tosspayments: [/\btoss\s?payments\b/i, /토스페이먼츠/],
 };
 
 function detectServices(text) {
