@@ -500,3 +500,24 @@
 {"seen_at": "2026-12-13T08:08:47Z", "host": "status.zoom.us", "id": "rsh1v3gbhtsy", "name": "Zoom AI", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-13T08:08:47Z", "host": "status.xendit.co", "id": "9yn884skhh8k", "name": "Disbursement - Mandiri", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-13T08:08:47Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "www.cloudflarestatus.com", "id": "4m8mfwx124tk", "name": "Manama, Bahrain - (BAH)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "www.cloudflarestatus.com", "id": "fs644clrg00l", "name": "Luanda, Angola - (LAD)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "www.cloudflarestatus.com", "id": "7nm9m8m9txmf", "name": "Helsinki, Finland - (HEL)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "www.cloudflarestatus.com", "id": "mslkxsqftrnn", "name": "Kolkata, India - (CCU)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "www.cloudflarestatus.com", "id": "cpp86z6nq4cx", "name": "Constantine, Algeria - (CZL)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "www.cloudflarestatus.com", "id": "ldfjdvf7hr27", "name": "Tampa, United States - (TPA)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.openai.com", "id": "01KX45G1SH21AX5DT93D4HMF0P", "name": "ChatGPT Work", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.zoom.us", "id": "3z7b6jks10hm", "name": "Zoom Meetings", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.zoom.us", "id": "jh6w5p8b9yv9", "name": "Zoom Phone", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.zoom.us", "id": "xtgr15yv6hbn", "name": "Zoom Rooms", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.zoom.us", "id": "vttvjkwmdfps", "name": "Zoom Contact Center", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.zoom.us", "id": "bv38lgqq0cpz", "name": "Cloud Recording", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.zoom.us", "id": "wd4r76v08631", "name": "Translation", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.zoom.us", "id": "t3l1kpn3hwkh", "name": "Transcription", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.zoom.us", "id": "rhmrtnvc7xrt", "name": "Live Streaming", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.zoom.us", "id": "ntdt65v1f9rv", "name": "Meeting Dial-in/Telephony", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.zoom.us", "id": "3ml2fn8g0psv", "name": "Zoom Conference Room Connector", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.zoom.us", "id": "q4msk5dl4bhm", "name": "Zoom Webinars", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.zoom.us", "id": "rsh1v3gbhtsy", "name": "Zoom AI", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.xendit.co", "id": "v0gz719hphtm", "name": "Disbursement - BRI", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-13T23:47:12Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
