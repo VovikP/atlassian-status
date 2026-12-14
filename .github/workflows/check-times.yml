@@ -1,0 +1,23 @@
+name: check-times
+
+# Once a day: where history.json and the v2 feed list the same incident, their
+# times must agree. A red run means the history parser reads some page's time
+# zone wrong, as it did for Trello before 14 Dec 2026. Reads only; commits nothing.
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python collect.py --check-times

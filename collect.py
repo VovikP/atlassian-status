@@ -7,7 +7,7 @@ Full (default) rebuilds from scratch: the v2 API for recent incidents plus the
 deeper history.json archive, back as far as it goes.
 
 Incremental (--incremental) keeps what is already in incidents.jsonl and re-reads
-only the v2 feeds. It is what the hourly job runs. Its real purpose is not speed:
+only the v2 feeds. It is what the scheduled job runs. Its real purpose is not speed:
 it is that a status page can be edited after the fact, and an incident can be
 withdrawn. Each run compares what a page says now against what it said before and
 appends any difference to changes.jsonl. Git keeps the rest - the record of what
@@ -21,7 +21,7 @@ broken API has no single place to look. This builds that place.
 Everything here is public: Statuspage v2 endpoints, no credentials, no probing
 of anyone's site.
 
-Usage:  python collect.py [--hosts-only] [--max-pages N]
+Usage:  python collect.py [--hosts-only] [--max-pages N] [--check-times]
 Output: incidents.jsonl  (one incident per line)
         hosts.json       (the status pages found, with component counts)
 """
@@ -164,6 +164,57 @@ def incidents_for(host, max_pages):
         empty_pages = empty_pages + 1 if got == 0 else 0
         page += 1
     return list(by_id.values())
+
+
+def utc_minute(ts):
+    """An ISO time in UTC, to the minute. Feeds keep the page's own offset
+    (Trello and Shopify -05:00/-04:00, Xendit +07:00), so strings cannot be
+    compared as they are."""
+    t = datetime.datetime.fromisoformat(ts.replace("Z", "+00:00"))
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=datetime.timezone.utc)
+    return t.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M")
+
+
+def time_mismatches(host, v2_rows, months):
+    """Incidents whose history.json time disagrees with the v2 API time.
+
+    The v2 feed carries a real UTC timestamp; history.json carries a local
+    clock reading with a zone label. Where both list the same incident the two
+    must agree to the minute, so any gap means parse_history_ts read the zone
+    wrong, as it did for Trello before 14 Dec 2026. Returns
+    (checked, [(id, history_time, v2_time, raw_timestamp)]).
+    """
+    api = {r["id"]: r["created_at"] for r in v2_rows if r.get("created_at")}
+    checked, bad = 0, []
+    for m in months or []:
+        for i in m.get("incidents", []):
+            want = api.get(i.get("code"))
+            if not want:
+                continue
+            checked += 1
+            got = parse_history_ts(i.get("timestamp"), m.get("year"))
+            if got is None or utc_minute(got) != utc_minute(want):
+                bad.append((i["code"], got, want, i.get("timestamp")))
+    return checked, bad
+
+
+def check_times(hosts):
+    """Compare history.json page 1 with the v2 feed on every page; 1 on any gap."""
+    failed = 0
+    for h in hosts:
+        host = h["host"]
+        rows = v2_only(host)
+        hist = fetch(f"https://{host}/history.json?page=1")
+        if rows is None or not isinstance(hist, dict):
+            print(f"::warning::{host}: could not read both feeds, times not checked")
+            continue
+        checked, bad = time_mismatches(host, rows, hist.get("months"))
+        print(f"  {host:<46} {checked} compared, {len(bad)} wrong")
+        for code, got, want, raw in bad:
+            failed += 1
+            print(f"::error::{host} {code}: history gives {got}, API gives {want} (raw {raw!r})")
+    return 1 if failed else 0
 
 
 def fingerprint(rec):
@@ -368,6 +419,8 @@ def main():
     hosts_path = os.path.join(OUT, "hosts.json")
     hosts = keep_known(hosts, hosts_path)
     live = [h for h in hosts if "alias_of" not in h]
+    if "--check-times" in sys.argv:
+        sys.exit(check_times(live))
     write_atomic(hosts_path, json.dumps(hosts, indent=1))
     print(f"status pages: {len(hosts)} probed hostnames, {len(live)} distinct pages")
     if "--hosts-only" in sys.argv:

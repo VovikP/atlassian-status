@@ -37,6 +37,8 @@ SERVICES = {
     "zoom": "status.zoom.us",
     "digitalocean": "status.digitalocean.com",
     "shopify": "www.shopifystatus.com",
+    # Asked for by PuzariCloud (14 Dec 2026), whose probes saw a Figma 404 window
+    "figma": "status.figma.com",
     # Gulf and Southeast Asia: Saudi e-commerce platform, Indonesian/Philippine payments
     "zid": "status.zid.sa",
     "xendit": "status.xendit.co",

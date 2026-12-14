@@ -237,3 +237,28 @@ class HistoryTimestamps(unittest.TestCase):
 
     def test_unknown_zone_is_none(self):
         self.assertIsNone(collect.parse_history_ts("Jan 2, 10:00 PST", 2020))
+
+
+class HistoryVsApi(unittest.TestCase):
+    """history.json times must match the v2 feed where both list an incident."""
+
+    MONTHS = [{"year": 2026, "incidents": [
+        {"code": "ky3rq11sgjts", "timestamp": "Nov <var data-var='date'>23</var>, "
+         "<var data-var='time'>11:08</var> - <var data-var='time'>15:47</var> EST"},
+        {"code": "only-in-history", "timestamp": "Nov 20, 09:00 EST"},
+    ]}]
+
+    def test_offset_feed_time_matches(self):
+        api = [{"id": "ky3rq11sgjts", "created_at": "2026-11-23T11:08:23.403-05:00"}]
+        self.assertEqual(collect.time_mismatches("t", api, self.MONTHS), (1, []))
+
+    def test_wrong_zone_is_reported(self):
+        # What the pre-fix parser stored: Eastern clock time labelled as UTC.
+        api = [{"id": "ky3rq11sgjts", "created_at": "2026-11-23T11:08:23Z"}]
+        checked, bad = collect.time_mismatches("t", api, self.MONTHS)
+        self.assertEqual((checked, [b[0] for b in bad]), (1, ["ky3rq11sgjts"]))
+
+    def test_unknown_zone_is_reported(self):
+        months = [{"year": 2026, "incidents": [{"code": "x", "timestamp": "Nov 23, 11:08 PST"}]}]
+        api = [{"id": "x", "created_at": "2026-11-23T19:08:00Z"}]
+        self.assertEqual(len(collect.time_mismatches("t", api, months)[1]), 1)
