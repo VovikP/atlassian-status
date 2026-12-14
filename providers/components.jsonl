@@ -521,3 +521,21 @@
 {"seen_at": "2026-12-13T23:47:12Z", "host": "status.zoom.us", "id": "rsh1v3gbhtsy", "name": "Zoom AI", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-13T23:47:12Z", "host": "status.xendit.co", "id": "v0gz719hphtm", "name": "Disbursement - BRI", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-13T23:47:12Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "www.cloudflarestatus.com", "id": "3t0npclljyyg", "name": "Ashburn, United States - (IAD)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "www.cloudflarestatus.com", "id": "171wlzvlxttk", "name": "Bogotá, Colombia - (BOG)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "www.cloudflarestatus.com", "id": "z9v8znl25w0f", "name": "Chicago, United States - (ORD)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "www.cloudflarestatus.com", "id": "r8ppmb3xm98j", "name": "Dallas, United States - (DFW)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "www.cloudflarestatus.com", "id": "4m8mfwx124tk", "name": "Manama, Bahrain - (BAH)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "www.cloudflarestatus.com", "id": "fs644clrg00l", "name": "Luanda, Angola - (LAD)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "www.cloudflarestatus.com", "id": "wtc1p207n9kv", "name": "Las Vegas, United States - (LAS)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "www.cloudflarestatus.com", "id": "gdywyg76bgy3", "name": "Jakarta, Indonesia - (CGK)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "www.cloudflarestatus.com", "id": "f95c4c2zcg0t", "name": "Karachi, Pakistan - (KHI)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "www.cloudflarestatus.com", "id": "bvtc2f85ft3p", "name": "Seattle, United States - (SEA)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "www.cloudflarestatus.com", "id": "dflqb7d1csg7", "name": "Luoyang, China - (LYA)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "status.zoom.us", "id": "ck8c8cm0yhrd", "name": "Calling (Inbound/Outbound)", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "status.zoom.us", "id": "y9q5bf5pd4tm", "name": "Zoom Subscriptions", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "status.xendit.co", "id": "v0gz719hphtm", "name": "Disbursement - BRI", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-14T11:04:39Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "degraded_performance", "after": "operational"}
