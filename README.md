@@ -194,7 +194,13 @@ Stated plainly, because a record that overstates itself is worse than none.
   pages print UTC. The zone label is converted to UTC. Before 14 Dec 2026 the
   188 Trello history rows stored Eastern time labelled as UTC, 4 or 5 hours
   early; found by Jose Franco of RealUptime. History rows are also truncated
-  to the minute.
+  to the minute. A daily job (`python collect.py --check-times`) compares
+  history.json with the v2 feed wherever both list the same incident and fails
+  on any gap.
+- **v2 times keep the page's own offset.** Trello, Shopify and HubSpot write
+  `-05:00`/`-04:00`, Zoom and Discord `-08:00`/`-07:00`, Zid `+03:00`, Xendit
+  `+07:00`; the rest write `Z`. The values are the vendor's, unchanged. Parse
+  them as timestamps before comparing or sorting: as strings they misorder.
 - **Page discovery is by guessing subdomains.** `CANDIDATES` in `collect.py` is a
   list of probes; unknown names 404 and drop out. A status page whose subdomain
   is not in that list is missing. Additions welcome.
