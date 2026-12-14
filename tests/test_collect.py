@@ -217,3 +217,23 @@ class Query(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HistoryTimestamps(unittest.TestCase):
+    """history.json prints local time on some pages; it must land as real UTC."""
+
+    def test_utc_kept(self):
+        raw = "Sep <var data-var='date'>11</var>, <var data-var='time'>07:46</var> UTC"
+        self.assertEqual(collect.parse_history_ts(raw, 2024), "2024-09-11T07:46:00Z")
+
+    def test_trello_est_converted(self):
+        raw = ("Dec <var data-var='date'>6</var>, <var data-var='time'>15:06</var> - "
+               "<var data-var='time'>15:44</var> EST")
+        self.assertEqual(collect.parse_history_ts(raw, 2016), "2016-12-06T20:06:00Z")
+
+    def test_edt_crosses_midnight(self):
+        raw = "Jul <var data-var='date'>31</var>, <var data-var='time'>22:30</var> EDT"
+        self.assertEqual(collect.parse_history_ts(raw, 2019), "2019-08-01T02:30:00Z")
+
+    def test_unknown_zone_is_none(self):
+        self.assertIsNone(collect.parse_history_ts("Jan 2, 10:00 PST", 2020))
