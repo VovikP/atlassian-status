@@ -190,6 +190,11 @@ Stated plainly, because a record that overstates itself is worse than none.
   `Sep <var...>11</var>, 07:46 UTC`; the year comes from the enclosing month
   object. `parse_history_ts` handles this and returns `None` rather than a guess
   when the shape is unfamiliar. The raw string is kept in `raw_timestamp`.
+- **Trello's history.json prints US Eastern time** (`EST`/`EDT`), the other
+  pages print UTC. The zone label is converted to UTC. Before 14 Dec 2026 the
+  188 Trello history rows stored Eastern time labelled as UTC, 4 or 5 hours
+  early; found by Jose Franco of RealUptime. History rows are also truncated
+  to the minute.
 - **Page discovery is by guessing subdomains.** `CANDIDATES` in `collect.py` is a
   list of probes; unknown names 404 and drop out. A status page whose subdomain
   is not in that list is missing. Additions welcome.

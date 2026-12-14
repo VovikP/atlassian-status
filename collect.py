@@ -25,7 +25,7 @@ Usage:  python collect.py [--hosts-only] [--max-pages N]
 Output: incidents.jsonl  (one incident per line)
         hosts.json       (the status pages found, with component counts)
 """
-import json, re, sys, os, time, urllib.request, urllib.error
+import datetime, json, re, sys, os, time, urllib.request, urllib.error
 import concurrent.futures as cf
 
 UA = {"User-Agent": "atlassian-status-index/0.1 (public Statuspage API reader)"}
@@ -61,19 +61,32 @@ def parse_history_ts(raw, year):
     They look like: "Sep <var data-var='date'>11</var>, <var ...>07:46</var> UTC"
     and sometimes a range, "Apr 10, 00:30 - 01:30 UTC". The year lives on the
     enclosing month object, so it has to be passed in. Returns an ISO-8601
-    string, or None if the shape is unfamiliar - never a half-parsed guess.
+    UTC string, or None if the shape is unfamiliar - never a half-parsed guess.
+
+    Most pages print UTC, but Trello's prints US Eastern time ("... EST" or
+    "... EDT"). The zone label at the end is converted, not ignored; an
+    unknown label gives None.
     """
     if not raw or not year:
         return None
-    text = re.sub(r"<[^>]+>", "", raw)
-    m = re.match(r"\s*([A-Z][a-z]{2})\s+(\d{1,2}),\s*(\d{2}):(\d{2})", text)
+    text = re.sub(r"<[^>]+>", "", raw).strip()
+    m = re.match(r"([A-Z][a-z]{2})\s+(\d{1,2}),\s*(\d{2}):(\d{2})", text)
     if not m or m.group(1) not in MONTHS:
+        return None
+    zone = re.search(r"\b([A-Z]{3,4})$", text)
+    offset = HISTORY_ZONES.get(zone.group(1)) if zone else None
+    if offset is None:
         return None
     mon, day, hh, mm = MONTHS[m.group(1)], int(m.group(2)), int(m.group(3)), int(m.group(4))
     try:
-        return f"{int(year):04d}-{mon:02d}-{day:02d}T{hh:02d}:{mm:02d}:00Z"
+        local = datetime.datetime(int(year), mon, day, hh, mm)
     except (TypeError, ValueError):
         return None
+    return (local - datetime.timedelta(hours=offset)).strftime("%Y-%m-%dT%H:%M:00Z")
+
+
+# Zone labels seen at the end of history.json timestamps, as hours from UTC.
+HISTORY_ZONES = {"UTC": 0, "GMT": 0, "EST": -5, "EDT": -4}
 
 
 def fetch(url, tries=3):
