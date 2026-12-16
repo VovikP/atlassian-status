@@ -1,0 +1,89 @@
+{
+ "azure": {
+  "azure:azure": {
+   "message": "No Azure issues detected at this time. For more details, please visit the link below.",
+   "name": "azure",
+   "status": "Available",
+   "title": ""
+  }
+ },
+ "azure-rss": {},
+ "m365-admin-center": {
+  "m365-admin-center:m365-admin-center": {
+   "message": "This site is updated when service issues are preventing tenant administrators from accessing Service health in the Microsoft 365 admin center. Alternatively, customers can reference https://www.twitter.com/MSFT365Status for additional insights into widespread, active incidents.",
+   "name": "m365-admin-center",
+   "status": "Available",
+   "title": ""
+  }
+ },
+ "m365-consumer": {
+  "m365-consumer:ConsumerList": {
+   "message": "",
+   "name": "Microsoft Lists",
+   "status": "Operational",
+   "title": ""
+  },
+  "m365-consumer:CopilotConsumer": {
+   "message": "",
+   "name": "Microsoft Copilot",
+   "status": "Operational",
+   "title": ""
+  },
+  "m365-consumer:M365Consumer": {
+   "message": "",
+   "name": "Microsoft 365 (Consumer)",
+   "status": "Operational",
+   "title": ""
+  },
+  "m365-consumer:OfficeOnlineConsumer": {
+   "message": "",
+   "name": "Office for the web (Consumer)",
+   "status": "Operational",
+   "title": ""
+  },
+  "m365-consumer:OneDriveConsumer": {
+   "message": "",
+   "name": "OneDrive",
+   "status": "Operational",
+   "title": ""
+  },
+  "m365-consumer:Outlook.com": {
+   "message": "",
+   "name": "Outlook.com",
+   "status": "Operational",
+   "title": ""
+  },
+  "m365-consumer:TeamsforLife": {
+   "message": "",
+   "name": "Microsoft Teams Free",
+   "status": "Operational",
+   "title": ""
+  },
+  "m365-consumer:Whiteboard": {
+   "message": "",
+   "name": "Microsoft Whiteboard",
+   "status": "Operational",
+   "title": ""
+  },
+  "m365-consumer:YourPhone": {
+   "message": "",
+   "name": "Phone Link",
+   "status": "Operational",
+   "title": ""
+  },
+  "m365-consumer:microsofttodo": {
+   "message": "",
+   "name": "Microsoft To-Do",
+   "status": "Operational",
+   "title": ""
+  }
+ },
+ "power-platform-admin-center": {
+  "power-platform-admin-center:power-platform-admin-center": {
+   "message": "This site is updated when service issues are preventing tenant administrators from accessing the Power Platform admin center to view Service health status. Alternatively, customers can navigate to the M365 admin center to view the Service health status for the Power Platform services and Dynamics 365 applications.",
+   "name": "power-platform-admin-center",
+   "status": "Available",
+   "title": ""
+  }
+ }
+}
