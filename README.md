@@ -145,6 +145,22 @@ component status change into `providers/components.jsonl`. It sees only what is
 showing when it runs, and the scheduled job runs every few hours at best, so a
 short outage can come and go unseen.
 
+### Microsoft
+
+Microsoft runs no Statuspage, and its public status has no history: it only
+shows the state right now. `microsoft.py` reads it on the same schedule and
+appends every change it sees to `providers/microsoft.jsonl`:
+
+- `status.cloud.microsoft`: consumer Microsoft 365 services, the Microsoft 365
+  admin center post (Microsoft writes there when admins cannot reach Service
+  health, which means a wide enterprise incident), the Power Platform admin
+  center, and an Azure summary;
+- the Azure status RSS, one item per active incident.
+
+The record starts on 16 December 2026. `seen_at` is our time and is only as
+precise as the schedule. `authored_at` is Microsoft's own time when the source
+gives one. Per-tenant Microsoft 365 incidents are not public and are not here.
+
 ## What the index shows
 
 Declared incidents per year, normalised by how many status pages were live that

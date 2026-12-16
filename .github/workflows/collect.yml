@@ -40,6 +40,11 @@ jobs:
       - name: Збір інших сервісів
         run: python providers.py collect || echo "::warning::providers collect failed"
 
+      # Microsoft не має Statuspage і не дає історії: записуємо лише зміни,
+      # які побачили під час запусків. Детально в microsoft.py.
+      - name: Збір Microsoft
+        run: python microsoft.py collect || echo "::warning::microsoft collect failed"
+
       - name: Коміт, якщо є зміни
         run: |
           git config user.name  "atlassian-status bot"
