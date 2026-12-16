@@ -570,3 +570,56 @@
 {"seen_at": "2026-12-15T08:36:03Z", "host": "status.xendit.co", "id": "mdhmy0n3snsx", "name": "Disbursement - BPI", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-15T08:36:03Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-15T08:36:03Z", "host": "status.xendit.co", "id": "3cppxv3ym6b1", "name": "E-Wallets - OVO", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "57ctn3f2qsyj", "name": "Amsterdam, Netherlands - (AMS)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "bm711sgbslfk", "name": "Athens, Greece - (ATH)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "3t0npclljyyg", "name": "Ashburn, United States - (IAD)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "d4nfj71p66fy", "name": "Belém, Brazil - (BEL)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "r9zwq4014pcq", "name": "Christchurch, New Zealand - (CHC)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "171wlzvlxttk", "name": "Bogotá, Colombia - (BOG)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "z9v8znl25w0f", "name": "Chicago, United States - (ORD)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "r8ppmb3xm98j", "name": "Dallas, United States - (DFW)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "4m8mfwx124tk", "name": "Manama, Bahrain - (BAH)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "shcqh0p22750", "name": "London, United Kingdom - (LHR)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "yyvbj9n7zgjb", "name": "Juazeiro do Norte, Brazil - (JDO)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "n3v9x7fj809n", "name": "Manaus, Brazil - (MAO)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "grpnztl4pd46", "name": "Newark, United States - (EWR)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "byh0gc9t4g6m", "name": "Kaohsiung City - (KHH)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "w1br383gmlwj", "name": "Paris, France - (CDG)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "h6pmxs6zl5gc", "name": "Thessaloniki, Greece - (SKG)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "mgy83jclb7m0", "name": "Campos dos Goytacazes, Brazil - (CAW)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "0gh2jr9mdr7v", "name": "Warsaw, Poland - (WAW)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "g3xfb8yfhk9l", "name": "Barranquilla, Colombia - (BAQ)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "www.cloudflarestatus.com", "id": "96bgq3x3tq93", "name": "Lahore, Pakistan - (LHE)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.zoom.us", "id": "vttvjkwmdfps", "name": "Zoom Contact Center", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "rd9bk1557rvw", "name": "Dashboard", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "nchyw0h9p791", "name": "Disbursement - BCA", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "99mp9gb15gqv", "name": "Disbursement - BDO", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "3vkfvs1fpj73", "name": "TH All Destinations", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "cw8kcv010jpt", "name": "Disbursement - UOB", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "t1y48p9y1j6x", "name": "Global Payouts - EUR", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "lnffw2jflxwh", "name": "Disbursement - SPEI", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "24dl1y3yw608", "name": "Dashboard Withdrawals", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "v0gz719hphtm", "name": "Disbursement - BRI", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "mdhmy0n3snsx", "name": "Disbursement - BPI", "before": "degraded_performance", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "2t5whstdyw51", "name": "Global Payouts - GBP", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "997s8rsg67ht", "name": "Batch Payout", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "7km4wgpvc1b9", "name": "Onboarding", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "n8rwv8wt5bd0", "name": "Disbursement - BNI", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "gzhdbps28m61", "name": "Disbursement - GCASH", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "91s0db3qsxsk", "name": "Global Payouts - MYR", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "2332k5jl7r7n", "name": "Autowithdrawal", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "y0b8t880nxnq", "name": "Disbursement - Paymaya", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "p07871pqd1hw", "name": "Disbursement - BSI", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "5p775rrp7zdt", "name": "Batch Disbursements", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "9yn884skhh8k", "name": "Disbursement - Mandiri", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "jmzvrk84vpvg", "name": "Payment Links", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "xwtt37nfh6vr", "name": "Payouts", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "3ry413vkn9wt", "name": "Batch Payout", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "jf8gntq382nq", "name": "Banking as a Service", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "3231p5vdfp5x", "name": "Batch Payout", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "15jj6w8b06fc", "name": "Topup", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "3cppxv3ym6b1", "name": "E-Wallets - OVO", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-16T03:56:54Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "under_maintenance"}
