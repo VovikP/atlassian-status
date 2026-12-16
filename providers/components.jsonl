@@ -645,3 +645,14 @@
 {"seen_at": "2026-12-16T13:13:06Z", "host": "status.xendit.co", "id": "y0b8t880nxnq", "name": "Disbursement - Paymaya", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-16T13:13:06Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-16T13:13:06Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-16T15:14:27Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T15:14:27Z", "host": "www.cloudflarestatus.com", "id": "cscgtg7yfz1b", "name": "Dar es Salaam, Tanzania - (DAR)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-16T15:14:27Z", "host": "www.cloudflarestatus.com", "id": "504hxt9xvdth", "name": "Brasilia, Brazil - (BSB)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T15:14:27Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T15:14:27Z", "host": "www.cloudflarestatus.com", "id": "fvvt1qwvgqq2", "name": "Indianapolis, United States - (IND)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-16T15:14:27Z", "host": "www.cloudflarestatus.com", "id": "nxdg2bbkf525", "name": "Abidjan, Côte d’Ivoire - (ABJ)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-16T15:14:27Z", "host": "www.cloudflarestatus.com", "id": "f95c4c2zcg0t", "name": "Karachi, Pakistan - (KHI)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T15:14:27Z", "host": "www.cloudflarestatus.com", "id": "5ynnmbhcqkv2", "name": "Vientiane, Laos - (VTE)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-16T15:14:27Z", "host": "www.cloudflarestatus.com", "id": "56zs2vmr81l0", "name": "Yerevan, Armenia - (EVN)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-16T15:14:27Z", "host": "status.xendit.co", "id": "n8rwv8wt5bd0", "name": "Disbursement - BNI", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-16T15:14:27Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "under_maintenance", "after": "operational"}
