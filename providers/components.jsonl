@@ -700,3 +700,11 @@
 {"seen_at": "2026-12-17T02:53:08Z", "host": "www.cloudflarestatus.com", "id": "3wk2ykcwwd76", "name": "Marseille, France - (MRS)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-17T02:53:08Z", "host": "www.cloudflarestatus.com", "id": "r66zh17lxd91", "name": "Quito, Ecuador - (UIO)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-17T02:53:08Z", "host": "status.xendit.co", "id": "nmzv6tvc3rbc", "name": "QR Payments - QRPH", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-17T09:22:32Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-17T09:22:32Z", "host": "www.cloudflarestatus.com", "id": "03jl43mg92tk", "name": "Moscow, Russia - (DME)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-17T09:22:32Z", "host": "www.cloudflarestatus.com", "id": "r66zh17lxd91", "name": "Quito, Ecuador - (UIO)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-17T09:22:32Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-17T09:22:32Z", "host": "www.cloudflarestatus.com", "id": "9b9tyrd9x3xr", "name": "Portland, United States - (PDX)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-17T09:22:32Z", "host": "www.cloudflarestatus.com", "id": "755n430pjn1s", "name": "Stockholm, Sweden - (ARN)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-17T09:22:32Z", "host": "www.cloudflarestatus.com", "id": "mgy83jclb7m0", "name": "Campos dos Goytacazes, Brazil - (CAW)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-17T09:22:32Z", "host": "status.xendit.co", "id": "nmzv6tvc3rbc", "name": "QR Payments - QRPH", "before": "degraded_performance", "after": "operational"}
