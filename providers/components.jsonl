@@ -694,3 +694,9 @@
 {"seen_at": "2026-12-16T22:40:17Z", "host": "status.xendit.co", "id": "jf8gntq382nq", "name": "Banking as a Service", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-16T22:40:17Z", "host": "status.xendit.co", "id": "3231p5vdfp5x", "name": "Batch Payout", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-16T22:40:17Z", "host": "status.xendit.co", "id": "15jj6w8b06fc", "name": "Topup", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-17T02:53:08Z", "host": "www.cloudflarestatus.com", "id": "sbk2cql7ktgz", "name": "Mombasa, Kenya - (MBA)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-17T02:53:08Z", "host": "www.cloudflarestatus.com", "id": "ljllh1921z0m", "name": "Nairobi, Kenya - (NBO)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-17T02:53:08Z", "host": "www.cloudflarestatus.com", "id": "wf2gdmxg7cv3", "name": "Hong Kong - (HKG)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-17T02:53:08Z", "host": "www.cloudflarestatus.com", "id": "3wk2ykcwwd76", "name": "Marseille, France - (MRS)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-17T02:53:08Z", "host": "www.cloudflarestatus.com", "id": "r66zh17lxd91", "name": "Quito, Ecuador - (UIO)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-17T02:53:08Z", "host": "status.xendit.co", "id": "nmzv6tvc3rbc", "name": "QR Payments - QRPH", "before": "operational", "after": "degraded_performance"}
