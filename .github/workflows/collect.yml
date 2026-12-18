@@ -75,3 +75,13 @@ jobs:
             sleep 5
           done
           echo "::error::не вдалося запушити після 3 спроб"; exit 1
+
+      # Пінг після вдалого запуску: якщо збирач мовчить понад добу, приходить
+      # сповіщення. URL містить токен, тому він лише в секретах і не друкується.
+      # Без секрету (форки) крок нічого не робить; збій пінгу збір не валить.
+      - name: Heartbeat
+        env:
+          PING_URL: ${{ secrets.REALUPTIME_PING_URL }}
+        run: |
+          if [ -z "$PING_URL" ]; then echo "heartbeat не налаштовано"; exit 0; fi
+          curl -fs -m 15 --retry 3 -o /dev/null "$PING_URL" || echo "::warning::heartbeat ping failed"
