@@ -799,3 +799,10 @@
 {"seen_at": "2026-12-18T15:38:17Z", "host": "status.zoom.us", "id": "glcgf4v63241", "name": "Zoom Phone", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-18T15:38:17Z", "host": "status.zoom.us", "id": "lt0w46q63x5m", "name": "Zoom Contact Center", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-18T15:38:17Z", "host": "status.zoom.us", "id": "q4msk5dl4bhm", "name": "Zoom Webinars", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-18T21:55:38Z", "host": "www.cloudflarestatus.com", "id": "5wnz34mhfhrk", "name": "CDN/Cache", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-18T21:55:38Z", "host": "www.cloudflarestatus.com", "id": "d4nfj71p66fy", "name": "Belém, Brazil - (BEL)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-18T21:55:38Z", "host": "www.cloudflarestatus.com", "id": "1xnjfx08wn5v", "name": "Córdoba, Argentina - (COR)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-18T21:55:38Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-18T21:55:38Z", "host": "www.cloudflarestatus.com", "id": "hk319v924h0m", "name": "Taipei - (TPE)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-18T21:55:38Z", "host": "www.cloudflarestatus.com", "id": "cy2hswvcdlb8", "name": "Bhubaneswar, India - (BBI)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-18T21:55:38Z", "host": "status.zoom.us", "id": "q4msk5dl4bhm", "name": "Zoom Webinars", "before": "degraded_performance", "after": "operational"}
