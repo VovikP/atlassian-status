@@ -809,3 +809,4 @@
 {"seen_at": "2026-12-18T22:07:23Z", "host": "www.cloudflarestatus.com", "id": "vhpdc0y3qty9", "name": "Bangalore, India - (BLR)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-18T22:07:23Z", "host": "status.zoom.us", "id": "glcgf4v63241", "name": "Zoom Phone", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-18T22:07:23Z", "host": "status.zoom.us", "id": "lt0w46q63x5m", "name": "Zoom Contact Center", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-18T23:38:52Z", "host": "status.zoom.us", "id": "vttvjkwmdfps", "name": "Zoom Contact Center", "before": "degraded_performance", "after": "operational"}
