@@ -762,3 +762,27 @@
 {"seen_at": "2026-12-18T02:48:24Z", "host": "status.zoom.us", "id": "n0zfmr0z4dw0", "name": "Zoom Contact Center", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-18T02:48:24Z", "host": "status.zoom.us", "id": "y8ktp5pnbwt3", "name": "Calling (Inbound/Outbound)", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-18T02:48:24Z", "host": "status.zoom.us", "id": "0v35lkyml5gx", "name": "Voice (Inbound/Outbound)", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "mfwf3n729rpy", "name": "Boston, United States - (BOS)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "504hxt9xvdth", "name": "Brasilia, Brazil - (BSB)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "czkjmtw2sv13", "name": "Bucharest, Romania - (OTP)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "h6vp59167bv4", "name": "Durban, South Africa - (DUR)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "dwlvwq5gnym8", "name": "Charlotte, United States - (CLT)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "4n0gb0kh02gf", "name": "Network", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "qshn45g5q59m", "name": "Lisbon, Portugal - (LIS)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "yyvbj9n7zgjb", "name": "Juazeiro do Norte, Brazil - (JDO)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "cl9hc9q83k9n", "name": "Lyon, France - (LYS)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "w1br383gmlwj", "name": "Paris, France - (CDG)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "hr78s04g1r5b", "name": "Kuala Lumpur, Malaysia - (KUL)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "73mbn78m0yzm", "name": "São Paulo, Brazil - (GRU)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "755n430pjn1s", "name": "Stockholm, Sweden - (ARN)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "jzkf1cwss7kt", "name": "Tegucigalpa, Honduras - (TGU)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "www.cloudflarestatus.com", "id": "bjvy4v384csg", "name": "WARP", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "status.zoom.us", "id": "l4vp694cdst7", "name": "Zoom Phone", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "status.zoom.us", "id": "n0zfmr0z4dw0", "name": "Zoom Contact Center", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "status.zoom.us", "id": "s5s5m6flk56z", "name": "Zoom Contact Center", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "status.zoom.us", "id": "y8ktp5pnbwt3", "name": "Calling (Inbound/Outbound)", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "status.zoom.us", "id": "0v35lkyml5gx", "name": "Voice (Inbound/Outbound)", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-18T08:54:30Z", "host": "status.xendit.co", "id": "f9cx4gr9tmvp", "name": "Over-The-Counter Payments - Cebuana", "before": "operational", "after": "degraded_performance"}
