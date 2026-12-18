@@ -806,3 +806,6 @@
 {"seen_at": "2026-12-18T21:55:38Z", "host": "www.cloudflarestatus.com", "id": "hk319v924h0m", "name": "Taipei - (TPE)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-18T21:55:38Z", "host": "www.cloudflarestatus.com", "id": "cy2hswvcdlb8", "name": "Bhubaneswar, India - (BBI)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-18T21:55:38Z", "host": "status.zoom.us", "id": "q4msk5dl4bhm", "name": "Zoom Webinars", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-18T22:07:23Z", "host": "www.cloudflarestatus.com", "id": "vhpdc0y3qty9", "name": "Bangalore, India - (BLR)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-18T22:07:23Z", "host": "status.zoom.us", "id": "glcgf4v63241", "name": "Zoom Phone", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-18T22:07:23Z", "host": "status.zoom.us", "id": "lt0w46q63x5m", "name": "Zoom Contact Center", "before": "under_maintenance", "after": "operational"}
