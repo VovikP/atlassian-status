@@ -842,3 +842,5 @@
 {"seen_at": "2026-12-19T14:44:30Z", "host": "status.zoom.us", "id": "3ml2fn8g0psv", "name": "Zoom Conference Room Connector", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-19T14:44:30Z", "host": "status.zoom.us", "id": "q4msk5dl4bhm", "name": "Zoom Webinars", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-19T14:44:30Z", "host": "status.zoom.us", "id": "rsh1v3gbhtsy", "name": "Zoom AI", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-19T18:54:56Z", "host": "www.cloudflarestatus.com", "id": "0n209sgnr1dp", "name": "Queretaro, Mexico - (QRO)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-19T18:54:56Z", "host": "status.claude.com", "id": "rwppv331jlwc", "name": "claude.ai", "before": "operational", "after": "degraded_performance"}
