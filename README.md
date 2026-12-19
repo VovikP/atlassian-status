@@ -6,8 +6,8 @@ queryable file.
 **3,906 incidents · 19 status pages · 2016-10-03 to 2026-11-23**
 
 Also: the same check for GitHub, Cloudflare, OpenAI, Claude, Vercel, HubSpot,
-Discord, Zoom, DigitalOcean, Shopify, Zid (Saudi Arabia) and Xendit (Southeast
-Asia). See [Other services](#other-services).
+Discord, Zoom, DigitalOcean, Shopify, Zid and Tabby (Gulf), Xendit and Omise
+(Southeast Asia), kintone and Sansan (Japan), TossPayments (Korea). See [Other services](#other-services).
 
 ## Status page lag
 
@@ -110,7 +110,7 @@ rewritten into a Windows path.
 
 ## Other services
 
-The question is not special to Atlassian. `providers.py` asks it of twelve more
+The question is not special to Atlassian. `providers.py` asks it of seventeen more
 services that publish a public Statuspage feed:
 
 ```bash
@@ -119,7 +119,8 @@ python providers.py check --service github --start 2026-12-01T02:00 --end 2026-1
 ```
 
 Services: `github`, `cloudflare`, `openai`, `claude`, `vercel`, `hubspot`,
-`discord`, `zoom`, `digitalocean`, `shopify`, `zid`, `xendit`. Times are UTC. `--about` is a word
+`discord`, `zoom`, `digitalocean`, `shopify`, `zid`, `xendit`, `tabby`, `omise`, `kintone`, `sansan`,
+`tosspayments`. Times are UTC. `--about` is a word
 the incident must mention in its name, components or updates.
 
 There are four answers, and the difference between the last two matters:
