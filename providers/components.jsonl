@@ -863,3 +863,8 @@
 {"seen_at": "2026-12-20T16:13:28Z", "host": "status.xendit.co", "id": "n8rwv8wt5bd0", "name": "Disbursement - BNI", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-20T16:13:28Z", "host": "status.xendit.co", "id": "9yn884skhh8k", "name": "Disbursement - Mandiri", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-20T16:13:28Z", "host": "status.xendit.co", "id": "nmzv6tvc3rbc", "name": "QR Payments - QRPH", "before": "under_maintenance", "after": "degraded_performance"}
+{"seen_at": "2026-12-20T20:10:15Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-20T20:10:15Z", "host": "www.cloudflarestatus.com", "id": "5jlj98tc49b6", "name": "Santo Domingo, Dominican Republic - (SDQ)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-20T20:10:15Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-20T20:10:15Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-20T20:10:15Z", "host": "status.xendit.co", "id": "nmzv6tvc3rbc", "name": "QR Payments - QRPH", "before": "degraded_performance", "after": "operational"}
