@@ -868,3 +868,10 @@
 {"seen_at": "2026-12-20T20:10:15Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-20T20:10:15Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-20T20:10:15Z", "host": "status.xendit.co", "id": "nmzv6tvc3rbc", "name": "QR Payments - QRPH", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-20T23:41:17Z", "host": "www.cloudflarestatus.com", "id": "czwk809chdjt", "name": "Ouagadougou, Burkina Faso - (OUA)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-20T23:41:17Z", "host": "www.cloudflarestatus.com", "id": "f5st51ky316y", "name": "Tunis, Tunisia - (TUN)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-20T23:41:17Z", "host": "status.xendit.co", "id": "nchyw0h9p791", "name": "Disbursement - BCA", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-20T23:41:17Z", "host": "status.xendit.co", "id": "n8rwv8wt5bd0", "name": "Disbursement - BNI", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-20T23:41:17Z", "host": "status.xendit.co", "id": "p07871pqd1hw", "name": "Disbursement - BSI", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-20T23:41:17Z", "host": "status.xendit.co", "id": "9yn884skhh8k", "name": "Disbursement - Mandiri", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-20T23:41:17Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "degraded_performance", "after": "operational"}
