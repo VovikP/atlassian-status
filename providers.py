@@ -42,6 +42,12 @@ SERVICES = {
     # Gulf and Southeast Asia: Saudi e-commerce platform, Indonesian/Philippine payments
     "zid": "status.zid.sa",
     "xendit": "status.xendit.co",
+    # Gulf, Southeast and East Asia (added 14.12.2026, feeds checked live)
+    "tabby": "www.tabby-status.com",
+    "omise": "status.omise.co",
+    "kintone": "status.kintone.com",
+    "sansan": "status.services.sansan.com",
+    "tosspayments": "status.tosspayments.com",
 }
 OPEN = ("investigating", "identified", "monitoring")
 
