@@ -855,3 +855,5 @@
 {"seen_at": "2026-12-20T13:38:14Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-20T13:38:14Z", "host": "www.cloudflarestatus.com", "id": "5jlj98tc49b6", "name": "Santo Domingo, Dominican Republic - (SDQ)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-20T13:38:14Z", "host": "status.xendit.co", "id": "m12c0bhjj4s0", "name": "Virtual Account - Mandiri", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-20T14:42:11Z", "host": "status.xendit.co", "id": "m12c0bhjj4s0", "name": "Virtual Account - Mandiri", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-20T14:42:11Z", "host": "status.xendit.co", "id": "nmzv6tvc3rbc", "name": "QR Payments - QRPH", "before": "operational", "after": "under_maintenance"}
