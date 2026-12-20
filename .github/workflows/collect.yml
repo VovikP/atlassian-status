@@ -78,10 +78,13 @@ jobs:
 
       # Пінг після вдалого запуску: якщо збирач мовчить понад добу, приходить
       # сповіщення. URL містить токен, тому він лише в секретах і не друкується.
+      # Токен іде в заголовку, а не в адресі: адреси осідають у логах серверів.
       # Без секрету (форки) крок нічого не робить; збій пінгу збір не валить.
       - name: Heartbeat
         env:
           PING_URL: ${{ secrets.REALUPTIME_PING_URL }}
         run: |
           if [ -z "$PING_URL" ]; then echo "heartbeat не налаштовано"; exit 0; fi
-          curl -fs -m 15 --retry 3 -o /dev/null "$PING_URL" || echo "::warning::heartbeat ping failed"
+          TOKEN="${PING_URL##*/}"
+          echo "::add-mask::$TOKEN"
+          curl -fs -m 15 --retry 3 -o /dev/null -H "Authorization: Bearer $TOKEN" "${PING_URL%/*}" || echo "::warning::heartbeat ping failed"

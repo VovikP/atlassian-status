@@ -3,11 +3,25 @@
 Every incident Atlassian has published, from all of its status pages, in one
 queryable file.
 
-**3,906 incidents · 19 status pages · 2016-10-03 to 2026-11-23**
+**3,920 entries (3,565 incidents, 355 maintenance notices) · 19 status pages · 2016-10-03 to 2026-12-15**
 
 Also: the same check for GitHub, Cloudflare, OpenAI, Claude, Vercel, HubSpot,
-Discord, Zoom, DigitalOcean, Shopify, Zid (Saudi Arabia) and Xendit (Southeast
-Asia). See [Other services](#other-services).
+Discord, Zoom, DigitalOcean, Shopify, Figma, Zid (Saudi Arabia) and Xendit
+(Southeast Asia). See [Other services](#other-services).
+
+## Who uses it
+
+- **[RealUptime](https://realuptime.io/outages/research/vendor-incident-archive)**
+  publishes a research page built on this archive. Before using it they compared
+  111 records with the vendors' own pages, and all matched. They also found the
+  Trello time zone error described under [Limitations](#limitations).
+
+Using it too? Read
+[`incidents.jsonl`](https://raw.githubusercontent.com/VovikP/atlassian-status/master/incidents.jsonl)
+(Atlassian) or
+[`providers/incidents.jsonl`](https://raw.githubusercontent.com/VovikP/atlassian-status/master/providers/incidents.jsonl)
+(the other services) directly; both update a few times a day. Open an issue if
+you would like to be listed, need another vendor, or find a wrong record.
 
 ## Status page lag
 
