@@ -847,3 +847,4 @@
 {"seen_at": "2026-12-19T21:55:22Z", "host": "www.cloudflarestatus.com", "id": "5jlj98tc49b6", "name": "Santo Domingo, Dominican Republic - (SDQ)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-19T21:55:22Z", "host": "www.cloudflarestatus.com", "id": "73mbn78m0yzm", "name": "São Paulo, Brazil - (GRU)", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-19T21:55:22Z", "host": "www.cloudflarestatus.com", "id": "0n209sgnr1dp", "name": "Queretaro, Mexico - (QRO)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-20T05:39:00Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "operational", "after": "under_maintenance"}
