@@ -67,6 +67,21 @@ def inc_ts(s):
     return (t if t.tzinfo else t.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)
 
 
+def written_at(inc):
+    """When the page's first surviving update was written, or None if unknown.
+
+    created_at is the time a page shows and can be set by hand: Confluence's
+    entry for 23 Nov 2026 shows 15:19, but its first update was written at
+    18:07. Statuspage keeps an update's own created_at apart from the time it
+    displays. We could test that once: a Vercel entry shown as 1 Dec 2026 was
+    still missing from our snapshots until its writing time on 3 Dec.
+    history.json rows have no updates, so for them nothing can be said. If a
+    page deleted its first update, the time here is later than the real one.
+    """
+    times = [inc_ts(u["at"]) for u in inc.get("updates") or [] if u.get("at")]
+    return min(times) if times else None
+
+
 def span(inc):
     """When an incident was open, as far as the record says.
 

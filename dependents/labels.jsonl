@@ -1,0 +1,127 @@
+{"host": "status.appfire.com", "id": "1xclmgm9fgsg", "verdict": "declared", "event": null, "by": "claude-opus", "note": "Refers to ongoing Atlassian incident declared 61 min earlier"}
+{"host": "status.appfire.com", "id": "1xclmgm9fgsg", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "Atlassian auth event already posted"}
+{"host": "status.appfire.com", "id": "8x7q6xgm1wps", "verdict": "undeclared", "event": null, "by": "claude-opus", "note": "Upstream event delivery delays; listed events are search failures and Forge logs"}
+{"host": "status.appfire.com", "id": "8x7q6xgm1wps", "verdict": "undeclared", "event": null, "by": "claude-sonnet", "note": "Upstream Jira event delivery delays; no listed delivery event"}
+{"host": "status.appfire.com", "id": "ffp482l9qy2r", "verdict": "undeclared", "event": null, "by": "claude-opus", "note": "Jira API rate limiting; Atlassian provided a fix; only unrelated Confluence event listed"}
+{"host": "status.appfire.com", "id": "ffp482l9qy2r", "verdict": "undeclared", "event": null, "by": "claude-sonnet", "note": "Rate limiting from Jira; Atlassian contacted and fixed; event unrelated"}
+{"host": "status.appfire.com", "id": "gt6jfdntbhyw", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "Connector outage; cause never stated"}
+{"host": "status.appfire.com", "id": "gt6jfdntbhyw", "verdict": "unclear", "event": null, "by": "claude-sonnet", "note": "Outage with no cause stated"}
+{"host": "status.appfire.com", "id": "vgnvxz8yp30r", "verdict": "own", "event": null, "by": "claude-opus", "note": "Planned Forge migration, customer firewalls; not an outage"}
+{"host": "status.appfire.com", "id": "vgnvxz8yp30r", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Own Forge migration, firewall allowlist"}
+{"host": "status.bitrise.io", "id": "fvnt0zhpnfh4", "verdict": "first", "event": "www.githubstatus.com/pyynvrm1vskw", "by": "claude-opus", "note": "GitHub downloads failing; cites GitHub incident afterwards; unauthenticated timeouts, +41 min"}
+{"host": "status.bitrise.io", "id": "fvnt0zhpnfh4", "verdict": "first", "event": "www.githubstatus.com/pyynvrm1vskw", "by": "claude-sonnet", "note": "Downloads from GitHub failing; GitHub timeout event 41 min later"}
+{"host": "status.circleci.com", "id": "gsyjwybg477g", "verdict": "undeclared", "event": null, "by": "claude-opus", "note": "Postmortem: Bitbucket OAuth changed permission reporting; no event; CircleCI adapted its code"}
+{"host": "status.circleci.com", "id": "gsyjwybg477g", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Bitbucket changed permissions field; CircleCI fixed own parsing"}
+{"host": "status.circleci.com", "id": "shx3q3z0y3g1", "verdict": "first", "event": "jira-software.status.atlassian.com/z5jwblxp9cd7", "by": "claude-opus", "note": "Bitbucket login failures upstream; same auth outage declared 28 min later"}
+{"host": "status.circleci.com", "id": "shx3q3z0y3g1", "verdict": "first", "event": "jira-software.status.atlassian.com/z5jwblxp9cd7", "by": "claude-sonnet", "note": "Upstream Bitbucket login failure; OAuth event 28 min later"}
+{"host": "status.codecov.io", "id": "7f8vzqqtrqrf", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "\"Our OAuth connection for Bitbucket\"; fix implemented, fault not stated"}
+{"host": "status.codecov.io", "id": "7f8vzqqtrqrf", "verdict": "unclear", "event": null, "by": "claude-sonnet", "note": "Bitbucket OAuth issue, cause not stated"}
+{"host": "status.codefortynine.com", "id": "18clr23ntyst", "verdict": "undeclared", "event": null, "by": "claude-opus", "note": "Jira event delays, Atlassian notified; only partner-portal event listed"}
+{"host": "status.codefortynine.com", "id": "18clr23ntyst", "verdict": "undeclared", "event": null, "by": "claude-sonnet", "note": "Jira event delays; Atlassian resolved; no matching event"}
+{"host": "status.codefortynine.com", "id": "1s9rlqy8mmrr", "verdict": "own", "event": null, "by": "claude-opus", "note": "Own extension version with dependency update caused it"}
+{"host": "status.codefortynine.com", "id": "1s9rlqy8mmrr", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Own app deployment dependency update"}
+{"host": "status.codefortynine.com", "id": "84l6f5q53jj4", "verdict": "first", "event": "jira-software.status.atlassian.com/jr6nwpw15dc4", "by": "claude-opus", "note": "Delayed Jira events; dependent later links this webhook delay event"}
+{"host": "status.codefortynine.com", "id": "84l6f5q53jj4", "verdict": "first", "event": "jira-software.status.atlassian.com/jr6nwpw15dc4", "by": "claude-sonnet", "note": "Delayed Jira events; Atlassian webhook delay event next day"}
+{"host": "status.codefortynine.com", "id": "9ktrl22rtgb1", "verdict": "first", "event": "developer.status.atlassian.com/239w0k720tn3", "by": "claude-opus", "note": "Delayed Jira events; dependent later links this event, +117 min"}
+{"host": "status.codefortynine.com", "id": "9ktrl22rtgb1", "verdict": "first", "event": "developer.status.atlassian.com/239w0k720tn3", "by": "claude-sonnet", "note": "Jira event delays; Atlassian webhook event 117 min later"}
+{"host": "status.codefortynine.com", "id": "gkpt43whcqvv", "verdict": "first", "event": "developer.status.atlassian.com/42v8n1lnxzx1", "by": "claude-opus", "note": "Delayed Jira events; postmortem links this event, +663 min"}
+{"host": "status.codefortynine.com", "id": "gkpt43whcqvv", "verdict": "first", "event": "developer.status.atlassian.com/42v8n1lnxzx1", "by": "claude-sonnet", "note": "Jira event delays; Atlassian webhook event 663 min later"}
+{"host": "status.codefortynine.com", "id": "grq9y3kd5rk1", "verdict": "undeclared", "event": null, "by": "claude-opus", "note": "Jira REST API problem; Atlassian confirmed and fixed; no matching event"}
+{"host": "status.codefortynine.com", "id": "grq9y3kd5rk1", "verdict": "undeclared", "event": null, "by": "claude-sonnet", "note": "Jira REST API problem; Atlassian confirmed and fixed; no matching event"}
+{"host": "status.codefortynine.com", "id": "jp33ctbd6z9l", "verdict": "undeclared", "event": null, "by": "claude-opus", "note": "Atlassian confirmed Forge P2 and deployed fix; no matching event"}
+{"host": "status.codefortynine.com", "id": "jp33ctbd6z9l", "verdict": "undeclared", "event": null, "by": "claude-sonnet", "note": "Forge issue; Atlassian P2 and fix; no matching event"}
+{"host": "status.codefortynine.com", "id": "knpbcq0bdvpz", "verdict": "declared", "event": null, "by": "claude-opus", "note": "First update already links Atlassian incident, though listed writing time is later"}
+{"host": "status.codefortynine.com", "id": "knpbcq0bdvpz", "verdict": "first", "event": "developer.status.atlassian.com/0fh1613tw1n7", "by": "claude-sonnet", "note": "Delayed events with Atlassian; Forge trigger delay event 10h later"}
+{"host": "status.codefortynine.com", "id": "l7tk3rw078hv", "verdict": "first", "event": "developer.status.atlassian.com/rlrntm2fw82b", "by": "claude-opus", "note": "Token renewal blamed on Atlassian; dependent links this event, written 41 min later"}
+{"host": "status.codefortynine.com", "id": "l7tk3rw078hv", "verdict": "first", "event": "developer.status.atlassian.com/rlrntm2fw82b", "by": "claude-sonnet", "note": "Token renewal failure escalated; Atlassian Forge incident posted 41 min later"}
+{"host": "status.codefortynine.com", "id": "nnjz9mqrfl44", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "Salesforce datasource linking error; cause never stated"}
+{"host": "status.codefortynine.com", "id": "nnjz9mqrfl44", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Salesforce datasource issue, not Atlassian"}
+{"host": "status.codefortynine.com", "id": "p2l9x93h8cjd", "verdict": "first", "event": "developer.status.atlassian.com/m54l7lhqs6cp", "by": "claude-opus", "note": "Delayed Jira events; dependent later links this event, +292 min"}
+{"host": "status.codefortynine.com", "id": "p2l9x93h8cjd", "verdict": "first", "event": "developer.status.atlassian.com/m54l7lhqs6cp", "by": "claude-sonnet", "note": "Jira event delays; Atlassian webhook delay posted 292 min later"}
+{"host": "status.codefortynine.com", "id": "q2th836cm6k8", "verdict": "own", "event": null, "by": "claude-opus", "note": "Own new app version failed to load"}
+{"host": "status.codefortynine.com", "id": "q2th836cm6k8", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Own deployment broke gadgets"}
+{"host": "status.codefortynine.com", "id": "ssc2k0pfsrf0", "verdict": "declared", "event": null, "by": "claude-opus", "note": "Atlassian OAuth incident already listed 56 min earlier"}
+{"host": "status.codefortynine.com", "id": "ssc2k0pfsrf0", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "Atlassian OAuth event posted 56 min earlier"}
+{"host": "status.cursor.com", "id": "fhvjq1tr18sl", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "Opus 5.5 errors, fix implemented; whose fault not stated"}
+{"host": "status.cursor.com", "id": "fhvjq1tr18sl", "verdict": "undeclared", "event": null, "by": "claude-sonnet", "note": "Anthropic Opus errors; no Claude events"}
+{"host": "status.cursor.com", "id": "ps_4ef1c61bf31169f0", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "GPT model errors; fault not stated, no clearly matching event"}
+{"host": "status.cursor.com", "id": "ps_4ef1c61bf31169f0", "verdict": "undeclared", "event": null, "by": "claude-sonnet", "note": "GPT models degraded; no event matches API timing"}
+{"host": "status.cursor.com", "id": "ysjcf4lrs5y0", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "Anthropic models degraded in Cursor; cause not stated"}
+{"host": "status.cursor.com", "id": "ysjcf4lrs5y0", "verdict": "undeclared", "event": null, "by": "claude-sonnet", "note": "Anthropic degradation; events hours later unrelated"}
+{"host": "status.deepgram.com", "id": "ln49cwtrw36g", "verdict": "undeclared", "event": null, "by": "claude-opus", "note": "OpenAI models failing, Deepgram healthy; listed events are ChatGPT or usage views"}
+{"host": "status.deepgram.com", "id": "ln49cwtrw36g", "verdict": "undeclared", "event": null, "by": "claude-sonnet", "note": "OpenAI models erroring, infra healthy; no matching event"}
+{"host": "status.eazybi.com", "id": "4wj4fxcdg0wd", "verdict": "own", "event": null, "by": "claude-opus", "note": "Time to SLA vendor changed API host requirement; eazyBI fixed"}
+{"host": "status.eazybi.com", "id": "4wj4fxcdg0wd", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Own failure to use regional API host"}
+{"host": "status.eazybi.com", "id": "dlhb0krnkcyw", "verdict": "own", "event": null, "by": "claude-opus", "note": "eazyBI disabled exports itself after its Forge upgrade; own fix"}
+{"host": "status.eazybi.com", "id": "dlhb0krnkcyw", "verdict": "unclear", "event": null, "by": "claude-sonnet", "note": "Forge upgrade invalid exports, own disable; platform bug acknowledged"}
+{"host": "status.eazybi.com", "id": "kg84b4f0bwvk", "verdict": "declared", "event": null, "by": "claude-opus", "note": "First update links Atlassian authentication incident"}
+{"host": "status.eazybi.com", "id": "kg84b4f0bwvk", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "Atlassian auth event posted 36 min earlier"}
+{"host": "status.eazybi.com", "id": "n40cgfzqh70t", "verdict": "declared", "event": null, "by": "claude-opus", "note": "Follows earlier declared Jira missing-fields incident"}
+{"host": "status.eazybi.com", "id": "n40cgfzqh70t", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "Cites Jira incident; missing fields event before"}
+{"host": "status.elevenlabs.io", "id": "01M5FR7B743AB9QZANJCBT86PW", "verdict": "own", "event": null, "by": "claude-opus", "note": "ElevenLabs engineers deployed fix for its MCP"}
+{"host": "status.elevenlabs.io", "id": "01M5FR7B743AB9QZANJCBT86PW", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Own MCP tool fixed by ElevenLabs"}
+{"host": "status.exalate.com", "id": "gl4bmzt839b0", "verdict": "own", "event": null, "by": "claude-opus", "note": "Resource constraint on Exalate hosting server"}
+{"host": "status.exalate.com", "id": "gl4bmzt839b0", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Own hosting server resource constraint"}
+{"host": "status.exalate.com", "id": "rd2t5wn3xhxy", "verdict": "own", "event": null, "by": "claude-opus", "note": "Loops after Exalate's own new Forge app; own fix"}
+{"host": "status.exalate.com", "id": "rd2t5wn3xhxy", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Own forge app update caused looping syncs"}
+{"host": "status.fly.io", "id": "01M78F5YHXG03WMZ4E3MMDTZ4B", "verdict": "own", "event": null, "by": "claude-opus", "note": "Fly.io itself reset GitHub connections"}
+{"host": "status.fly.io", "id": "01M78F5YHXG03WMZ4E3MMDTZ4B", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Own reset of GitHub connections"}
+{"host": "status.getdbt.com", "id": "01M6K9RC8K3RCZZ9FBVSZCNYC4", "verdict": "declared", "event": null, "by": "claude-opus", "note": "GitHub Git operations incident declared 180 min earlier"}
+{"host": "status.getdbt.com", "id": "01M6K9RC8K3RCZZ9FBVSZCNYC4", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "GitHub git operations incident posted earlier"}
+{"host": "status.getdbt.com", "id": "01M7AQMMQ8ZCVHECJZH83E7HPQ", "verdict": "own", "event": null, "by": "claude-opus", "note": "Anthropic-model conversations failed, dbt deployed fix; OpenAI worked"}
+{"host": "status.getdbt.com", "id": "01M7AQMMQ8ZCVHECJZH83E7HPQ", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Anthropic models failing, not OpenAI"}
+{"host": "status.getdbt.com", "id": "01M7JYCWX3RFDNYCE0M6HMH5Q4", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "\"External issue with IP allowlist rules\"; responsible party not named"}
+{"host": "status.getdbt.com", "id": "01M7JYCWX3RFDNYCE0M6HMH5Q4", "verdict": "unclear", "event": null, "by": "claude-sonnet", "note": "External IP allowlist issue, whose fault unstated"}
+{"host": "status.getdbt.com", "id": "01M7V654RPH6ZQD194QV2PKHCA", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "Managed repo integration failures; cause not stated"}
+{"host": "status.getdbt.com", "id": "01M7V654RPH6ZQD194QV2PKHCA", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Own managed repo integration; preventive measures"}
+{"host": "status.getdbt.com", "id": "01M8773CHHJB0CMGEKTSVXZEHP", "verdict": "own", "event": null, "by": "claude-opus", "note": "Own configuration change to GitHub credentials"}
+{"host": "status.getdbt.com", "id": "01M8773CHHJB0CMGEKTSVXZEHP", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Own credential configuration change"}
+{"host": "status.getdbt.com", "id": "01MA5FTXMWW2M67WNE6GAE7VR6", "verdict": "declared", "event": null, "by": "claude-opus", "note": "Same 19:55 UTC GitHub failure, declared 30 min earlier"}
+{"host": "status.getdbt.com", "id": "01MA5FTXMWW2M67WNE6GAE7VR6", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "GitHub network incident posted before dependent wrote"}
+{"host": "status.hashicorp.com", "id": "01M1PRS06XEYC48D769GDVZ0YW", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "HashiCorp fixed Bitbucket workspace errors; cause not stated"}
+{"host": "status.hashicorp.com", "id": "01M1PRS06XEYC48D769GDVZ0YW", "verdict": "unclear", "event": null, "by": "claude-sonnet", "note": "Bitbucket provider errors, cause not stated"}
+{"host": "status.hashicorp.com", "id": "01M9W3KK98B4ENHPNQQ8FFCM7A", "verdict": "own", "event": null, "by": "claude-opus", "note": "HashiCorp's own security suspension and restoration"}
+{"host": "status.hashicorp.com", "id": "01M9W3KK98B4ENHPNQQ8FFCM7A", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Own CI compromise"}
+{"host": "status.incident.io", "id": "01KGF13N88J78TFTW67BHP93TQ", "verdict": "declared", "event": null, "by": "claude-opus", "note": "First update says Atlassian acknowledged the issue"}
+{"host": "status.incident.io", "id": "01KGF13N88J78TFTW67BHP93TQ", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "Atlassian already acknowledged issue on their side"}
+{"host": "status.incident.io", "id": "01KNRJJMQPP8V5V2JRH0X7APZS", "verdict": "declared", "event": null, "by": "claude-opus", "note": "First update links Atlassian's published metastatuspage incident"}
+{"host": "status.incident.io", "id": "01KNRJJMQPP8V5V2JRH0X7APZS", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "Atlassian already published to their status page"}
+{"host": "status.incident.io", "id": "01M84CKM0N0QE3EWWMAQPKHFJ7", "verdict": "first", "event": "jira-software.status.atlassian.com/z5jwblxp9cd7", "by": "claude-opus", "note": "Atlassian auth service errors; Atlassian acknowledged afterwards, +58 min"}
+{"host": "status.incident.io", "id": "01M84CKM0N0QE3EWWMAQPKHFJ7", "verdict": "first", "event": "jira-software.status.atlassian.com/z5jwblxp9cd7", "by": "claude-sonnet", "note": "Atlassian auth errors; auth degraded event 58 min later"}
+{"host": "status.incident.io", "id": "01M8VTRK1P08QJX54CR3S70MTA", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "Jira integration latency, own mitigations; cause not stated"}
+{"host": "status.incident.io", "id": "01M8VTRK1P08QJX54CR3S70MTA", "verdict": "unclear", "event": null, "by": "claude-sonnet", "note": "Jira integration latency, cause not stated"}
+{"host": "status.k15t.com", "id": "5qpsdvcgsmpn", "verdict": "declared", "event": null, "by": "claude-opus", "note": "First update links Atlassian incident"}
+{"host": "status.k15t.com", "id": "5qpsdvcgsmpn", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "Atlassian incident already posted; linked"}
+{"host": "status.k15t.com", "id": "qf83srdt7mph", "verdict": "undeclared", "event": null, "by": "claude-opus", "note": "Atlassian change broke exports; Atlassian hotfix; no matching event"}
+{"host": "status.k15t.com", "id": "qf83srdt7mph", "verdict": "undeclared", "event": null, "by": "claude-sonnet", "note": "Reported to Atlassian; hotfix rolled out; no matching event"}
+{"host": "status.productboard.com", "id": "yq85413cw6py", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "Jira integration issue, fix deployed; cause never stated"}
+{"host": "status.productboard.com", "id": "yq85413cw6py", "verdict": "unclear", "event": null, "by": "claude-sonnet", "note": "No cause stated for Jira integration outage"}
+{"host": "status.refined.com", "id": "8lz9vzvsq3rf", "verdict": "first", "event": "developer.status.atlassian.com/xrbb09mbjqf7", "by": "claude-opus", "note": "Macros broken by Atlassian; links this static macro event, +34 min"}
+{"host": "status.refined.com", "id": "8lz9vzvsq3rf", "verdict": "first", "event": "developer.status.atlassian.com/xrbb09mbjqf7", "by": "claude-sonnet", "note": "Macros broken by Atlassian; macro rendering event 34 min later"}
+{"host": "status.refined.com", "id": "c0sl6hbdjjwy", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "Atlassian fixed it; Connect degradation event may or may not be the login failure"}
+{"host": "status.refined.com", "id": "c0sl6hbdjjwy", "verdict": "first", "event": "developer.status.atlassian.com/fv07669nyqj1", "by": "claude-sonnet", "note": "Login issue with Atlassian fix; Connect degradation event 63 min later"}
+{"host": "status.rootly.com", "id": "98a9ecee-9c5e-4a45-9279-5ef19ba3fbd4", "verdict": "declared", "event": null, "by": "claude-opus", "note": "First update links Atlassian's incident, same minute"}
+{"host": "status.rootly.com", "id": "98a9ecee-9c5e-4a45-9279-5ef19ba3fbd4", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "First update cites Atlassian incident posted same minute"}
+{"host": "status.sanity.io", "id": "d278pkw8cbmk", "verdict": "own", "event": null, "by": "claude-opus", "note": "Customer-leaked Sanity tokens attacked; not a GitHub failure"}
+{"host": "status.sanity.io", "id": "d278pkw8cbmk", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Customer-leaked tokens, not outage"}
+{"host": "status.snyk.io", "id": "cm3jqv064ys0", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "Snyk engineers implemented fix; fault not stated"}
+{"host": "status.snyk.io", "id": "cm3jqv064ys0", "verdict": "unclear", "event": null, "by": "claude-sonnet", "note": "Bitbucket integration degraded, cause not stated"}
+{"host": "status.tempo.io", "id": "01M3WGPCFM8G8001PK97BJ6V7P", "verdict": "declared", "event": null, "by": "claude-opus", "note": "Written after Atlassian's incident, which it cites"}
+{"host": "status.tempo.io", "id": "01M3WGPCFM8G8001PK97BJ6V7P", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "Atlassian reported incident already; matching job processing event earlier"}
+{"host": "status.tempo.io", "id": "01M84M0X5SW1CE9RRGT2QPJVZQ", "verdict": "declared", "event": null, "by": "claude-opus", "note": "First update says Atlassian confirmed; event 69 min earlier"}
+{"host": "status.tempo.io", "id": "01M84M0X5SW1CE9RRGT2QPJVZQ", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "Atlassian auth event already posted"}
+{"host": "status.tempo.io", "id": "01M9XCBNGA6051HMDFXP1DQ15N", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "Slow Tempo-Jira sync fixed; cause not stated"}
+{"host": "status.tempo.io", "id": "01M9XCBNGA6051HMDFXP1DQ15N", "verdict": "unclear", "event": null, "by": "claude-sonnet", "note": "Tempo-Jira sync delay, cause not stated; events don't match"}
+{"host": "status.vanta.com", "id": "ktqw3yk8p155", "verdict": "declared", "event": null, "by": "claude-opus", "note": "Atlassian OAuth incident declared hours earlier"}
+{"host": "status.vanta.com", "id": "ktqw3yk8p155", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "Atlassian auth event hours earlier"}
+{"host": "status.zapier.com", "id": "01M84F2NQPJ62F6XY2CDRW8KEN", "verdict": "first", "event": "jira-software.status.atlassian.com/z5jwblxp9cd7", "by": "claude-opus", "note": "Jira 401/503; later attributed to Jira authentication incident, +14 min"}
+{"host": "status.zapier.com", "id": "01M84F2NQPJ62F6XY2CDRW8KEN", "verdict": "first", "event": "jira-software.status.atlassian.com/z5jwblxp9cd7", "by": "claude-sonnet", "note": "Jira 401/503 errors; auth event 14 min later"}
+{"host": "status.zapier.com", "id": "01M9XG8D7GDQ4DV6ZPGHS59HAB", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "Zapier sign-in registration error; fixed working with Anthropic, fault not stated"}
+{"host": "status.zapier.com", "id": "01M9XG8D7GDQ4DV6ZPGHS59HAB", "verdict": "undeclared", "event": null, "by": "claude-sonnet", "note": "Worked with Anthropic to fix connector; no events"}
+{"host": "www.buildkitestatus.com", "id": "cl7ym1475w3v", "verdict": "own", "event": null, "by": "claude-opus", "note": "Network problem at Buildkite's cloud provider"}
+{"host": "www.buildkitestatus.com", "id": "cl7ym1475w3v", "verdict": "own", "event": null, "by": "claude-sonnet", "note": "Cloud provider network problem"}
+{"host": "www.buildkitestatus.com", "id": "rmr24xv96msz", "verdict": "declared", "event": null, "by": "claude-opus", "note": "Written after GitHub webhooks incident, which it cites"}
+{"host": "www.buildkitestatus.com", "id": "rmr24xv96msz", "verdict": "declared", "event": null, "by": "claude-sonnet", "note": "GitHub webhook incident already posted before"}
+{"host": "www.notion-status.com", "id": "01M5GT4J4EF9Z9R6M4KD9AY21Q", "verdict": "unclear", "event": null, "by": "claude-opus", "note": "Notion tool unavailable in Claude; cause not stated, Connectors event too generic"}
+{"host": "www.notion-status.com", "id": "01M5GT4J4EF9Z9R6M4KD9AY21Q", "verdict": "unclear", "event": null, "by": "claude-sonnet", "note": "Notion MCP tool unavailable, cause not stated"}
+{"host": "status.deepgram.com", "id": "ln49cwtrw36g", "verdict": "unclear", "event": null, "by": "third-reading", "note": "OpenAI's fault is implied, never stated"}

@@ -34,7 +34,7 @@ page.
 |---|---|---|---|
 | 6 Sep 2026 | Chatwork (Japan) | Unstable 16:39–19:40 JST, by Chatwork's own [notice](https://help.chatwork.com/hc/ja/articles/61957395042073) | Same notice: SLA downtime **0 minutes** |
 | 21 Oct 2026 | Salla (Saudi Arabia) | Merchants report 504s on storefronts | [status.salla.com](https://status.salla.com/history/1): 100.00% uptime for every component, Sep–Nov; only scheduled maintenance listed |
-| 23 Nov 2026 | Atlassian | A Forge app vendor saw auth failures at 14:25 UTC ([postmortem](https://statusstack.com/service/codefortynine/incidents/01a20935-e2d3-76c8-98c1-87ababf5d21d)) | Incident opened 15:19 on product pages, 16:08 on the developer page |
+| 23 Nov 2026 | Atlassian | A Forge app vendor saw auth failures at 14:25 UTC ([postmortem](https://statusstack.com/service/codefortynine/incidents/01a20935-e2d3-76c8-98c1-87ababf5d21d)) | Jira posted at 15:19, the developer page at 16:08. Confluence shows 15:19 too, but its first update was written at 18:07 |
 | 1 Dec 2026 | GitHub | First report in [community discussion 214425](https://github.com/orgs/community/discussions/214425) at 02:48 UTC | Incident opened 18:47 UTC |
 
 What this does not show: a late or missing incident is not proof the vendor
@@ -57,17 +57,58 @@ python lag.py              # or --markdown for a table
 
 ```
 2026-11-23  Atlassian  first 2026-11-23T14:25:00Z  confluence.status.atlassian.com
-    declared 2026-11-23T15:19:45Z  lag 54 min  "Authentication service degraded."
+    declared 2026-11-23T18:07:45Z  lag 3 h 42 min  "Authentication service degraded."
+2026-11-23  Atlassian  first 2026-11-23T14:25:00Z  jira-software.status.atlassian.com
+    declared 2026-11-23T15:19:36Z  lag 54 min  "Authentication service degraded."
 2026-11-23  Atlassian  first 2026-11-23T14:25:00Z  developer.status.atlassian.com
     declared 2026-11-23T16:08:23Z  lag 1 h 43 min  "Authentication service degraded."
 2026-12-01  GitHub     first 2026-12-01T02:48:00Z  www.githubstatus.com
     declared 2026-12-01T18:47:18Z  lag 15 h 59 min  "Intermittent Issues with Release Downloads"
 ```
 
-"Declared" is when the incident was published (`created_at`), not `started_at`,
-which vendors often backdate to the start of the failure. The first public sign
+"Declared" is when the first update was written, not the time the page shows
+(`created_at`) or the start it claims (`started_at`). Both can be set by hand
+afterwards. Until 20 Dec 2026 this section used `created_at` and gave 54 minutes
+for Confluence, which was wrong. The first public sign
 comes from the case's linked source and is entered by hand; nothing here
 detects outages.
+
+## Three times for one outage
+
+When a platform breaks, the services built on it often say so on their own
+status pages, sometimes before the platform does. `dependents.py` reads 138 such
+pages and keeps the entries whose first update mentions Atlassian, GitHub,
+Cloudflare, OpenAI or Claude. `clocks.py` then compares when a dependent wrote,
+the time the platform's page shows, and when the platform really wrote.
+
+```bash
+python clocks.py                  # Atlassian, this year
+python clocks.py --platform github --since 2026-10-13
+python clocks.py --backdated      # entries written long after the time they show
+```
+
+As of 20 Dec 2026, for 2026 and Atlassian:
+
+- **7 of 153 declared events were written about first by a dependent**, from
+  about half an hour to 20 hours ahead. On 23 November incident.io reported Jira errors
+  at 14:21 UTC; Jira's page followed at 15:19.
+- **6 more problems were blamed on Atlassian and no declaration is in this
+  record.** In four of them the author says Atlassian shipped the fix.
+- **77 of 1,772 incidents** across all pages here were written more than ten
+  minutes after the time they show. Writing up a short problem afterwards is
+  normal; the time on the page is then just not when customers were told.
+
+How far to trust this:
+
+- Two AI readers (different models) judged each case without seeing the other's
+  answer, and only cases where they agree count. They agreed on 53 of 63. Every
+  verdict and its reason is in `dependents/labels.jsonl`; corrections are welcome.
+- The numbers are a lower bound. Entries written while some other incident was
+  open are not judged, and each feed holds only its latest 50 or so incidents.
+- "No declaration in this record" does not mean a vendor hid anything. Some of
+  these hit only certain apps, and the vendor may have told customers elsewhere.
+- The writing time is the `created_at` of the first surviving update. We could
+  test it against our own snapshots once (Vercel, 1 to 3 Dec 2026) and it held.
 
 ## Why
 
@@ -124,7 +165,7 @@ rewritten into a Windows path.
 
 ## Other services
 
-The question is not special to Atlassian. `providers.py` asks it of twelve more
+The question is not special to Atlassian. `providers.py` asks it of thirteen more
 services that publish a public Statuspage feed:
 
 ```bash
@@ -133,7 +174,7 @@ python providers.py check --service github --start 2026-12-01T02:00 --end 2026-1
 ```
 
 Services: `github`, `cloudflare`, `openai`, `claude`, `vercel`, `hubspot`,
-`discord`, `zoom`, `digitalocean`, `shopify`, `zid`, `xendit`. Times are UTC. `--about` is a word
+`discord`, `zoom`, `digitalocean`, `shopify`, `figma`, `zid`, `xendit`. Times are UTC. `--about` is a word
 the incident must mention in its name, components or updates.
 
 There are four answers, and the difference between the last two matters:

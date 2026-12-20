@@ -14,9 +14,10 @@ Each line of cases.jsonl is one case someone can check:
   provider    or one service from providers.py, e.g. "github"
   about       optional word the incident must mention
 
-"Declared" is the moment the incident was published (created_at), never
-started_at: vendors backdate started_at to when the failure began, which would
-hide the very delay this measures. An incident counts if it was published from
+"Declared" is the moment the first update was written (report.written_at). Where
+a row has no updates it is created_at. Never started_at, and not created_at when
+we know better: both can be set by hand to an earlier time, which would hide the
+very delay this measures. An incident counts if it was published from
 two hours before first_seen to 48 hours after it.
 
 What a row cannot tell you: that the incident found is the same failure. It is
@@ -34,7 +35,7 @@ AFTER = timedelta(hours=48)
 
 
 def published(inc):
-    return report.inc_ts(inc["created_at"])
+    return report.written_at(inc) or report.inc_ts(inc["created_at"])
 
 
 def first_declared(rows, first_seen, about, host_ok):

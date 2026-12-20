@@ -45,6 +45,11 @@ jobs:
       - name: Збір Microsoft
         run: python microsoft.py collect || echo "::warning::microsoft collect failed"
 
+      # Сторінки сервісів, що залежать від великих платформ: беремо лише записи,
+      # які в першому ж тексті згадують платформу. Детально в dependents.py.
+      - name: Збір залежних сервісів
+        run: python dependents.py collect || echo "::warning::dependents collect failed"
+
       - name: Коміт, якщо є зміни
         run: |
           git config user.name  "atlassian-status bot"
@@ -52,6 +57,7 @@ jobs:
           git add incidents.jsonl hosts.json feed_state.json
           [ -f changes.jsonl ] && git add changes.jsonl
           [ -d providers ] && git add providers
+          [ -f dependents/reports.jsonl ] && git add dependents/reports.jsonl
           # Тиша — нормальний стан: більшість годин Atlassian нічого не змінює.
           # Тому порожній діф не є помилкою, на відміну від app-uptime.
           if git diff --staged --quiet; then
