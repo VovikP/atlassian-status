@@ -848,3 +848,7 @@
 {"seen_at": "2026-12-19T21:55:22Z", "host": "www.cloudflarestatus.com", "id": "73mbn78m0yzm", "name": "São Paulo, Brazil - (GRU)", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-19T21:55:22Z", "host": "www.cloudflarestatus.com", "id": "0n209sgnr1dp", "name": "Queretaro, Mexico - (QRO)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-20T05:39:00Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-20T11:10:44Z", "host": "www.cloudflarestatus.com", "id": "909kg1632zb3", "name": "Kingston, Jamaica - (KIN)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-20T11:10:44Z", "host": "www.cloudflarestatus.com", "id": "5jlj98tc49b6", "name": "Santo Domingo, Dominican Republic - (SDQ)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-20T11:10:44Z", "host": "status.xendit.co", "id": "p07871pqd1hw", "name": "Disbursement - BSI", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-20T11:10:44Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
