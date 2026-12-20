@@ -857,3 +857,9 @@
 {"seen_at": "2026-12-20T13:38:14Z", "host": "status.xendit.co", "id": "m12c0bhjj4s0", "name": "Virtual Account - Mandiri", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-20T14:42:11Z", "host": "status.xendit.co", "id": "m12c0bhjj4s0", "name": "Virtual Account - Mandiri", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-20T14:42:11Z", "host": "status.xendit.co", "id": "nmzv6tvc3rbc", "name": "QR Payments - QRPH", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-20T16:13:28Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-20T16:13:28Z", "host": "www.cloudflarestatus.com", "id": "73mbn78m0yzm", "name": "São Paulo, Brazil - (GRU)", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-20T16:13:28Z", "host": "status.xendit.co", "id": "nchyw0h9p791", "name": "Disbursement - BCA", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-20T16:13:28Z", "host": "status.xendit.co", "id": "n8rwv8wt5bd0", "name": "Disbursement - BNI", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-20T16:13:28Z", "host": "status.xendit.co", "id": "9yn884skhh8k", "name": "Disbursement - Mandiri", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-20T16:13:28Z", "host": "status.xendit.co", "id": "nmzv6tvc3rbc", "name": "QR Payments - QRPH", "before": "under_maintenance", "after": "degraded_performance"}
