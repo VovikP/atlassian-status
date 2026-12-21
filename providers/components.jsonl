@@ -878,3 +878,10 @@
 {"seen_at": "2026-12-21T02:44:25Z", "host": "www.cloudflarestatus.com", "id": "38tc7m3dl7v6", "name": "Budapest, Hungary - (BUD)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-21T02:44:25Z", "host": "www.cloudflarestatus.com", "id": "f5st51ky316y", "name": "Tunis, Tunisia - (TUN)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-21T02:44:25Z", "host": "status.xendit.co", "id": "cw8kcv010jpt", "name": "Disbursement - UOB", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-21T09:47:22Z", "host": "www.cloudflarestatus.com", "id": "5wtvzd626rd8", "name": "Bangkok, Thailand - (BKK)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-21T09:47:22Z", "host": "www.cloudflarestatus.com", "id": "38tc7m3dl7v6", "name": "Budapest, Hungary - (BUD)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-21T09:47:22Z", "host": "www.cloudflarestatus.com", "id": "hk0blp1nxsk6", "name": "Harare, Zimbabwe - (HRE)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-21T09:47:22Z", "host": "www.cloudflarestatus.com", "id": "33b7rn1tln88", "name": "Chengmai, China - (HAK)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-21T09:47:22Z", "host": "www.cloudflarestatus.com", "id": "le3se8ysnsxj", "name": "Wuhan, China - (WUH)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-21T09:47:22Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-21T09:47:22Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
