@@ -885,3 +885,13 @@
 {"seen_at": "2026-12-21T09:47:22Z", "host": "www.cloudflarestatus.com", "id": "le3se8ysnsxj", "name": "Wuhan, China - (WUH)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-21T09:47:22Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-21T09:47:22Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-21T19:32:46Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-21T19:32:46Z", "host": "www.cloudflarestatus.com", "id": "909kg1632zb3", "name": "Kingston, Jamaica - (KIN)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-21T19:32:46Z", "host": "status.claude.com", "id": "rwppv331jlwc", "name": "claude.ai", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-21T19:32:46Z", "host": "status.xendit.co", "id": "nchyw0h9p791", "name": "Disbursement - BCA", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-21T19:32:46Z", "host": "status.xendit.co", "id": "n8rwv8wt5bd0", "name": "Disbursement - BNI", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-21T19:32:46Z", "host": "status.xendit.co", "id": "p07871pqd1hw", "name": "Disbursement - BSI", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-21T19:32:46Z", "host": "status.xendit.co", "id": "9yn884skhh8k", "name": "Disbursement - Mandiri", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-21T19:32:46Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-21T19:32:46Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-21T19:32:46Z", "host": "status.xendit.co", "id": "8bbnns6p9h1f", "name": "Credit/Debit Cards", "before": "operational", "after": "under_maintenance"}
