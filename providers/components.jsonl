@@ -875,3 +875,6 @@
 {"seen_at": "2026-12-20T23:41:17Z", "host": "status.xendit.co", "id": "p07871pqd1hw", "name": "Disbursement - BSI", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-20T23:41:17Z", "host": "status.xendit.co", "id": "9yn884skhh8k", "name": "Disbursement - Mandiri", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-20T23:41:17Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-21T02:44:25Z", "host": "www.cloudflarestatus.com", "id": "38tc7m3dl7v6", "name": "Budapest, Hungary - (BUD)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-21T02:44:25Z", "host": "www.cloudflarestatus.com", "id": "f5st51ky316y", "name": "Tunis, Tunisia - (TUN)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-21T02:44:25Z", "host": "status.xendit.co", "id": "cw8kcv010jpt", "name": "Disbursement - UOB", "before": "operational", "after": "partial_outage"}
