@@ -895,3 +895,18 @@
 {"seen_at": "2026-12-21T19:32:46Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-21T19:32:46Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-21T19:32:46Z", "host": "status.xendit.co", "id": "8bbnns6p9h1f", "name": "Credit/Debit Cards", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "www.cloudflarestatus.com", "id": "czwk809chdjt", "name": "Ouagadougou, Burkina Faso - (OUA)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "www.cloudflarestatus.com", "id": "f5st51ky316y", "name": "Tunis, Tunisia - (TUN)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "www.cloudflarestatus.com", "id": "wf2gdmxg7cv3", "name": "Hong Kong - (HKG)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "www.cloudflarestatus.com", "id": "qrvlk1ck1dv2", "name": "Kinshasa, Congo - Kinshasa - (FIH)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "www.cloudflarestatus.com", "id": "03jl43mg92tk", "name": "Moscow, Russia - (DME)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "www.cloudflarestatus.com", "id": "lfp6vhw43pt3", "name": "Vienna, Austria - (VIE)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "www.cloudflarestatus.com", "id": "0bnls29mcbkc", "name": "Astana, Kazakhstan - (NQZ)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "status.xendit.co", "id": "nchyw0h9p791", "name": "Disbursement - BCA", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "status.xendit.co", "id": "n8rwv8wt5bd0", "name": "Disbursement - BNI", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "status.xendit.co", "id": "p07871pqd1hw", "name": "Disbursement - BSI", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "status.xendit.co", "id": "9yn884skhh8k", "name": "Disbursement - Mandiri", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-22T01:51:30Z", "host": "status.xendit.co", "id": "8bbnns6p9h1f", "name": "Credit/Debit Cards", "before": "under_maintenance", "after": "operational"}
