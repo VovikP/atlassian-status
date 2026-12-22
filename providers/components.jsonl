@@ -910,3 +910,8 @@
 {"seen_at": "2026-12-22T01:51:30Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-22T01:51:30Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-22T01:51:30Z", "host": "status.xendit.co", "id": "8bbnns6p9h1f", "name": "Credit/Debit Cards", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-22T08:34:01Z", "host": "www.cloudflarestatus.com", "id": "03wwgmh4vbnl", "name": "Atlanta, United States - (ATL)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-22T08:34:01Z", "host": "www.cloudflarestatus.com", "id": "n5017xzrnrsc", "name": "Curitiba, Brazil - (CWB)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-22T08:34:01Z", "host": "www.cloudflarestatus.com", "id": "7k05x28lndzb", "name": "Porto Alegre, Brazil - (POA)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-22T08:34:01Z", "host": "www.cloudflarestatus.com", "id": "t3d07wlg67nl", "name": "Mumbai, India - (BOM)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-22T08:34:01Z", "host": "www.cloudflarestatus.com", "id": "lfp6vhw43pt3", "name": "Vienna, Austria - (VIE)", "before": "under_maintenance", "after": "operational"}
