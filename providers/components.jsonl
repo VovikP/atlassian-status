@@ -988,3 +988,5 @@
 {"seen_at": "2026-12-23T21:11:04Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-23T21:11:04Z", "host": "www.cloudflarestatus.com", "id": "ynf4hx3bjd3k", "name": "Chongqing, China - (CKG)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-23T21:21:04Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-23T21:31:22Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-23T21:31:22Z", "host": "status.xendit.co", "id": "ttmh6hycp4r7", "name": "QR Payments - DANA", "before": "operational", "after": "degraded_performance"}
