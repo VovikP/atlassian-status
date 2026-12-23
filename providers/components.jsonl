@@ -970,3 +970,4 @@
 {"seen_at": "2026-12-23T19:21:07Z", "host": "status.xendit.co", "id": "m12c0bhjj4s0", "name": "Virtual Account - Mandiri", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-23T19:31:04Z", "host": "www.cloudflarestatus.com", "id": "33b7rn1tln88", "name": "Chengmai, China - (HAK)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-23T19:31:04Z", "host": "www.cloudflarestatus.com", "id": "b4gyh6pxzb69", "name": "Chengdu, China - (CTU)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-23T19:41:07Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "operational", "after": "under_maintenance"}
