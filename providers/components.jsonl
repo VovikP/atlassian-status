@@ -963,3 +963,8 @@
 {"seen_at": "2026-12-23T15:35:39Z", "host": "www.cloudflarestatus.com", "id": "33b7rn1tln88", "name": "Chengmai, China - (HAK)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-23T15:35:39Z", "host": "www.cloudflarestatus.com", "id": "qsps56n4xtjt", "name": "Saint-Denis, Réunion - (RUN)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-23T15:35:39Z", "host": "www.cloudflarestatus.com", "id": "4xvd68d7k70c", "name": "San Jose, United States - (SJC)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-23T19:21:07Z", "host": "www.cloudflarestatus.com", "id": "4cfsv1jrd7d3", "name": "Najaf, Iraq - (NJF)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-23T19:21:07Z", "host": "www.cloudflarestatus.com", "id": "qsps56n4xtjt", "name": "Saint-Denis, Réunion - (RUN)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-23T19:21:07Z", "host": "www.cloudflarestatus.com", "id": "4xvd68d7k70c", "name": "San Jose, United States - (SJC)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-23T19:21:07Z", "host": "www.cloudflarestatus.com", "id": "kzh9tkg9kcxd", "name": "Baoji, China - (XIY)", "before": "under_maintenance", "after": "partial_outage"}
+{"seen_at": "2026-12-23T19:21:07Z", "host": "status.xendit.co", "id": "m12c0bhjj4s0", "name": "Virtual Account - Mandiri", "before": "operational", "after": "under_maintenance"}
