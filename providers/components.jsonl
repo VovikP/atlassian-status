@@ -956,3 +956,10 @@
 {"seen_at": "2026-12-23T07:52:26Z", "host": "www.cloudflarestatus.com", "id": "6yvl5n02skmm", "name": "Vilnius, Lithuania - (VNO)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-23T07:52:26Z", "host": "status.xendit.co", "id": "yq3trpwxvx91", "name": "Direct Debit - RCBC", "before": "major_outage", "after": "operational"}
 {"seen_at": "2026-12-23T07:52:26Z", "host": "status.xendit.co", "id": "3zr2p1fkwrsh", "name": "Direct Debit - RCBC Online Banking", "before": "major_outage", "after": "operational"}
+{"seen_at": "2026-12-23T15:35:39Z", "host": "www.cloudflarestatus.com", "id": "76swzd6htswh", "name": "Baku, Azerbaijan - (GYD)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-23T15:35:39Z", "host": "www.cloudflarestatus.com", "id": "4cfsv1jrd7d3", "name": "Najaf, Iraq - (NJF)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-23T15:35:39Z", "host": "www.cloudflarestatus.com", "id": "1njzngd1wdrj", "name": "Istanbul, Turkey - (IST)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-23T15:35:39Z", "host": "www.cloudflarestatus.com", "id": "55x4rmjlwfq8", "name": "Guayaquil, Ecuador - (GYE)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-23T15:35:39Z", "host": "www.cloudflarestatus.com", "id": "33b7rn1tln88", "name": "Chengmai, China - (HAK)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-23T15:35:39Z", "host": "www.cloudflarestatus.com", "id": "qsps56n4xtjt", "name": "Saint-Denis, Réunion - (RUN)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-23T15:35:39Z", "host": "www.cloudflarestatus.com", "id": "4xvd68d7k70c", "name": "San Jose, United States - (SJC)", "before": "operational", "after": "under_maintenance"}
