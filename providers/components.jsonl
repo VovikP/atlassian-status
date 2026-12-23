@@ -980,3 +980,4 @@
 {"seen_at": "2026-12-23T20:31:05Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-23T20:31:05Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-23T20:31:05Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-23T20:41:03Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "degraded_performance", "after": "operational"}
