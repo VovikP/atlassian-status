@@ -947,3 +947,12 @@
 {"seen_at": "2026-12-23T01:39:42Z", "host": "www.cloudflarestatus.com", "id": "r2d26wr46tsp", "name": "Yangquan, China - (TYN)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-23T01:39:42Z", "host": "www.cloudflarestatus.com", "id": "bbr34gf2mfm8", "name": "Taizhou, China - (HYN)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-23T01:39:42Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-23T07:52:26Z", "host": "www.cloudflarestatus.com", "id": "3lsyxp2s1khw", "name": "Barcelona, Spain - (BCN)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-23T07:52:26Z", "host": "www.cloudflarestatus.com", "id": "76swzd6htswh", "name": "Baku, Azerbaijan - (GYD)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-23T07:52:26Z", "host": "www.cloudflarestatus.com", "id": "5wtvzd626rd8", "name": "Bangkok, Thailand - (BKK)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-23T07:52:26Z", "host": "www.cloudflarestatus.com", "id": "hk0blp1nxsk6", "name": "Harare, Zimbabwe - (HRE)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-23T07:52:26Z", "host": "www.cloudflarestatus.com", "id": "33b7rn1tln88", "name": "Chengmai, China - (HAK)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-23T07:52:26Z", "host": "www.cloudflarestatus.com", "id": "mdhxb295kjtr", "name": "Hengshui, China - (SJW)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-23T07:52:26Z", "host": "www.cloudflarestatus.com", "id": "6yvl5n02skmm", "name": "Vilnius, Lithuania - (VNO)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-23T07:52:26Z", "host": "status.xendit.co", "id": "yq3trpwxvx91", "name": "Direct Debit - RCBC", "before": "major_outage", "after": "operational"}
+{"seen_at": "2026-12-23T07:52:26Z", "host": "status.xendit.co", "id": "3zr2p1fkwrsh", "name": "Direct Debit - RCBC Online Banking", "before": "major_outage", "after": "operational"}
