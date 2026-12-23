@@ -982,3 +982,6 @@
 {"seen_at": "2026-12-23T20:31:05Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-23T20:41:03Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-23T20:51:03Z", "host": "www.cloudflarestatus.com", "id": "f95c4c2zcg0t", "name": "Karachi, Pakistan - (KHI)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-23T21:01:04Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-23T21:01:04Z", "host": "www.cloudflarestatus.com", "id": "gdywyg76bgy3", "name": "Jakarta, Indonesia - (CGK)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-23T21:01:04Z", "host": "www.cloudflarestatus.com", "id": "84ynm0c8bkm4", "name": "Nanchang, China - (KHN)", "before": "operational", "after": "partial_outage"}
