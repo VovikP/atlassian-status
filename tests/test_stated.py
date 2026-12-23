@@ -43,8 +43,19 @@ class Totals(unittest.TestCase):
         t = stated.totals([(r, stated.compare(r, inc())) for r in rows])
         self.assertEqual((t["outages"], t["stated_hours"], t["shown_hours"]), (1, 2.0, 0.5))
 
+    def test_duplicate_posted_earlier_sets_the_lateness(self):
+        a = (row(), stated.compare(row(), inc(first="2026-12-01T10:00:00.000Z")))
+        b = (row("b", same_as="a"), stated.compare(row(), inc(first="2026-12-01T09:20:00.000Z")))
+        self.assertEqual(stated.totals([a, b])["late_median"], 20)
+
 
 class Problems(unittest.TestCase):
+    def test_quote_left_only_in_another_incident_is_reported(self):
+        q = "Between 09:00 and 11:00 UTC it failed."
+        incs = [inc(body="Between 08:00 and 11:00 UTC it failed."), inc(id="b")]
+        self.assertEqual(len(stated.problems([row(quote=q), row("b", quote=q)], incs)), 1)
+        self.assertEqual(stated.problems([row(quote=q, quote_in="b"), row("b", quote=q)], incs), [])
+
     def test_new_incident_and_changed_quote_are_reported(self):
         out = stated.problems([row(quote="Between 08:00 and 11:00 UTC it failed.")], [inc(), inc(id="b")])
         self.assertEqual([x.split()[0] for x in out], ["b", "a"])

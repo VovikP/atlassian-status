@@ -12,7 +12,8 @@ come from:
   start, end   the window the vendor states (null when it states none)
   quote        the sentence it was read from
   edited_at    last change to the closing text, when over an hour after it was posted
-  same_as      the same outage under a second incident; counted once
+  same_as      the same outage under a second incident; counted once, from the earlier post
+  quote_in     the incident whose text holds the quote, when it is not this one
   note         anything that needed judgement
 
 "stated" is the vendor's account, not a measurement. An incident that was
@@ -62,6 +63,14 @@ def compare(row, inc):
 
 def totals(pairs):
     """pairs: (row, comparison). Duplicates and week-long windows are left out."""
+    # the vendor's first word on an outage may sit in the duplicate
+    dup = {}
+    for r, c in pairs:
+        if r.get("same_as") and c["late"] is not None:
+            dup.setdefault(r["same_as"], []).append(c)
+    pairs = [(r, dict(c, late=min([c["late"]] + [d["late"] for d in dup.get(r["id"], [])]),
+                      after_end=c["after_end"] and all(d["after_end"] for d in dup.get(r["id"], [])))
+              if c["late"] is not None else c) for r, c in pairs]
     use = [(r, c) for r, c in pairs if not r.get("same_as") and c["late"] is not None
            and not (c["stated"] and c["stated"] > LONG)]
     late = [c["late"] for _, c in use]
@@ -81,13 +90,11 @@ def totals(pairs):
 def problems(rows, incidents):
     known = {r["id"]: r for r in rows}
     texts = {i["id"]: " ".join(plain(u["body"]) for u in i["updates"]) for i in incidents}
-    everything = " ".join(texts.values())
     out = [f"{i['id']}  no row yet: {i['name']}" for i in incidents if i["id"] not in known]
     for r in rows:
         if r["id"] not in texts:
             out.append(f"{r['id']}  not in the record")
-        # a combined text may sit in another incident, so look in all of them
-        elif r.get("quote") and r["quote"] not in everything:
+        elif r.get("quote") and r["quote"] not in texts.get(r.get("quote_in", r["id"]), ""):
             out.append(f"{r['id']}  the quoted sentence has changed, read it again")
     return out
 
