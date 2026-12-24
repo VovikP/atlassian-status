@@ -1014,3 +1014,4 @@
 {"seen_at": "2026-12-24T06:31:03Z", "host": "www.cloudflarestatus.com", "id": "gxjcfyf5pht1", "name": "Baghdad, Iraq - (BGW)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-24T06:31:03Z", "host": "www.cloudflarestatus.com", "id": "qtcxyrxkt6tm", "name": "Basra, Iraq - (BSR)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-24T06:41:14Z", "host": "www.cloudflarestatus.com", "id": "qtcxyrxkt6tm", "name": "Basra, Iraq - (BSR)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-24T07:01:06Z", "host": "www.cloudflarestatus.com", "id": "gxjcfyf5pht1", "name": "Baghdad, Iraq - (BGW)", "before": "under_maintenance", "after": "operational"}
