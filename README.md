@@ -91,7 +91,7 @@ As of 20 Dec 2026, for 2026 and Atlassian:
 
 - **7 of 153 declared events were written about first by a dependent**, from
   about half an hour to 20 hours ahead. On 23 November incident.io reported Jira errors
-  at 14:21 UTC; Jira's page followed at 15:19.
+  at 14:22 UTC; Jira's page followed at 15:19.
 - **6 more problems were blamed on Atlassian and no declaration is in this
   record.** In four of them the author says Atlassian shipped the fix.
 - **77 of 1,772 incidents** across all pages here were written more than ten
@@ -107,7 +107,10 @@ How far to trust this:
   open are not judged, and each feed holds only its latest 50 or so incidents.
 - "No declaration in this record" does not mean a vendor hid anything. Some of
   these hit only certain apps, and the vendor may have told customers elsewhere.
-- The writing time is the `created_at` of the first surviving update. We could
+- The writing time is the `created_at` of the first surviving update. On pages
+  hosted by incident.io that is when the draft was started, so for dependents we
+  take the later of `created_at` and `display_at` (found by Jose Franco,
+  RealUptime). We could
   test it against our own snapshots once (Vercel, 1 to 3 Dec 2026) and it held.
 
 ## Why

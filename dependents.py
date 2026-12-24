@@ -11,7 +11,8 @@ platform we also hold (see PLATFORMS). Nothing else from those feeds is stored.
 Two times are kept, because they can differ:
 
   shown_at    the time the page displays (created_at), which can be set by hand
-  written_at  when the first update was really written
+  written_at  when the first update went public: its created_at, or its
+              display_at if that is later (see published_at)
 
 Only the first update is read for the platform's name. Titles and later updates
 can name a cause that was not known yet at the time.
@@ -49,6 +50,19 @@ def clean(text, limit):
     return " ".join("".join(c if c.isprintable() else " " for c in text).split())[:limit]
 
 
+def published_at(inc, at):
+    """When the update created at `at` went public, as far as the feed says.
+
+    On pages hosted by incident.io, created_at is when the draft was started and
+    display_at when it was published, some minutes later. But display_at can also
+    be backdated by hand (Calendly shows one from 2019), so it only counts when
+    it is the later of the two.
+    """
+    shown = [u["display_at"] for u in inc.get("incident_updates") or []
+             if isinstance(u, dict) and u.get("created_at") == at and u.get("display_at")]
+    return max([report.inc_ts(at)] + [report.inc_ts(s) for s in shown])
+
+
 def entry(host, page, inc, now):
     """The stored row for one incident, or None if it names no platform."""
     rec = collect.v2_record(host, inc)
@@ -66,7 +80,7 @@ def entry(host, page, inc, now):
     return {"host": host, "id": rec["id"], "page": clean(page, TITLE) or host, "platforms": named,
             "title": clean(rec["name"], TITLE), "impact": rec["impact"],
             "shown_at": report.iso(report.inc_ts(rec["created_at"])),
-            "written_at": report.iso(report.inc_ts(first["at"])),
+            "written_at": report.iso(published_at(inc, first["at"])),
             "first_text": text[:EXCERPT],
             "link": link if isinstance(link, str) and re.match(r"https?://", link) else None,
             "first_seen_at": now}

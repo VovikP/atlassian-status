@@ -42,6 +42,16 @@ class Entry(unittest.TestCase):
         self.assertEqual(e["platforms"], ["atlassian"])       # GitHub is named only later
         self.assertEqual(e["written_at"], "2026-11-23T14:21:00Z")
 
+    def test_a_draft_counts_from_when_it_was_published(self):
+        # incident.io, 23 Nov 2026: drafted 14:21:27, published 14:22:53
+        ups = [{"created_at": "2026-11-23T14:21:27Z", "display_at": "2026-11-23T14:22:53Z", "body": "Jira errors"},
+               {"created_at": "2026-11-23T21:08:16Z", "display_at": "2026-11-23T21:25:38Z", "body": "Resolved"}]
+        self.assertEqual(dependents.entry("h", "P", raw(incident_updates=ups), "n")["written_at"], "2026-11-23T14:22:53Z")
+
+    def test_a_backdated_display_time_is_ignored(self):
+        ups = [{"created_at": "2026-04-15T15:21:37Z", "display_at": "2019-07-02T14:14:13Z", "body": "Jira errors"}]
+        self.assertEqual(dependents.entry("h", "P", raw(incident_updates=ups), "n")["written_at"], "2026-04-15T15:21:37Z")
+
     def test_platform_only_in_title_is_not_enough(self):
         self.assertIsNone(dependents.entry("h", "P", raw("We are investigating", name="Jira errors"), "now"))
 
