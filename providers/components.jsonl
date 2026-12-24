@@ -1017,3 +1017,4 @@
 {"seen_at": "2026-12-24T07:01:06Z", "host": "www.cloudflarestatus.com", "id": "gxjcfyf5pht1", "name": "Baghdad, Iraq - (BGW)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-24T07:30:11Z", "host": "www.cloudflarestatus.com", "id": "5dhjdhgdqjzd", "name": "San Antonio, United States - (SAT)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-24T08:11:19Z", "host": "www.cloudflarestatus.com", "id": "56zs2vmr81l0", "name": "Yerevan, Armenia - (EVN)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-24T08:31:15Z", "host": "www.cloudflarestatus.com", "id": "56zs2vmr81l0", "name": "Yerevan, Armenia - (EVN)", "before": "under_maintenance", "after": "operational"}
