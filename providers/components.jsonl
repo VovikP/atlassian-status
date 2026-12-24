@@ -1007,3 +1007,4 @@
 {"seen_at": "2026-12-24T00:41:05Z", "host": "www.cloudflarestatus.com", "id": "4npbr7cg7zgn", "name": "Anchorage, United States - (ANC)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-24T01:11:04Z", "host": "www.cloudflarestatus.com", "id": "lc19ck0jpzs5", "name": "Male, Maldives - (MLE)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-24T01:31:03Z", "host": "www.cloudflarestatus.com", "id": "4rpfj8cc2h46", "name": "Skopje, Macedonia - (SKP)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-24T01:51:04Z", "host": "status.xendit.co", "id": "d8tsmx0xjfj3", "name": "Virtual Account - BSS", "before": "operational", "after": "degraded_performance"}
