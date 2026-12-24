@@ -1030,3 +1030,6 @@
 {"seen_at": "2026-12-24T10:11:08Z", "host": "www.cloudflarestatus.com", "id": "4n0gb0kh02gf", "name": "Network", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-24T10:21:29Z", "host": "www.cloudflarestatus.com", "id": "56zs2vmr81l0", "name": "Yerevan, Armenia - (EVN)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-24T10:21:29Z", "host": "www.cloudflarestatus.com", "id": "h75hprrmg1wd", "name": "Kochi, India - (COK)", "before": "partial_outage", "after": "under_maintenance"}
+{"seen_at": "2026-12-24T10:41:03Z", "host": "www.cloudflarestatus.com", "id": "rbnhbzgld936", "name": "Frankfurt, Germany - (FRA)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-24T10:41:03Z", "host": "www.cloudflarestatus.com", "id": "56zs2vmr81l0", "name": "Yerevan, Armenia - (EVN)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-24T10:41:03Z", "host": "www.cloudflarestatus.com", "id": "v3zvcthpg2w8", "name": "Ludhiana, India - (LUH)", "before": "operational", "after": "partial_outage"}
