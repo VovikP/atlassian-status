@@ -1081,3 +1081,5 @@
 {"seen_at": "2026-12-24T22:01:07Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-24T22:11:12Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-24T22:21:22Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-24T22:31:05Z", "host": "www.cloudflarestatus.com", "id": "qrvlk1ck1dv2", "name": "Kinshasa, Congo - Kinshasa - (FIH)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-24T22:31:05Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
