@@ -1042,3 +1042,4 @@
 {"seen_at": "2026-12-24T12:31:20Z", "host": "www.cloudflarestatus.com", "id": "y3r9ft7k1mmw", "name": "Mexico City, Mexico - (MEX)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-24T12:41:10Z", "host": "www.cloudflarestatus.com", "id": "76swzd6htswh", "name": "Baku, Azerbaijan - (GYD)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-24T12:51:08Z", "host": "www.cloudflarestatus.com", "id": "h75hprrmg1wd", "name": "Kochi, India - (COK)", "before": "under_maintenance", "after": "partial_outage"}
+{"seen_at": "2026-12-24T13:01:06Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
