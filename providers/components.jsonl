@@ -1046,3 +1046,4 @@
 {"seen_at": "2026-12-24T13:12:32Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-24T13:12:32Z", "host": "www.cloudflarestatus.com", "id": "h75hprrmg1wd", "name": "Kochi, India - (COK)", "before": "partial_outage", "after": "under_maintenance"}
 {"seen_at": "2026-12-24T13:12:32Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-24T13:21:14Z", "host": "www.cloudflarestatus.com", "id": "gxjcfyf5pht1", "name": "Baghdad, Iraq - (BGW)", "before": "operational", "after": "under_maintenance"}
