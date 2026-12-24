@@ -1069,3 +1069,4 @@
 {"seen_at": "2026-12-24T16:41:02Z", "host": "www.cloudflarestatus.com", "id": "f95c4c2zcg0t", "name": "Karachi, Pakistan - (KHI)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-24T17:01:07Z", "host": "www.cloudflarestatus.com", "id": "gdywyg76bgy3", "name": "Jakarta, Indonesia - (CGK)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-24T17:01:07Z", "host": "www.cloudflarestatus.com", "id": "f95c4c2zcg0t", "name": "Karachi, Pakistan - (KHI)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-24T18:11:05Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
