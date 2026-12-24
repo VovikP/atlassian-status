@@ -1033,3 +1033,6 @@
 {"seen_at": "2026-12-24T10:41:03Z", "host": "www.cloudflarestatus.com", "id": "rbnhbzgld936", "name": "Frankfurt, Germany - (FRA)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-24T10:41:03Z", "host": "www.cloudflarestatus.com", "id": "56zs2vmr81l0", "name": "Yerevan, Armenia - (EVN)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-24T10:41:03Z", "host": "www.cloudflarestatus.com", "id": "v3zvcthpg2w8", "name": "Ludhiana, India - (LUH)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-24T11:11:16Z", "host": "www.cloudflarestatus.com", "id": "q1xjqdrjh4v0", "name": "Yamoussoukro, Côte d’Ivoire - (ASK)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-24T11:11:16Z", "host": "www.cloudflarestatus.com", "id": "nxdg2bbkf525", "name": "Abidjan, Côte d’Ivoire - (ABJ)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-24T11:11:16Z", "host": "www.cloudflarestatus.com", "id": "v3zvcthpg2w8", "name": "Ludhiana, India - (LUH)", "before": "partial_outage", "after": "operational"}
