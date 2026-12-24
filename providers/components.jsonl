@@ -1005,3 +1005,4 @@
 {"seen_at": "2026-12-24T00:21:05Z", "host": "www.cloudflarestatus.com", "id": "nxdg2bbkf525", "name": "Abidjan, Côte d’Ivoire - (ABJ)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-24T00:21:05Z", "host": "status.xendit.co", "id": "f9cx4gr9tmvp", "name": "Over-The-Counter Payments - Cebuana", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-24T00:41:05Z", "host": "www.cloudflarestatus.com", "id": "4npbr7cg7zgn", "name": "Anchorage, United States - (ANC)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-24T01:11:04Z", "host": "www.cloudflarestatus.com", "id": "lc19ck0jpzs5", "name": "Male, Maldives - (MLE)", "before": "operational", "after": "under_maintenance"}
