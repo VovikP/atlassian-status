@@ -1001,3 +1001,4 @@
 {"seen_at": "2026-12-23T23:21:05Z", "host": "www.cloudflarestatus.com", "id": "8h9sn12x310t", "name": "Accra, Ghana - (ACC)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-23T23:21:05Z", "host": "www.cloudflarestatus.com", "id": "4npbr7cg7zgn", "name": "Anchorage, United States - (ANC)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-23T23:41:06Z", "host": "www.cloudflarestatus.com", "id": "gdywyg76bgy3", "name": "Jakarta, Indonesia - (CGK)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-24T00:01:03Z", "host": "www.cloudflarestatus.com", "id": "nxdg2bbkf525", "name": "Abidjan, Côte d’Ivoire - (ABJ)", "before": "operational", "after": "under_maintenance"}
