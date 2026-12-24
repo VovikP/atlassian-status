@@ -1039,3 +1039,4 @@
 {"seen_at": "2026-12-24T12:11:06Z", "host": "www.cloudflarestatus.com", "id": "nxdg2bbkf525", "name": "Abidjan, Côte d’Ivoire - (ABJ)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-24T12:21:12Z", "host": "www.cloudflarestatus.com", "id": "76swzd6htswh", "name": "Baku, Azerbaijan - (GYD)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-24T12:21:12Z", "host": "www.cloudflarestatus.com", "id": "q1xjqdrjh4v0", "name": "Yamoussoukro, Côte d’Ivoire - (ASK)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-24T12:31:20Z", "host": "www.cloudflarestatus.com", "id": "y3r9ft7k1mmw", "name": "Mexico City, Mexico - (MEX)", "before": "operational", "after": "partial_outage"}
