@@ -1022,3 +1022,4 @@
 {"seen_at": "2026-12-24T08:51:06Z", "host": "www.cloudflarestatus.com", "id": "4cfsv1jrd7d3", "name": "Najaf, Iraq - (NJF)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-24T09:11:03Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-24T09:11:03Z", "host": "www.cloudflarestatus.com", "id": "4cfsv1jrd7d3", "name": "Najaf, Iraq - (NJF)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-24T09:31:10Z", "host": "www.cloudflarestatus.com", "id": "4n0gb0kh02gf", "name": "Network", "before": "operational", "after": "degraded_performance"}
