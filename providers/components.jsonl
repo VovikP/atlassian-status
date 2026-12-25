@@ -1122,3 +1122,4 @@
 {"seen_at": "2026-12-25T12:31:09Z", "host": "www.cloudflarestatus.com", "id": "7k05x28lndzb", "name": "Porto Alegre, Brazil - (POA)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-25T13:21:04Z", "host": "www.cloudflarestatus.com", "id": "qshn45g5q59m", "name": "Lisbon, Portugal - (LIS)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-25T13:41:05Z", "host": "www.cloudflarestatus.com", "id": "qshn45g5q59m", "name": "Lisbon, Portugal - (LIS)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-25T14:01:06Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
