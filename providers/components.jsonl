@@ -1095,3 +1095,4 @@
 {"seen_at": "2026-12-25T00:51:04Z", "host": "www.cloudflarestatus.com", "id": "gw1cztbpft9b", "name": "Kathmandu, Nepal - (KTM)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-25T01:01:05Z", "host": "www.cloudflarestatus.com", "id": "5wtvzd626rd8", "name": "Bangkok, Thailand - (BKK)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-25T01:01:05Z", "host": "status.xendit.co", "id": "spn9692d9517", "name": "E-Wallets - NexCash", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-25T01:11:02Z", "host": "www.cloudflarestatus.com", "id": "n3v9x7fj809n", "name": "Manaus, Brazil - (MAO)", "before": "under_maintenance", "after": "operational"}
