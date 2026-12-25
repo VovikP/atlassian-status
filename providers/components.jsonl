@@ -1092,3 +1092,4 @@
 {"seen_at": "2026-12-25T00:31:10Z", "host": "www.cloudflarestatus.com", "id": "5wtvzd626rd8", "name": "Bangkok, Thailand - (BKK)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-25T00:31:10Z", "host": "www.cloudflarestatus.com", "id": "gw1cztbpft9b", "name": "Kathmandu, Nepal - (KTM)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-25T00:41:05Z", "host": "www.cloudflarestatus.com", "id": "n3v9x7fj809n", "name": "Manaus, Brazil - (MAO)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-25T00:51:04Z", "host": "www.cloudflarestatus.com", "id": "gw1cztbpft9b", "name": "Kathmandu, Nepal - (KTM)", "before": "under_maintenance", "after": "operational"}
