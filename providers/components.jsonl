@@ -1116,3 +1116,5 @@
 {"seen_at": "2026-12-25T08:41:03Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-25T08:51:03Z", "host": "status.xendit.co", "id": "6lw8tf7jlkhp", "name": "Over-The-Counter Payments - Mlhuillier", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-25T11:11:03Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-25T11:31:06Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-25T11:31:06Z", "host": "status.xendit.co", "id": "m12c0bhjj4s0", "name": "Virtual Account - Mandiri", "before": "under_maintenance", "after": "operational"}
