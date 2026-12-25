@@ -1153,3 +1153,4 @@
 {"seen_at": "2026-12-25T19:01:05Z", "host": "www.cloudflarestatus.com", "id": "80rdp18kk8x6", "name": "Aracatuba, Brazil - (ARU)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-25T19:21:02Z", "host": "www.cloudflarestatus.com", "id": "80rdp18kk8x6", "name": "Aracatuba, Brazil - (ARU)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-25T19:31:06Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-25T19:41:02Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "degraded_performance", "after": "operational"}
