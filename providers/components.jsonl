@@ -1088,3 +1088,4 @@
 {"seen_at": "2026-12-24T23:11:06Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-24T23:21:05Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-25T00:11:07Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-25T00:21:07Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
