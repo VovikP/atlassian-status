@@ -1111,3 +1111,4 @@
 {"seen_at": "2026-12-25T06:51:01Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-25T07:01:22Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-25T07:11:05Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-25T07:21:06Z", "host": "status.xendit.co", "id": "6lw8tf7jlkhp", "name": "Over-The-Counter Payments - Mlhuillier", "before": "degraded_performance", "after": "operational"}
