@@ -1136,3 +1136,7 @@
 {"seen_at": "2026-12-25T16:01:03Z", "host": "status.xendit.co", "id": "gzhdbps28m61", "name": "Disbursement - GCASH", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-25T16:01:03Z", "host": "status.xendit.co", "id": "y0b8t880nxnq", "name": "Disbursement - Paymaya", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-25T16:01:03Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-25T16:11:07Z", "host": "status.xendit.co", "id": "mdhmy0n3snsx", "name": "Disbursement - BPI", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-25T16:11:07Z", "host": "status.xendit.co", "id": "gzhdbps28m61", "name": "Disbursement - GCASH", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-25T16:11:07Z", "host": "status.xendit.co", "id": "y0b8t880nxnq", "name": "Disbursement - Paymaya", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-25T16:11:07Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
