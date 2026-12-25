@@ -1106,3 +1106,4 @@
 {"seen_at": "2026-12-25T03:21:05Z", "host": "www.cloudflarestatus.com", "id": "hk0blp1nxsk6", "name": "Harare, Zimbabwe - (HRE)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-25T03:41:03Z", "host": "www.cloudflarestatus.com", "id": "gw1cztbpft9b", "name": "Kathmandu, Nepal - (KTM)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-25T04:41:17Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-25T05:01:02Z", "host": "status.xendit.co", "id": "f9cx4gr9tmvp", "name": "Over-The-Counter Payments - Cebuana", "before": "degraded_performance", "after": "operational"}
