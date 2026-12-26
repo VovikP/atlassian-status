@@ -1197,3 +1197,4 @@
 {"seen_at": "2026-12-26T14:31:11Z", "host": "status.xendit.co", "id": "gzhdbps28m61", "name": "Disbursement - GCASH", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-26T14:31:11Z", "host": "status.xendit.co", "id": "y0b8t880nxnq", "name": "Disbursement - Paymaya", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-26T14:31:11Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-26T15:41:05Z", "host": "www.cloudflarestatus.com", "id": "jzkf1cwss7kt", "name": "Tegucigalpa, Honduras - (TGU)", "before": "operational", "after": "partial_outage"}
