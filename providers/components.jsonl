@@ -1164,3 +1164,4 @@
 {"seen_at": "2026-12-25T23:51:20Z", "host": "www.cloudflarestatus.com", "id": "5nlf038vr3n8", "name": "Almaty, Kazakhstan - (ALA)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-26T00:31:04Z", "host": "status.xendit.co", "id": "6lw8tf7jlkhp", "name": "Over-The-Counter Payments - Mlhuillier", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-26T02:21:04Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-26T02:31:04Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
