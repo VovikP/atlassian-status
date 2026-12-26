@@ -1224,3 +1224,5 @@
 {"seen_at": "2026-12-26T21:01:04Z", "host": "status.xendit.co", "id": "ttmh6hycp4r7", "name": "QR Payments - DANA", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-26T21:11:05Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-26T21:31:03Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-26T21:41:21Z", "host": "www.cloudflarestatus.com", "id": "2dg91ffn660j", "name": "Dammam, Saudi Arabia - (DMM)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-26T21:41:21Z", "host": "status.xendit.co", "id": "ttmh6hycp4r7", "name": "QR Payments - DANA", "before": "operational", "after": "degraded_performance"}
