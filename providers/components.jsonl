@@ -1189,3 +1189,7 @@
 {"seen_at": "2026-12-26T11:41:02Z", "host": "www.cloudflarestatus.com", "id": "zq3rs0stgc8p", "name": "Windhoek, Namibia - (WDH)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-26T13:01:02Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-26T13:31:03Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-26T14:21:04Z", "host": "status.xendit.co", "id": "mdhmy0n3snsx", "name": "Disbursement - BPI", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-26T14:21:04Z", "host": "status.xendit.co", "id": "gzhdbps28m61", "name": "Disbursement - GCASH", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-26T14:21:04Z", "host": "status.xendit.co", "id": "y0b8t880nxnq", "name": "Disbursement - Paymaya", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-26T14:21:04Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
