@@ -1188,3 +1188,4 @@
 {"seen_at": "2026-12-26T10:11:04Z", "host": "www.cloudflarestatus.com", "id": "h75hprrmg1wd", "name": "Kochi, India - (COK)", "before": "partial_outage", "after": "under_maintenance"}
 {"seen_at": "2026-12-26T11:41:02Z", "host": "www.cloudflarestatus.com", "id": "zq3rs0stgc8p", "name": "Windhoek, Namibia - (WDH)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-26T13:01:02Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-26T13:31:03Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "partial_outage", "after": "operational"}
