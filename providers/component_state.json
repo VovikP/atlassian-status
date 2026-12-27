@@ -37,12 +37,12 @@
   "0qbwn08sd68x": "operational",
   "0scnb50nvy53": "operational",
   "69zh8pryjjgp": "operational",
-  "bpp5gb3hpjcl": "degraded_performance",
+  "bpp5gb3hpjcl": "operational",
   "csth13wtqbd6": "operational",
   "k8w3r06qmzrp": "operational",
   "rwppv331jlwc": "operational",
   "w14q5j51spbm": "operational",
-  "yyzkbfz2thpt": "degraded_performance"
+  "yyzkbfz2thpt": "operational"
  },
  "status.digitalocean.com": {
   "04807xw520nd": "operational",
