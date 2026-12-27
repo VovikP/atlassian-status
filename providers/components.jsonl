@@ -1235,3 +1235,4 @@
 {"seen_at": "2026-12-27T01:41:03Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-27T02:01:09Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-27T02:11:04Z", "host": "www.cloudflarestatus.com", "id": "5nlf038vr3n8", "name": "Almaty, Kazakhstan - (ALA)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-27T02:31:05Z", "host": "www.cloudflarestatus.com", "id": "3cg9wbk5hzg4", "name": "Salt Lake City, United States - (SLC)", "before": "operational", "after": "partial_outage"}
