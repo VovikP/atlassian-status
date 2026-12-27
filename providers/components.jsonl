@@ -1306,3 +1306,4 @@
 {"seen_at": "2026-12-27T22:11:10Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-27T22:11:10Z", "host": "status.xendit.co", "id": "ttmh6hycp4r7", "name": "QR Payments - DANA", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-27T22:21:05Z", "host": "status.xendit.co", "id": "ttmh6hycp4r7", "name": "QR Payments - DANA", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-27T22:41:05Z", "host": "www.cloudflarestatus.com", "id": "0dtt4htlgpdh", "name": "Muscat, Oman - (MCT)", "before": "operational", "after": "under_maintenance"}
