@@ -37,12 +37,12 @@
   "0qbwn08sd68x": "operational",
   "0scnb50nvy53": "operational",
   "69zh8pryjjgp": "operational",
-  "bpp5gb3hpjcl": "operational",
+  "bpp5gb3hpjcl": "degraded_performance",
   "csth13wtqbd6": "operational",
   "k8w3r06qmzrp": "operational",
   "rwppv331jlwc": "operational",
   "w14q5j51spbm": "operational",
-  "yyzkbfz2thpt": "operational"
+  "yyzkbfz2thpt": "degraded_performance"
  },
  "status.digitalocean.com": {
   "04807xw520nd": "operational",
@@ -603,7 +603,7 @@
   "yv6szmlmsxnq": "operational",
   "zczgp7r3cpmt": "operational",
   "zhttrx3dxvx2": "operational",
-  "znmdz53qnbdf": "operational",
+  "znmdz53qnbdf": "degraded_performance",
   "zvnytwfwr37r": "operational"
  },
  "status.zid.sa": {
