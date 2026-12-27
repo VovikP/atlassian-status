@@ -1251,3 +1251,4 @@
 {"seen_at": "2026-12-27T11:31:02Z", "host": "status.claude.com", "id": "yyzkbfz2thpt", "name": "Claude Code", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-27T11:31:02Z", "host": "status.claude.com", "id": "bpp5gb3hpjcl", "name": "Claude Cowork", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-27T11:31:02Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-27T11:41:06Z", "host": "www.cloudflarestatus.com", "id": "5ynnmbhcqkv2", "name": "Vientiane, Laos - (VTE)", "before": "under_maintenance", "after": "operational"}
