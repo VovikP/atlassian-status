@@ -1284,3 +1284,7 @@
 {"seen_at": "2026-12-27T18:11:01Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-27T18:11:01Z", "host": "status.xendit.co", "id": "nchyw0h9p791", "name": "Disbursement - BCA", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-27T19:51:04Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-27T20:01:04Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-27T20:01:04Z", "host": "www.cloudflarestatus.com", "id": "gw1cztbpft9b", "name": "Kathmandu, Nepal - (KTM)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-27T20:01:04Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-27T20:01:04Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "degraded_performance", "after": "operational"}
