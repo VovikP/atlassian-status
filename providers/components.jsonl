@@ -1278,3 +1278,4 @@
 {"seen_at": "2026-12-27T16:01:32Z", "host": "status.xendit.co", "id": "9yn884skhh8k", "name": "Disbursement - Mandiri", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-27T16:01:32Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-27T17:11:32Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-27T17:41:02Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "partial_outage", "after": "operational"}
