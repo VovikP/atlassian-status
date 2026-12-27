@@ -1253,3 +1253,4 @@
 {"seen_at": "2026-12-27T11:31:02Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-27T11:41:06Z", "host": "www.cloudflarestatus.com", "id": "5ynnmbhcqkv2", "name": "Vientiane, Laos - (VTE)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-27T11:51:05Z", "host": "www.cloudflarestatus.com", "id": "5ynnmbhcqkv2", "name": "Vientiane, Laos - (VTE)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-27T12:11:02Z", "host": "www.cloudflarestatus.com", "id": "m3zc04ynknwv", "name": "Suva, Fiji - (SUV)", "before": "operational", "after": "partial_outage"}
