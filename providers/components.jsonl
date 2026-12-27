@@ -1243,3 +1243,4 @@
 {"seen_at": "2026-12-27T06:11:03Z", "host": "www.cloudflarestatus.com", "id": "h75hprrmg1wd", "name": "Kochi, India - (COK)", "before": "partial_outage", "after": "under_maintenance"}
 {"seen_at": "2026-12-27T08:21:03Z", "host": "status.xendit.co", "id": "43j5tq9pv1kn", "name": "Direct Debit - UnionBank eADA", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-27T08:41:05Z", "host": "status.xendit.co", "id": "43j5tq9pv1kn", "name": "Direct Debit - UnionBank eADA", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-27T09:31:03Z", "host": "www.cloudflarestatus.com", "id": "5ynnmbhcqkv2", "name": "Vientiane, Laos - (VTE)", "before": "operational", "after": "under_maintenance"}
