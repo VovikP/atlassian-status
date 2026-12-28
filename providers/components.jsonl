@@ -1352,3 +1352,4 @@
 {"seen_at": "2026-12-28T09:21:03Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-28T09:41:04Z", "host": "www.cloudflarestatus.com", "id": "3bkfn92yb194", "name": "Paramaribo, Suriname - (PBM)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-28T11:11:04Z", "host": "www.cloudflarestatus.com", "id": "cscgtg7yfz1b", "name": "Dar es Salaam, Tanzania - (DAR)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-28T11:41:41Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "operational", "after": "under_maintenance"}
