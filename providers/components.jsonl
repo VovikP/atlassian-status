@@ -1400,3 +1400,10 @@
 {"seen_at": "2026-12-28T15:21:12Z", "host": "status.xendit.co", "id": "y0b8t880nxnq", "name": "Disbursement - Paymaya", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-28T15:21:12Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-28T15:21:12Z", "host": "status.xendit.co", "id": "43j5tq9pv1kn", "name": "Direct Debit - UnionBank eADA", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-28T15:31:05Z", "host": "www.cloudflarestatus.com", "id": "5wtvzd626rd8", "name": "Bangkok, Thailand - (BKK)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-28T15:31:05Z", "host": "www.cloudflarestatus.com", "id": "ll1x88wwz4fq", "name": "Billing", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T15:31:05Z", "host": "www.cloudflarestatus.com", "id": "c9mqrzw6nzvg", "name": "AI Search", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T15:31:05Z", "host": "status.xendit.co", "id": "mdhmy0n3snsx", "name": "Disbursement - BPI", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-28T15:31:05Z", "host": "status.xendit.co", "id": "gzhdbps28m61", "name": "Disbursement - GCASH", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-28T15:31:05Z", "host": "status.xendit.co", "id": "y0b8t880nxnq", "name": "Disbursement - Paymaya", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-28T15:31:05Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
