@@ -1427,3 +1427,7 @@
 {"seen_at": "2026-12-28T19:01:40Z", "host": "status.xendit.co", "id": "mdhmy0n3snsx", "name": "Disbursement - BPI", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-28T19:01:40Z", "host": "status.xendit.co", "id": "y0b8t880nxnq", "name": "Disbursement - Paymaya", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-28T19:01:40Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T19:11:55Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-28T19:11:55Z", "host": "status.xendit.co", "id": "mdhmy0n3snsx", "name": "Disbursement - BPI", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-28T19:11:55Z", "host": "status.xendit.co", "id": "y0b8t880nxnq", "name": "Disbursement - Paymaya", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-28T19:11:55Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
