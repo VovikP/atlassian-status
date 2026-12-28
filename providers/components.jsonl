@@ -1312,3 +1312,6 @@
 {"seen_at": "2026-12-27T23:41:05Z", "host": "www.cloudflarestatus.com", "id": "47xg28c02lnk", "name": "Stream", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-28T01:01:07Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-28T01:01:07Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T01:11:03Z", "host": "www.cloudflarestatus.com", "id": "0dtt4htlgpdh", "name": "Muscat, Oman - (MCT)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-28T01:11:03Z", "host": "status.xendit.co", "id": "p07871pqd1hw", "name": "Disbursement - BSI", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T01:11:03Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
