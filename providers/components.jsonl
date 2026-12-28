@@ -1441,3 +1441,4 @@
 {"seen_at": "2026-12-28T20:21:55Z", "host": "status.zoom.us", "id": "9skbqhkvk721", "name": "Download Center & Clients", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-28T20:21:55Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-28T20:41:38Z", "host": "status.xendit.co", "id": "ttmh6hycp4r7", "name": "QR Payments - DANA", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T20:51:04Z", "host": "status.xendit.co", "id": "ttmh6hycp4r7", "name": "QR Payments - DANA", "before": "degraded_performance", "after": "operational"}
