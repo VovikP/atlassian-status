@@ -1315,3 +1315,4 @@
 {"seen_at": "2026-12-28T01:11:03Z", "host": "www.cloudflarestatus.com", "id": "0dtt4htlgpdh", "name": "Muscat, Oman - (MCT)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-28T01:11:03Z", "host": "status.xendit.co", "id": "p07871pqd1hw", "name": "Disbursement - BSI", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-28T01:11:03Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T01:21:06Z", "host": "www.cloudflarestatus.com", "id": "0dtt4htlgpdh", "name": "Muscat, Oman - (MCT)", "before": "under_maintenance", "after": "operational"}
