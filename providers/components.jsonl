@@ -1436,3 +1436,7 @@
 {"seen_at": "2026-12-28T19:31:59Z", "host": "www.cloudflarestatus.com", "id": "hmgctz0qnwlc", "name": "Foshan, China - (FUO)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-28T19:31:59Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-28T19:51:41Z", "host": "www.cloudflarestatus.com", "id": "171wlzvlxttk", "name": "Bogotá, Colombia - (BOG)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-28T20:21:55Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-28T20:21:55Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-28T20:21:55Z", "host": "status.zoom.us", "id": "9skbqhkvk721", "name": "Download Center & Clients", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T20:21:55Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
