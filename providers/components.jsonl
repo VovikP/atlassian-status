@@ -1349,3 +1349,4 @@
 {"seen_at": "2026-12-28T08:21:06Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-28T08:41:03Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-28T09:11:09Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T09:21:03Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "degraded_performance", "after": "operational"}
