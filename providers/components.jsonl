@@ -1386,3 +1386,6 @@
 {"seen_at": "2026-12-28T14:41:09Z", "host": "www.cloudflarestatus.com", "id": "5wtvzd626rd8", "name": "Bangkok, Thailand - (BKK)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-28T14:41:09Z", "host": "www.cloudflarestatus.com", "id": "wyq8p07mvlkf", "name": "Cagayan de Oro, Philippines - (CGY)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-28T14:51:05Z", "host": "status.xendit.co", "id": "43j5tq9pv1kn", "name": "Direct Debit - UnionBank eADA", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T15:01:15Z", "host": "status.xendit.co", "id": "mdhmy0n3snsx", "name": "Disbursement - BPI", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T15:01:15Z", "host": "status.xendit.co", "id": "y0b8t880nxnq", "name": "Disbursement - Paymaya", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T15:01:15Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
