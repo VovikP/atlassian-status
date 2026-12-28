@@ -1334,3 +1334,5 @@
 {"seen_at": "2026-12-28T03:01:04Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-28T03:01:04Z", "host": "status.xendit.co", "id": "d8tsmx0xjfj3", "name": "Virtual Account - BSS", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-28T03:11:07Z", "host": "www.cloudflarestatus.com", "id": "v3zvcthpg2w8", "name": "Ludhiana, India - (LUH)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-28T03:21:05Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-28T03:21:05Z", "host": "status.xendit.co", "id": "d8tsmx0xjfj3", "name": "Virtual Account - BSS", "before": "degraded_performance", "after": "operational"}
