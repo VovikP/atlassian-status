@@ -1414,3 +1414,4 @@
 {"seen_at": "2026-12-28T15:51:07Z", "host": "www.cloudflarestatus.com", "id": "cscgtg7yfz1b", "name": "Dar es Salaam, Tanzania - (DAR)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-28T16:01:21Z", "host": "www.cloudflarestatus.com", "id": "wyq8p07mvlkf", "name": "Cagayan de Oro, Philippines - (CGY)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-28T16:01:21Z", "host": "www.cloudflarestatus.com", "id": "tpz8tfbsz54h", "name": "Tarlac City, Philippines - (CRK)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-28T16:11:14Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "under_maintenance", "after": "operational"}
