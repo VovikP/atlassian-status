@@ -1383,3 +1383,5 @@
 {"seen_at": "2026-12-28T14:21:43Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-28T14:31:23Z", "host": "www.cloudflarestatus.com", "id": "2dg91ffn660j", "name": "Dammam, Saudi Arabia - (DMM)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-28T14:31:23Z", "host": "www.cloudflarestatus.com", "id": "skqbwdvp70c6", "name": "Kampala, Uganda - (EBB)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-28T14:41:09Z", "host": "www.cloudflarestatus.com", "id": "5wtvzd626rd8", "name": "Bangkok, Thailand - (BKK)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-28T14:41:09Z", "host": "www.cloudflarestatus.com", "id": "wyq8p07mvlkf", "name": "Cagayan de Oro, Philippines - (CGY)", "before": "operational", "after": "partial_outage"}
