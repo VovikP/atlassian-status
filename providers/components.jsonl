@@ -1310,3 +1310,5 @@
 {"seen_at": "2026-12-27T23:21:06Z", "host": "www.cloudflarestatus.com", "id": "47xg28c02lnk", "name": "Stream", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-27T23:31:09Z", "host": "www.cloudflarestatus.com", "id": "0dtt4htlgpdh", "name": "Muscat, Oman - (MCT)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-27T23:41:05Z", "host": "www.cloudflarestatus.com", "id": "47xg28c02lnk", "name": "Stream", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-28T01:01:07Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T01:01:07Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
