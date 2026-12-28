@@ -1407,3 +1407,7 @@
 {"seen_at": "2026-12-28T15:31:05Z", "host": "status.xendit.co", "id": "gzhdbps28m61", "name": "Disbursement - GCASH", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-28T15:31:05Z", "host": "status.xendit.co", "id": "y0b8t880nxnq", "name": "Disbursement - Paymaya", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-28T15:31:05Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-28T15:41:06Z", "host": "www.cloudflarestatus.com", "id": "5wtvzd626rd8", "name": "Bangkok, Thailand - (BKK)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-28T15:41:06Z", "host": "www.cloudflarestatus.com", "id": "cscgtg7yfz1b", "name": "Dar es Salaam, Tanzania - (DAR)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-28T15:41:06Z", "host": "www.cloudflarestatus.com", "id": "ll1x88wwz4fq", "name": "Billing", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-28T15:41:06Z", "host": "www.cloudflarestatus.com", "id": "c9mqrzw6nzvg", "name": "AI Search", "before": "degraded_performance", "after": "operational"}
