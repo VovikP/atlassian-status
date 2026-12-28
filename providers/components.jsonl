@@ -1321,3 +1321,9 @@
 {"seen_at": "2026-12-28T01:41:04Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-28T01:41:04Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-28T02:31:03Z", "host": "status.xendit.co", "id": "nchyw0h9p791", "name": "Disbursement - BCA", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T02:41:04Z", "host": "www.cloudflarestatus.com", "id": "v3zvcthpg2w8", "name": "Ludhiana, India - (LUH)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-28T02:41:04Z", "host": "status.xendit.co", "id": "nchyw0h9p791", "name": "Disbursement - BCA", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-28T02:41:04Z", "host": "status.xendit.co", "id": "p07871pqd1hw", "name": "Disbursement - BSI", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T02:41:04Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T02:41:04Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-28T02:41:04Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
