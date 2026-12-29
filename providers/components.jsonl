@@ -1590,3 +1590,5 @@
 {"seen_at": "2026-12-29T20:41:07Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-29T20:41:07Z", "host": "status.xendit.co", "id": "ttmh6hycp4r7", "name": "QR Payments - DANA", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-29T20:51:06Z", "host": "status.xendit.co", "id": "ttmh6hycp4r7", "name": "QR Payments - DANA", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-29T21:01:04Z", "host": "www.cloudflarestatus.com", "id": "r66zh17lxd91", "name": "Quito, Ecuador - (UIO)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-29T21:01:04Z", "host": "www.cloudflarestatus.com", "id": "ydtyh2hbh7ql", "name": "Dushanbe, Tajikistan - (DYU)", "before": "partial_outage", "after": "operational"}
