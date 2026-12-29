@@ -1527,3 +1527,5 @@
 {"seen_at": "2026-12-29T13:01:05Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-29T13:01:05Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-29T13:01:05Z", "host": "status.xendit.co", "id": "m12c0bhjj4s0", "name": "Virtual Account - Mandiri", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-29T13:11:20Z", "host": "www.cloudflarestatus.com", "id": "ydtyh2hbh7ql", "name": "Dushanbe, Tajikistan - (DYU)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-29T13:11:20Z", "host": "status.xendit.co", "id": "m12c0bhjj4s0", "name": "Virtual Account - Mandiri", "before": "degraded_performance", "after": "operational"}
