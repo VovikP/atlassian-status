@@ -1483,3 +1483,8 @@
 {"seen_at": "2026-12-29T06:21:05Z", "host": "www.cloudflarestatus.com", "id": "vhpdc0y3qty9", "name": "Bangalore, India - (BLR)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-29T06:21:05Z", "host": "www.cloudflarestatus.com", "id": "h75hprrmg1wd", "name": "Kochi, India - (COK)", "before": "under_maintenance", "after": "partial_outage"}
 {"seen_at": "2026-12-29T06:31:05Z", "host": "www.cloudflarestatus.com", "id": "wz31ss8nrw89", "name": "Toronto, Canada - (YYZ)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-29T06:41:03Z", "host": "www.cloudflarestatus.com", "id": "vhpdc0y3qty9", "name": "Bangalore, India - (BLR)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-29T06:41:03Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-29T06:41:03Z", "host": "www.cloudflarestatus.com", "id": "gw5dtkqqr4lv", "name": "Ho Chi Minh City, Vietnam - (SGN)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-29T06:41:03Z", "host": "www.cloudflarestatus.com", "id": "5dhjdhgdqjzd", "name": "San Antonio, United States - (SAT)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-29T06:41:03Z", "host": "www.cloudflarestatus.com", "id": "h75hprrmg1wd", "name": "Kochi, India - (COK)", "before": "partial_outage", "after": "under_maintenance"}
