@@ -1451,3 +1451,4 @@
 {"seen_at": "2026-12-28T23:11:02Z", "host": "status.zoom.us", "id": "9skbqhkvk721", "name": "Download Center & Clients", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-28T23:11:02Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-28T23:31:04Z", "host": "www.cloudflarestatus.com", "id": "56zs2vmr81l0", "name": "Yerevan, Armenia - (EVN)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-29T00:11:10Z", "host": "www.cloudflarestatus.com", "id": "byh0gc9t4g6m", "name": "Kaohsiung City - (KHH)", "before": "operational", "after": "under_maintenance"}
