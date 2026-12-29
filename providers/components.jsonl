@@ -1496,3 +1496,4 @@
 {"seen_at": "2026-12-29T08:01:39Z", "host": "status.xendit.co", "id": "jr7nb88nfc8v", "name": "E-Wallets - Astrapay", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-29T08:11:12Z", "host": "www.cloudflarestatus.com", "id": "76swzd6htswh", "name": "Baku, Azerbaijan - (GYD)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-29T08:31:22Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-29T08:41:07Z", "host": "status.xendit.co", "id": "n8rwv8wt5bd0", "name": "Disbursement - BNI", "before": "operational", "after": "degraded_performance"}
