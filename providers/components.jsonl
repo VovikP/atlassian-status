@@ -1592,3 +1592,6 @@
 {"seen_at": "2026-12-29T20:51:06Z", "host": "status.xendit.co", "id": "ttmh6hycp4r7", "name": "QR Payments - DANA", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-29T21:01:04Z", "host": "www.cloudflarestatus.com", "id": "r66zh17lxd91", "name": "Quito, Ecuador - (UIO)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-29T21:01:04Z", "host": "www.cloudflarestatus.com", "id": "ydtyh2hbh7ql", "name": "Dushanbe, Tajikistan - (DYU)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-29T21:11:03Z", "host": "www.cloudflarestatus.com", "id": "ydtyh2hbh7ql", "name": "Dushanbe, Tajikistan - (DYU)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-29T21:11:03Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-29T21:11:03Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
