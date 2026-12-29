@@ -1577,3 +1577,4 @@
 {"seen_at": "2026-12-29T19:21:24Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-29T19:31:12Z", "host": "www.cloudflarestatus.com", "id": "7jlmzfxn5508", "name": "La Paz, Bolivia - (LPB)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-29T19:31:12Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-29T19:41:05Z", "host": "www.cloudflarestatus.com", "id": "7jlmzfxn5508", "name": "La Paz, Bolivia - (LPB)", "before": "operational", "after": "partial_outage"}
