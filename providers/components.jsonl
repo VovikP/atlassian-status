@@ -1465,3 +1465,7 @@
 {"seen_at": "2026-12-29T03:31:13Z", "host": "www.cloudflarestatus.com", "id": "2661q193p08w", "name": "Johannesburg, South Africa - (JNB)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-29T03:31:13Z", "host": "www.cloudflarestatus.com", "id": "ljllh1921z0m", "name": "Nairobi, Kenya - (NBO)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-29T03:31:13Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-29T03:51:10Z", "host": "www.cloudflarestatus.com", "id": "2661q193p08w", "name": "Johannesburg, South Africa - (JNB)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-29T03:51:10Z", "host": "www.cloudflarestatus.com", "id": "ljllh1921z0m", "name": "Nairobi, Kenya - (NBO)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-29T03:51:10Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-29T03:51:10Z", "host": "status.xendit.co", "id": "43j5tq9pv1kn", "name": "Direct Debit - UnionBank eADA", "before": "operational", "after": "degraded_performance"}
