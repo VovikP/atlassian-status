@@ -1522,3 +1522,8 @@
 {"seen_at": "2026-12-29T12:11:20Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-29T12:31:08Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-29T12:51:04Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-29T13:01:05Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-29T13:01:05Z", "host": "status.xendit.co", "id": "nchyw0h9p791", "name": "Disbursement - BCA", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-29T13:01:05Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-29T13:01:05Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-29T13:01:05Z", "host": "status.xendit.co", "id": "m12c0bhjj4s0", "name": "Virtual Account - Mandiri", "before": "operational", "after": "degraded_performance"}
