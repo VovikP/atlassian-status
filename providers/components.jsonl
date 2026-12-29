@@ -1475,3 +1475,6 @@
 {"seen_at": "2026-12-29T04:31:11Z", "host": "www.cloudflarestatus.com", "id": "h75hprrmg1wd", "name": "Kochi, India - (COK)", "before": "partial_outage", "after": "under_maintenance"}
 {"seen_at": "2026-12-29T05:11:05Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-29T05:21:12Z", "host": "www.cloudflarestatus.com", "id": "4rpfj8cc2h46", "name": "Skopje, Macedonia - (SKP)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-29T05:51:05Z", "host": "www.cloudflarestatus.com", "id": "76swzd6htswh", "name": "Baku, Azerbaijan - (GYD)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-29T05:51:05Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-29T05:51:05Z", "host": "www.cloudflarestatus.com", "id": "7g58rb9tl036", "name": "San Pedro Sula, Honduras - (SAP)", "before": "operational", "after": "partial_outage"}
