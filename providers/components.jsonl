@@ -1462,3 +1462,6 @@
 {"seen_at": "2026-12-29T02:31:17Z", "host": "www.cloudflarestatus.com", "id": "w1br383gmlwj", "name": "Paris, France - (CDG)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-29T03:21:07Z", "host": "www.cloudflarestatus.com", "id": "gdywyg76bgy3", "name": "Jakarta, Indonesia - (CGK)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-29T03:21:07Z", "host": "www.cloudflarestatus.com", "id": "hk319v924h0m", "name": "Taipei - (TPE)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-29T03:31:13Z", "host": "www.cloudflarestatus.com", "id": "2661q193p08w", "name": "Johannesburg, South Africa - (JNB)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-29T03:31:13Z", "host": "www.cloudflarestatus.com", "id": "ljllh1921z0m", "name": "Nairobi, Kenya - (NBO)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-29T03:31:13Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "operational", "after": "partial_outage"}
