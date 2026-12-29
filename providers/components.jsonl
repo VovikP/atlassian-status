@@ -1515,3 +1515,5 @@
 {"seen_at": "2026-12-29T11:11:04Z", "host": "www.cloudflarestatus.com", "id": "ydtyh2hbh7ql", "name": "Dushanbe, Tajikistan - (DYU)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-29T11:11:04Z", "host": "status.xendit.co", "id": "nmzv6tvc3rbc", "name": "QR Payments - QRPH", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-29T11:21:23Z", "host": "www.cloudflarestatus.com", "id": "gw1cztbpft9b", "name": "Kathmandu, Nepal - (KTM)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-29T11:31:06Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-29T11:31:06Z", "host": "www.cloudflarestatus.com", "id": "h75hprrmg1wd", "name": "Kochi, India - (COK)", "before": "partial_outage", "after": "under_maintenance"}
