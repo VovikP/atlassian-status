@@ -1494,3 +1494,4 @@
 {"seen_at": "2026-12-29T07:41:48Z", "host": "www.cloudflarestatus.com", "id": "w1br383gmlwj", "name": "Paris, France - (CDG)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-29T07:41:48Z", "host": "www.cloudflarestatus.com", "id": "5dhjdhgdqjzd", "name": "San Antonio, United States - (SAT)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-29T08:01:39Z", "host": "status.xendit.co", "id": "jr7nb88nfc8v", "name": "E-Wallets - Astrapay", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-29T08:11:12Z", "host": "www.cloudflarestatus.com", "id": "76swzd6htswh", "name": "Baku, Azerbaijan - (GYD)", "before": "under_maintenance", "after": "operational"}
