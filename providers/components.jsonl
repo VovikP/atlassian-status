@@ -1631,3 +1631,4 @@
 {"seen_at": "2026-12-30T06:31:17Z", "host": "www.cloudflarestatus.com", "id": "gw1cztbpft9b", "name": "Kathmandu, Nepal - (KTM)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-30T06:41:04Z", "host": "www.cloudflarestatus.com", "id": "5dhjdhgdqjzd", "name": "San Antonio, United States - (SAT)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-30T07:11:04Z", "host": "www.cloudflarestatus.com", "id": "gw1cztbpft9b", "name": "Kathmandu, Nepal - (KTM)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-30T07:21:05Z", "host": "www.cloudflarestatus.com", "id": "1j6fbpfd4xrn", "name": "Montréal, Canada - (YUL)", "before": "under_maintenance", "after": "operational"}
