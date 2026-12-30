@@ -1663,3 +1663,4 @@
 {"seen_at": "2026-12-30T14:11:27Z", "host": "www.cloudflarestatus.com", "id": "n05d51gmgf0f", "name": "Phoenix, United States - (PHX)", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-30T14:31:03Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-30T14:51:04Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-30T15:41:04Z", "host": "www.cloudflarestatus.com", "id": "r66zh17lxd91", "name": "Quito, Ecuador - (UIO)", "before": "operational", "after": "under_maintenance"}
