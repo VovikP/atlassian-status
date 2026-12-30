@@ -1620,3 +1620,4 @@
 {"seen_at": "2026-12-30T04:21:17Z", "host": "www.cloudflarestatus.com", "id": "3l8dxwjtgpp6", "name": "Austin, United States - (AUS)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-30T05:01:03Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-30T05:11:03Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-30T05:31:07Z", "host": "www.cloudflarestatus.com", "id": "w8qfqb6l226r", "name": "Bridgetown, Barbados - (BGI)", "before": "partial_outage", "after": "operational"}
