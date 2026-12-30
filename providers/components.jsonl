@@ -1692,3 +1692,4 @@
 {"seen_at": "2026-12-30T19:11:09Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-30T19:41:25Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-30T19:41:25Z", "host": "www.cloudflarestatus.com", "id": "ry378yzsq7kp", "name": "Cacador, Brazil - (CFC)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-30T20:11:07Z", "host": "www.githubstatus.com", "id": "br0l2tvcx85d", "name": "Actions", "before": "operational", "after": "degraded_performance"}
