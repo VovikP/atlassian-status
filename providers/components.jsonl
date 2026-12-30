@@ -1606,3 +1606,4 @@
 {"seen_at": "2026-12-30T00:41:02Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-30T01:01:08Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-30T01:31:03Z", "host": "www.cloudflarestatus.com", "id": "ffrmxl6mgywd", "name": "Da Nang, Vietnam - (DAD)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-30T01:41:04Z", "host": "www.cloudflarestatus.com", "id": "hb7g5sq2zz0h", "name": "R2", "before": "operational", "after": "degraded_performance"}
