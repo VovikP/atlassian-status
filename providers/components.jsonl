@@ -1609,3 +1609,5 @@
 {"seen_at": "2026-12-30T01:41:04Z", "host": "www.cloudflarestatus.com", "id": "hb7g5sq2zz0h", "name": "R2", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-30T03:01:07Z", "host": "www.cloudflarestatus.com", "id": "hb7g5sq2zz0h", "name": "R2", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-30T03:01:07Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-30T03:11:19Z", "host": "www.cloudflarestatus.com", "id": "ydtyh2hbh7ql", "name": "Dushanbe, Tajikistan - (DYU)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-30T03:11:19Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
