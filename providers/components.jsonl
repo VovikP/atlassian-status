@@ -1687,3 +1687,4 @@
 {"seen_at": "2026-12-30T18:11:06Z", "host": "www.cloudflarestatus.com", "id": "ry378yzsq7kp", "name": "Cacador, Brazil - (CFC)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-30T18:31:13Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-30T18:41:06Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-30T18:51:29Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "operational", "after": "partial_outage"}
