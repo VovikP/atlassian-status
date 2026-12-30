@@ -1675,3 +1675,4 @@
 {"seen_at": "2026-12-30T16:51:05Z", "host": "www.cloudflarestatus.com", "id": "ry378yzsq7kp", "name": "Cacador, Brazil - (CFC)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-30T16:51:05Z", "host": "www.cloudflarestatus.com", "id": "hmgctz0qnwlc", "name": "Foshan, China - (FUO)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-30T16:51:05Z", "host": "www.cloudflarestatus.com", "id": "q68nlq1486z7", "name": "Palermo, Italy - (PMO)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-30T17:01:03Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
