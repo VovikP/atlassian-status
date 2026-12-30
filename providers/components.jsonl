@@ -1683,3 +1683,5 @@
 {"seen_at": "2026-12-30T17:51:11Z", "host": "www.cloudflarestatus.com", "id": "r66zh17lxd91", "name": "Quito, Ecuador - (UIO)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-30T17:51:11Z", "host": "www.cloudflarestatus.com", "id": "q68nlq1486z7", "name": "Palermo, Italy - (PMO)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2026-12-30T18:01:16Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-30T18:11:06Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-30T18:11:06Z", "host": "www.cloudflarestatus.com", "id": "ry378yzsq7kp", "name": "Cacador, Brazil - (CFC)", "before": "partial_outage", "after": "operational"}
