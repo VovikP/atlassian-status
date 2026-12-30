@@ -1679,3 +1679,4 @@
 {"seen_at": "2026-12-30T17:11:03Z", "host": "www.cloudflarestatus.com", "id": "4cfsv1jrd7d3", "name": "Najaf, Iraq - (NJF)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2026-12-30T17:11:03Z", "host": "www.cloudflarestatus.com", "id": "mbmzgpc3s1xh", "name": "Fuzhou, China - (FOC)", "before": "partial_outage", "after": "under_maintenance"}
 {"seen_at": "2026-12-30T17:11:03Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-30T17:31:06Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "operational", "after": "under_maintenance"}
