@@ -1642,3 +1642,4 @@
 {"seen_at": "2026-12-30T09:41:31Z", "host": "www.cloudflarestatus.com", "id": "h75hprrmg1wd", "name": "Kochi, India - (COK)", "before": "partial_outage", "after": "under_maintenance"}
 {"seen_at": "2026-12-30T10:01:30Z", "host": "www.cloudflarestatus.com", "id": "r8ppmb3xm98j", "name": "Dallas, United States - (DFW)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-30T10:01:30Z", "host": "www.cloudflarestatus.com", "id": "mvbjk0vw3krv", "name": "Miami, United States - (MIA)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-30T10:11:45Z", "host": "status.xendit.co", "id": "7mhznwvjhyp0", "name": "Over-The-Counter Payments - Alfamart", "before": "degraded_performance", "after": "operational"}
