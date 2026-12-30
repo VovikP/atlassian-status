@@ -1703,3 +1703,5 @@
 {"seen_at": "2026-12-30T21:21:05Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-30T21:31:05Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-30T21:31:05Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-30T22:19:57Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-30T22:19:57Z", "host": "www.cloudflarestatus.com", "id": "r66zh17lxd91", "name": "Quito, Ecuador - (UIO)", "before": "under_maintenance", "after": "operational"}
