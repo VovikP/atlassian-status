@@ -1671,3 +1671,7 @@
 {"seen_at": "2026-12-30T16:24:52Z", "host": "www.cloudflarestatus.com", "id": "57srcl8zcn7c", "name": "Workers", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-30T16:24:52Z", "host": "www.cloudflarestatus.com", "id": "3z7cmdfch5kb", "name": "Queues", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-30T16:41:05Z", "host": "status.xendit.co", "id": "nmzv6tvc3rbc", "name": "QR Payments - QRPH", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-30T16:51:05Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-30T16:51:05Z", "host": "www.cloudflarestatus.com", "id": "ry378yzsq7kp", "name": "Cacador, Brazil - (CFC)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2026-12-30T16:51:05Z", "host": "www.cloudflarestatus.com", "id": "hmgctz0qnwlc", "name": "Foshan, China - (FUO)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2026-12-30T16:51:05Z", "host": "www.cloudflarestatus.com", "id": "q68nlq1486z7", "name": "Palermo, Italy - (PMO)", "before": "operational", "after": "partial_outage"}
