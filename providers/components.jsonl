@@ -1777,3 +1777,4 @@
 {"seen_at": "2026-12-31T19:01:04Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-31T19:01:04Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-31T19:10:59Z", "host": "www.cloudflarestatus.com", "id": "5ynnmbhcqkv2", "name": "Vientiane, Laos - (VTE)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-31T19:21:06Z", "host": "www.cloudflarestatus.com", "id": "n3v9x7fj809n", "name": "Manaus, Brazil - (MAO)", "before": "under_maintenance", "after": "operational"}
