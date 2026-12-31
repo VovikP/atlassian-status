@@ -1711,3 +1711,4 @@
 {"seen_at": "2026-12-31T00:01:12Z", "host": "www.cloudflarestatus.com", "id": "7k05x28lndzb", "name": "Porto Alegre, Brazil - (POA)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-31T00:21:17Z", "host": "www.githubstatus.com", "id": "br0l2tvcx85d", "name": "Actions", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-31T00:31:11Z", "host": "www.cloudflarestatus.com", "id": "wg0b1zzm2f2w", "name": "Santiago, Chile - (SCL)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-31T00:51:04Z", "host": "www.cloudflarestatus.com", "id": "w8qfqb6l226r", "name": "Bridgetown, Barbados - (BGI)", "before": "partial_outage", "after": "operational"}
