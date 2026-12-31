@@ -1731,3 +1731,4 @@
 {"seen_at": "2026-12-31T05:11:02Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-31T05:31:03Z", "host": "www.cloudflarestatus.com", "id": "gg8xxj0j3d32", "name": "Riyadh, Saudi Arabia - (RUH)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-31T05:51:22Z", "host": "www.cloudflarestatus.com", "id": "gg8xxj0j3d32", "name": "Riyadh, Saudi Arabia - (RUH)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-31T07:21:03Z", "host": "www.cloudflarestatus.com", "id": "zq3rs0stgc8p", "name": "Windhoek, Namibia - (WDH)", "before": "operational", "after": "partial_outage"}
