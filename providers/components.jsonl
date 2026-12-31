@@ -1747,3 +1747,4 @@
 {"seen_at": "2026-12-31T13:01:05Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-31T14:01:07Z", "host": "www.cloudflarestatus.com", "id": "38w4zp21dlkc", "name": "Los Angeles, United States - (LAX)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2026-12-31T14:01:07Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-31T14:11:19Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
