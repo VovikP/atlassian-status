@@ -1757,3 +1757,6 @@
 {"seen_at": "2026-12-31T16:31:03Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-31T16:41:01Z", "host": "status.xendit.co", "id": "9yn884skhh8k", "name": "Disbursement - Mandiri", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-31T16:41:01Z", "host": "status.xendit.co", "id": "k556k2rxsr2g", "name": "Remittance Payouts", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2026-12-31T17:01:04Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-31T17:01:04Z", "host": "status.xendit.co", "id": "znmdz53qnbdf", "name": "Disbursement - Other Indonesia banks and E-Wallets", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2026-12-31T17:01:04Z", "host": "status.xendit.co", "id": "3231p5vdfp5x", "name": "Batch Payout", "before": "operational", "after": "under_maintenance"}
