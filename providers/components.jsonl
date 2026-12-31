@@ -1725,3 +1725,4 @@
 {"seen_at": "2026-12-31T04:01:04Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2026-12-31T04:11:03Z", "host": "status.xendit.co", "id": "d8tsmx0xjfj3", "name": "Virtual Account - BSS", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-31T04:21:00Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2026-12-31T04:31:05Z", "host": "www.cloudflarestatus.com", "id": "gg8xxj0j3d32", "name": "Riyadh, Saudi Arabia - (RUH)", "before": "operational", "after": "under_maintenance"}
