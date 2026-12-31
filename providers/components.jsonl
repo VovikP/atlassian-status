@@ -1800,3 +1800,4 @@
 {"seen_at": "2026-12-31T22:01:02Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "under_maintenance", "after": "degraded_performance"}
 {"seen_at": "2026-12-31T22:01:02Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2026-12-31T22:01:02Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2026-12-31T22:10:59Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
