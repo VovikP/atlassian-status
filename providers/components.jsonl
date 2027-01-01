@@ -1813,3 +1813,4 @@
 {"seen_at": "2026-12-31T23:41:01Z", "host": "status.xendit.co", "id": "lkyskc1vtkyv", "name": "QR Payments - Xendit", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2026-12-31T23:41:01Z", "host": "status.xendit.co", "id": "43j5tq9pv1kn", "name": "Direct Debit - UnionBank eADA", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2027-01-01T00:10:59Z", "host": "www.cloudflarestatus.com", "id": "4m8mfwx124tk", "name": "Manama, Bahrain - (BAH)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2027-01-01T00:41:03Z", "host": "www.cloudflarestatus.com", "id": "4m8mfwx124tk", "name": "Manama, Bahrain - (BAH)", "before": "under_maintenance", "after": "operational"}
