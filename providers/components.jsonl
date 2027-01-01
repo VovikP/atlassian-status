@@ -1829,3 +1829,5 @@
 {"seen_at": "2027-01-01T03:20:59Z", "host": "status.claude.com", "id": "rwppv331jlwc", "name": "claude.ai", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2027-01-01T04:50:59Z", "host": "status.zoom.us", "id": "jsk0584rpghr", "name": "Calling (Inbound/Outbound)", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2027-01-01T04:50:59Z", "host": "status.zoom.us", "id": "dkz3yppqdg9h", "name": "Voice (Inbound/Outbound)", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2027-01-01T05:01:00Z", "host": "www.cloudflarestatus.com", "id": "cscgtg7yfz1b", "name": "Dar es Salaam, Tanzania - (DAR)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2027-01-01T05:01:00Z", "host": "status.xendit.co", "id": "f9cx4gr9tmvp", "name": "Over-The-Counter Payments - Cebuana", "before": "degraded_performance", "after": "operational"}
