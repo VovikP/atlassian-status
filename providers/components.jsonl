@@ -1883,3 +1883,4 @@
 {"seen_at": "2027-01-01T19:11:13Z", "host": "www.cloudflarestatus.com", "id": "p6skg25yj69j", "name": "Colombo, Sri Lanka - (CMB)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2027-01-01T19:41:04Z", "host": "www.cloudflarestatus.com", "id": "p6skg25yj69j", "name": "Colombo, Sri Lanka - (CMB)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2027-01-01T19:51:00Z", "host": "www.cloudflarestatus.com", "id": "46b99ptn6wdt", "name": "Islamabad, Pakistan - (ISB)", "before": "partial_outage", "after": "operational"}
+{"seen_at": "2027-01-01T20:01:31Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
