@@ -1827,3 +1827,5 @@
 {"seen_at": "2027-01-01T03:01:01Z", "host": "www.cloudflarestatus.com", "id": "mvb027gs2881", "name": "Kuwait City, Kuwait - (KWI)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2027-01-01T03:01:01Z", "host": "www.cloudflarestatus.com", "id": "4m8mfwx124tk", "name": "Manama, Bahrain - (BAH)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2027-01-01T03:20:59Z", "host": "status.claude.com", "id": "rwppv331jlwc", "name": "claude.ai", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2027-01-01T04:50:59Z", "host": "status.zoom.us", "id": "jsk0584rpghr", "name": "Calling (Inbound/Outbound)", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2027-01-01T04:50:59Z", "host": "status.zoom.us", "id": "dkz3yppqdg9h", "name": "Voice (Inbound/Outbound)", "before": "operational", "after": "degraded_performance"}
