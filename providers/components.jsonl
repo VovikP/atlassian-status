@@ -1897,3 +1897,4 @@
 {"seen_at": "2027-01-01T21:41:00Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2027-01-01T22:00:59Z", "host": "www.cloudflarestatus.com", "id": "504hxt9xvdth", "name": "Brasilia, Brazil - (BSB)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2027-01-01T22:00:59Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2027-01-01T22:11:08Z", "host": "www.cloudflarestatus.com", "id": "xpjxwz2x742k", "name": "Beirut, Lebanon - (BEY)", "before": "under_maintenance", "after": "operational"}
