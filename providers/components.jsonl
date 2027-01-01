@@ -1833,3 +1833,4 @@
 {"seen_at": "2027-01-01T05:01:00Z", "host": "status.xendit.co", "id": "f9cx4gr9tmvp", "name": "Over-The-Counter Payments - Cebuana", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2027-01-01T05:21:00Z", "host": "www.cloudflarestatus.com", "id": "cscgtg7yfz1b", "name": "Dar es Salaam, Tanzania - (DAR)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2027-01-01T06:01:12Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2027-01-01T06:11:00Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
