@@ -1843,3 +1843,4 @@
 {"seen_at": "2027-01-01T08:31:01Z", "host": "status.xendit.co", "id": "lhvqs4ry12fm", "name": "Virtual Account - BRI", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2027-01-01T09:01:02Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2027-01-01T09:21:18Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2027-01-01T09:41:00Z", "host": "status.xendit.co", "id": "7mhznwvjhyp0", "name": "Over-The-Counter Payments - Alfamart", "before": "operational", "after": "degraded_performance"}
