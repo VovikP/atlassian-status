@@ -1815,3 +1815,4 @@
 {"seen_at": "2027-01-01T00:10:59Z", "host": "www.cloudflarestatus.com", "id": "4m8mfwx124tk", "name": "Manama, Bahrain - (BAH)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2027-01-01T00:41:03Z", "host": "www.cloudflarestatus.com", "id": "4m8mfwx124tk", "name": "Manama, Bahrain - (BAH)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2027-01-01T01:41:00Z", "host": "www.cloudflarestatus.com", "id": "4m8mfwx124tk", "name": "Manama, Bahrain - (BAH)", "before": "operational", "after": "under_maintenance"}
+{"seen_at": "2027-01-01T02:01:02Z", "host": "www.cloudflarestatus.com", "id": "4m8mfwx124tk", "name": "Manama, Bahrain - (BAH)", "before": "under_maintenance", "after": "operational"}
