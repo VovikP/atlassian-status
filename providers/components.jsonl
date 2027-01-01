@@ -1901,3 +1901,4 @@
 {"seen_at": "2027-01-01T22:21:20Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2027-01-01T22:30:58Z", "host": "status.xendit.co", "id": "x73kkm98dh64", "name": "E-Wallets - TrueMoney", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2027-01-01T23:01:00Z", "host": "www.cloudflarestatus.com", "id": "gw1cztbpft9b", "name": "Kathmandu, Nepal - (KTM)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2027-01-01T23:11:00Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "operational", "after": "under_maintenance"}
