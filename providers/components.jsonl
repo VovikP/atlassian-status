@@ -1839,3 +1839,4 @@
 {"seen_at": "2027-01-01T07:30:59Z", "host": "status.xendit.co", "id": "f9cx4gr9tmvp", "name": "Over-The-Counter Payments - Cebuana", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2027-01-01T08:00:59Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2027-01-01T08:11:00Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2027-01-01T08:21:00Z", "host": "status.xendit.co", "id": "lhvqs4ry12fm", "name": "Virtual Account - BRI", "before": "operational", "after": "degraded_performance"}
