@@ -1926,3 +1926,4 @@
 {"seen_at": "2027-01-02T07:50:58Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "partial_outage", "after": "operational"}
 {"seen_at": "2027-01-02T08:40:59Z", "host": "status.xendit.co", "id": "p07871pqd1hw", "name": "Disbursement - BSI", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2027-01-02T08:40:59Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2027-01-02T09:01:10Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
