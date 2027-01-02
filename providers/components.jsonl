@@ -1903,3 +1903,4 @@
 {"seen_at": "2027-01-01T23:01:00Z", "host": "www.cloudflarestatus.com", "id": "gw1cztbpft9b", "name": "Kathmandu, Nepal - (KTM)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2027-01-01T23:11:00Z", "host": "www.cloudflarestatus.com", "id": "hf1csyqv3x7s", "name": "Dhaka, Bangladesh - (DAC)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2027-01-02T00:00:59Z", "host": "www.cloudflarestatus.com", "id": "p6skg25yj69j", "name": "Colombo, Sri Lanka - (CMB)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2027-01-02T00:11:00Z", "host": "www.cloudflarestatus.com", "id": "hb7g5sq2zz0h", "name": "R2", "before": "degraded_performance", "after": "operational"}
