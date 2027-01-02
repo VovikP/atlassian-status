@@ -1911,3 +1911,5 @@
 {"seen_at": "2027-01-02T03:50:59Z", "host": "www.cloudflarestatus.com", "id": "80rdp18kk8x6", "name": "Aracatuba, Brazil - (ARU)", "before": "operational", "after": "partial_outage"}
 {"seen_at": "2027-01-02T04:51:15Z", "host": "www.cloudflarestatus.com", "id": "gw1cztbpft9b", "name": "Kathmandu, Nepal - (KTM)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2027-01-02T05:01:21Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2027-01-02T05:11:00Z", "host": "www.cloudflarestatus.com", "id": "gw1cztbpft9b", "name": "Kathmandu, Nepal - (KTM)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2027-01-02T05:11:00Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "degraded_performance", "after": "operational"}
