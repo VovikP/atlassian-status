@@ -1906,3 +1906,4 @@
 {"seen_at": "2027-01-02T00:11:00Z", "host": "www.cloudflarestatus.com", "id": "hb7g5sq2zz0h", "name": "R2", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2027-01-02T00:21:11Z", "host": "status.xendit.co", "id": "f9cx4gr9tmvp", "name": "Over-The-Counter Payments - Cebuana", "before": "degraded_performance", "after": "operational"}
 {"seen_at": "2027-01-02T00:21:11Z", "host": "status.xendit.co", "id": "6lw8tf7jlkhp", "name": "Over-The-Counter Payments - Mlhuillier", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2027-01-02T02:50:59Z", "host": "www.cloudflarestatus.com", "id": "m3zc04ynknwv", "name": "Suva, Fiji - (SUV)", "before": "operational", "after": "partial_outage"}
