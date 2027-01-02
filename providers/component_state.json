@@ -505,7 +505,7 @@
   "jn1gq7f0qd15": "operational",
   "jr7nb88nfc8v": "under_maintenance",
   "k3fvkmcn4hhq": "operational",
-  "k556k2rxsr2g": "operational",
+  "k556k2rxsr2g": "degraded_performance",
   "k6qh6l7vbn35": "operational",
   "k7fpm7bn48jb": "operational",
   "k9s4wj230nxl": "operational",
@@ -535,8 +535,8 @@
   "nchyw0h9p791": "operational",
   "ndd6m3y33056": "operational",
   "nmzv6tvc3rbc": "operational",
-  "p030qdl14tf8": "operational",
-  "p07871pqd1hw": "operational",
+  "p030qdl14tf8": "degraded_performance",
+  "p07871pqd1hw": "degraded_performance",
   "p8j3v0ybz587": "operational",
   "pchqqdjkp1m8": "operational",
   "pxzg6pmxyfyb": "operational",
@@ -603,7 +603,7 @@
   "yv6szmlmsxnq": "operational",
   "zczgp7r3cpmt": "operational",
   "zhttrx3dxvx2": "operational",
-  "znmdz53qnbdf": "operational",
+  "znmdz53qnbdf": "degraded_performance",
   "zvnytwfwr37r": "operational"
  },
  "status.zid.sa": {
