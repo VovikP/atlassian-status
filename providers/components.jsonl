@@ -1965,3 +1965,4 @@
 {"seen_at": "2027-01-02T16:50:58Z", "host": "www.cloudflarestatus.com", "id": "3l8dxwjtgpp6", "name": "Austin, United States - (AUS)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2027-01-02T16:50:58Z", "host": "www.cloudflarestatus.com", "id": "41m926djhxpd", "name": "Oran, Algeria - (ORN)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2027-01-02T17:00:59Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "operational", "after": "partial_outage"}
+{"seen_at": "2027-01-02T17:11:00Z", "host": "www.cloudflarestatus.com", "id": "plgz1dn2y920", "name": "Lusaka, Zambia - (LUN)", "before": "partial_outage", "after": "operational"}
