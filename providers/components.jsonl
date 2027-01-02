@@ -1960,3 +1960,4 @@
 {"seen_at": "2027-01-02T16:00:59Z", "host": "status.xendit.co", "id": "p07871pqd1hw", "name": "Disbursement - BSI", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2027-01-02T16:00:59Z", "host": "status.xendit.co", "id": "9yn884skhh8k", "name": "Disbursement - Mandiri", "before": "operational", "after": "degraded_performance"}
 {"seen_at": "2027-01-02T16:00:59Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2027-01-02T16:41:00Z", "host": "www.cloudflarestatus.com", "id": "41m926djhxpd", "name": "Oran, Algeria - (ORN)", "before": "partial_outage", "after": "under_maintenance"}
