@@ -1938,3 +1938,7 @@
 {"seen_at": "2027-01-02T11:51:14Z", "host": "www.cloudflarestatus.com", "id": "gxjcfyf5pht1", "name": "Baghdad, Iraq - (BGW)", "before": "under_maintenance", "after": "operational"}
 {"seen_at": "2027-01-02T12:11:00Z", "host": "www.cloudflarestatus.com", "id": "h02k6rrcwpbr", "name": "Doha, Qatar - (DOH)", "before": "operational", "after": "under_maintenance"}
 {"seen_at": "2027-01-02T12:51:03Z", "host": "www.cloudflarestatus.com", "id": "h02k6rrcwpbr", "name": "Doha, Qatar - (DOH)", "before": "under_maintenance", "after": "operational"}
+{"seen_at": "2027-01-02T13:01:02Z", "host": "status.xendit.co", "id": "nchyw0h9p791", "name": "Disbursement - BCA", "before": "operational", "after": "degraded_performance"}
+{"seen_at": "2027-01-02T13:01:02Z", "host": "status.xendit.co", "id": "p07871pqd1hw", "name": "Disbursement - BSI", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2027-01-02T13:01:02Z", "host": "status.xendit.co", "id": "p030qdl14tf8", "name": "Disbursement - Permata", "before": "degraded_performance", "after": "operational"}
+{"seen_at": "2027-01-02T13:01:02Z", "host": "status.xendit.co", "id": "bpvfdd9x927s", "name": "Disbursement - Other Philippines banks and E-Wallets", "before": "operational", "after": "degraded_performance"}
